@@ -1,7 +1,7 @@
 {
   "meta": {
-    "title": "Parc du Thabor Rennes | Free Things to Do & Visitor Guide",
-    "description": "Explore Parc du Thabor in Rennes, France: 10 hectares of gardens, the famous rose garden, an aviary and free entry. Complete visitor guide with map and opening times."
+    "title": "Parc du Thabor, Rennes | Hours, Entrances & Garden Guide",
+    "description": "Plan a free visit to Rennes’s Parc du Thabor. Find seasonal opening hours, park entrances, the rose garden and nearby places to visit on foot."
   },
   "header": {
     "home": "Home",
@@ -20,15 +20,15 @@
   },
   "intro": {
     "title": "About Parc du Thabor (Rennes)",
-    "lead": "Welcome to **Parc du Thabor**, widely recognized as the **green heart of Rennes**. Located in the heart of **Rennes**, **Brittany**, **France**, this 18th-century park and botanical garden is one of the most beautiful public gardens in the country and serves as a primary landmark for travelers visiting the region.",
-    "description": "Located in the heart of Rennes, Parc du Thabor is a 10-hectare tranquil oasis, considered one of the most beautiful gardens in France. Formerly the garden of the Saint-Melaine Abbey, it was redesigned in the 19th century by renowned landscape architect Denis Bühler.\n\nThe park is divided into several distinct areas: a geometric French garden, a more natural English garden, a magnificent rose garden with over 2,000 roses, tropical greenhouses housing exotic plants, and a bird cage housing various bird species.\n\nThe main entrance is at Place Saint-Mélaine. The park's architecture reflects French landscape artistry while incorporating diverse botanical elements. It is a popular spot for Rennais and tourists alike for strolling, resting, and exploring flora.\n\nThe park also features a café-restaurant (open during warm seasons) and children's play areas. Various cultural events are organized throughout the year.",
+    "lead": "Parc du Thabor is a municipal park and botanical garden in central Rennes. Start at Place Saint-Melaine for the formal garden or approach from Rue de la Palestine for the eastern side.",
+    "description": "Once part of the Benedictine abbey grounds, the park was laid out by Denis Bühler in the nineteenth century. Its roughly ten hectares bring together a formal French garden, an English landscape garden, a rose garden, a botanical collection and an aviary. The music pavilion, grotto and orangery are other landmarks along the paths.",
     "visitGuide": {
       "title": "Visit Tips",
       "items": [
         "Open daily, free admission",
         "Ideal for picnics or family strolls",
         "The rose garden is magnificent from May to October",
-        "Tropical greenhouses are free to visit during opening hours",
+        "For a route without the large staircase, use Place Saint-Melaine or Rue de la Palestine.",
         "Easily accessible from Rennes city center on foot or by public transport"
       ]
     },
@@ -36,8 +36,8 @@
       "title": "Highlights",
       "items": [
         "10-hectare garden, rated among the most beautiful in France",
-        "Rose garden with over 2,000 roses and 150 varieties",
-        "Tropical greenhouses housing tropical plants and cacti",
+        "Rose garden with a large collection of varieties",
+        "Orangery and music pavilion",
         "Bird cage with various bird species",
         "Botanical garden with rare tree species and arboretum"
       ]
@@ -59,12 +59,12 @@
       {
         "id": "design",
         "title": "Design & Architecture",
-        "content": "Denis Bühler's genius lay in articulating two contrasting but complementary garden styles:\n\n1. French garden: geometric, orderly, with trimmed boxwood and perspective views towards Saint-Melaine Church\n2. English garden: more free, mimicking wild nature, with a pond and various tree species\n\nThis duality is the park's signature. Also featured are an 18th-century orangerie, 19th-century greenhouses, and many landscape architecture elements that make it a protected site."
+        "content": "Bühler paired a formal French garden with the winding paths and varied planting of the English garden. The geometry of the parterres contrasts with the grotto, slopes and water features farther along."
       },
       {
         "id": "botanical",
         "title": "Botanical Treasures",
-        "content": "Parc du Thabor is not only a place for strolling, but also a botanical garden rich in thousands of plant species. The rose garden, created in the 1960s, is one of the most beautiful in western France.\n\nRecently restored, the tropical greenhouses house plant collections from warm regions: cacti, orchids, banana trees, and many other fascinating species. The arboretum features centennial trees and rare species, offering a true inventory of plant biodiversity."
+        "content": "The botanical section and the rose garden reward a slower visit. Read the labels in the botanical beds and compare the rose forms and colours in flower."
       }
     ]
   },
@@ -88,7 +88,7 @@
   },
   "hours": {
     "title": "Parc du Thabor Opening Hours",
-    "intro": "The park is open year-round, from sunrise to sunset on a seasonal schedule. Free admission.",
+    "intro": "The park opens daily on a seasonal schedule. Admission is free.",
     "tableTitle": "Opening hours by period",
     "periodLabel": "Period",
     "hoursLabel": "Park hours",
@@ -98,9 +98,10 @@
       { "period": "May 1 – August 31", "time": "07:30 – 20:30" },
       { "period": "September 1 – 30", "time": "07:30 – 20:00" }
     ],
-    "greenhouseTitle": "Tropical greenhouses",
-    "greenhouseTime": "Open during park hours; greenhouses close at 17:00 in winter and 19:00 in summer.",
-    "tip": "Hours may change in bad weather. Source: Rennes Tourism Office (tourisme-rennes.com)."
+    "greenhouseTitle": "Orangery",
+    "greenhouseTime": "Check the programme if you plan to attend an exhibition or event in the orangery.",
+    "tip": "Hours may change in bad weather. Source: Rennes Tourism Office (tourisme-rennes.com).",
+    "activePeriod": "Current period"
   },
   "tickets": {
     "title": "Ticket Prices",
@@ -108,36 +109,36 @@
     "parkPrice": "Free entry, open year-round",
     "parking": "Parking",
     "parkingPrice": "Paid parking nearby, public transport highly recommended",
-    "greenhouse": "Tropical Greenhouses",
-    "greenhousePrice": "Free entry, open during park hours"
+    "greenhouse": "Orangery",
+    "greenhousePrice": "Check the details of the event before leaving."
   },
   "transport": {
     "title": "How to Get Here",
     "fromCenter": "From City Center (City Hall Square)",
-    "fromCenterDesc": "10 minutes on foot. Follow signs for 'Parc Thabor' or 'Saint-Mélaine'. Cross Pont de Strasbourg, then head towards Place Saint-Mélaine.",
+    "fromCenterDesc": "From Place de la Mairie, walk towards the Parlement de Bretagne, then follow the streets to Place Saint-Melaine.",
     "fromStation": "From Rennes Train Station",
-    "fromStationDesc": "20 minutes on foot or 10 minutes by bus (lines C1, C2, 56, stop at 'Saint-Mélaine'). Exit from north side of station, cross historic center.",
+    "fromStationDesc": "Leave the station on the north side and use the walking map to choose a park entrance. Check the STAR journey planner if you prefer public transport.",
     "fromAirport": "From Rennes Bretagne Airport",
-    "fromAirportDesc": "Take bus C6 to the city center (about 20 mins), then transfer to Metro Line A to 'Sainte-Anne', 5 mins on foot.",
+    "fromAirportDesc": "Check the airport’s current connections and the STAR journey planner for your arrival date.",
     "publicTransport": "Public Transport",
-    "publicTransportDesc": "Metro line A: stop at 'Sainte-Anne', then 5 minutes on foot. STAR buses: many bus lines stop at 'Saint-Mélaine' near the park.",
+    "publicTransportDesc": "Take metro line a or b to Sainte-Anne and follow Rue Saint-Melaine to the park. STAR buses also serve Thabor and Fossés. Check current routes before leaving.",
     "walking": "Walking",
     "walkingDesc": "Perfectly integrated into Rennes city center. Combine with visit to historic center, Saint-Pierre Cathedral and Parliament of Brittany.",
     "driving": "Driving & Parking",
-    "drivingDesc": "Limited parking in the area. Recommended parking: 'Saint-Mélaine' parking or 'Charles de Gaulle' parking. Park is accessible by car, but Rennes historic center is very walkable."
+    "drivingDesc": "Destination Rennes lists Parking Kléber and parking at Place Saint-Melaine. Check posted rates and availability."
   },
   "route": {
     "title": "Recommended Walking Route",
-    "overview": "Enter from Place Saint-Mélaine, visit the French garden first, continue to the rose garden, go down to the English garden and pond, visit the tropical greenhouses, and finish with the arboretum. Allow 2-3 hours for a complete visit.",
+    "overview": "Start at Place Saint-Melaine for the formal garden. Continue to the rose garden and the paths of the English garden, then look for the botanical beds. Use the official park plan to choose an exit.",
     "steps": [
       "Enter through main entrance at Place Saint-Mélaine, admire the façade of Saint-Melaine Church",
       "Stroll through the French garden, admire the trimmed boxwood and perspective views",
       "Visit the rose garden (best period: May to October)",
       "Go down to the English garden and its pond with ducks",
-      "Explore the tropical greenhouses (orchids, cacti, tropical plants)",
+      "Look for the orangery and the music pavilion from the garden paths",
       "Visit the bird cage and observe various bird species",
       "Continue to the arboretum and centennial trees",
-      "Take a break at the park café (open seasonally)",
+      "Return toward the historic centre via Place Saint-Melaine",
       "Finish with the botanical garden and rare tree species",
       "Exit via Avenue Jean Janvier, direction city center"
     ]
@@ -147,15 +148,15 @@
     "spots": [
       {
         "name": "Rose Garden",
-        "desc": "The rose garden with over 2,000 roses, magnificent in spring and summer"
+        "desc": "In bloom, photograph the rose beds from an open path."
       },
       {
         "name": "French Garden",
         "desc": "Perfect geometric perspectives, ideal for architectural photography"
       },
       {
-        "name": "Tropical Greenhouses",
-        "desc": "Beautiful glass architecture, lush interior with tropical plants"
+        "name": "Music pavilion",
+        "desc": "The posts and roof make a repeating pattern from the garden path."
       },
       {
         "name": "Pond",
@@ -232,33 +233,7 @@
   "reviews": {
     "title": "Visitor Reviews",
     "declaration": "Visitor feedback can be viewed via Google Maps (external link).",
-    "moreReviews": "View more reviews on Google Maps",
-    "items": [
-      {
-        "name": "Marie Dupont",
-        "date": "May 2026",
-        "rating": 5,
-        "text": "An absolutely magnificent park! The rose garden is exceptional in May-June. A true oasis of calm in the city center. I highly recommend it!"
-      },
-      {
-        "name": "Jean Lefevre",
-        "date": "April 2026",
-        "rating": 5,
-        "text": "Discovered by chance while strolling. What a beautiful surprise! The garden architecture is superb. Not to be missed if you visit Rennes."
-      },
-      {
-        "name": "Sophie Martin",
-        "date": "March 2026",
-        "rating": 5,
-        "text": "Beautiful park with great plant diversity. Free and open to all. We combined it with a visit to the historic center - perfect day in Rennes!"
-      },
-      {
-        "name": "Pierre Leclerc",
-        "date": "February 2026",
-        "rating": 5,
-        "text": "As a Rennais, Thabor is my favorite park. It represents true Rennes - green, elegant and welcoming. A gem of the city."
-      }
-    ]
+    "moreReviews": "Read reviews on Google Maps"
   },
   "mapSection": {
     "title": "Location & Map of Parc du Thabor in Rennes",
@@ -347,7 +322,12 @@
   },
   "breadcrumb": {
     "ariaLabel": "Location breadcrumb",
-    "items": ["Parc du Thabor", "Rennes", "Brittany", "France"]
+    "items": [
+      "Parc du Thabor",
+      "Rennes",
+      "Brittany",
+      "France"
+    ]
   },
   "seo": {
     "jsonLdDescription": "Comprehensive visitor guide to Parc du Thabor in Rennes, Brittany, France."
@@ -390,19 +370,19 @@
       },
       {
         "q": "Is Parc du Thabor free to visit?",
-        "a": "Yes, Parc du Thabor is a public municipal park and it is completely free to visit year-round. The tropical greenhouses and the bird cage are also free during opening hours."
+        "a": "Yes. The municipal park is free to enter year-round."
       },
       {
         "q": "What are the opening hours of Parc du Thabor?",
-        "a": "The park is open year-round on a seasonal schedule: 07:30–18:30 from October 1 to February 28, 07:30–20:00 in March–April, 07:30–20:30 in May–August, and 07:30–20:00 in September. The tropical greenhouses close at 17:00 in winter and 19:00 in summer."
+        "a": "The usual hours are 07:30–18:30 from October through February, 07:30–20:00 in March and April, 07:30–20:30 from May through August, and 07:30–20:00 in September. Check closure notices in bad weather."
       },
       {
         "q": "What is there to see at Parc du Thabor?",
-        "a": "Visitors can discover a formal French garden, a romantic English garden with a pond, a rose garden of more than 2,000 roses, tropical greenhouses, a bird cage, an arboretum, a botanical garden and children's play areas."
+        "a": "Look for the formal French garden, the paths of the English garden, the rose and botanical collections, the aviary and the children’s play area."
       },
       {
         "q": "How do I get from Rennes city centre or train station to Parc du Thabor?",
-        "a": "From the Place de la Mairie the park is about a 10-minute walk. From Rennes train station count about 20 minutes on foot, or take STAR buses C1, C2 or 56 to the Saint-Mélaine stop near the park."
+        "a": "Use Rue Saint-Melaine from Sainte-Anne (metro lines a and b). From the train station, use the walking map from the north exit or check a current STAR route."
       },
       {
         "q": "What can I visit near Parc du Thabor?",
@@ -507,19 +487,19 @@
       "wind56Items": "Hats can blow away – keep a firm hold on loose items.",
       "wind7Risk": "Strong winds – keep clear of big trees and pergolas (falling branches).",
       "wind7Plan": "In gusts, stick to tree-lined paths and sheltered spots.",
-      "popHighPlan": "Rain is likely – mix in the greenhouses and orangery and keep an umbrella handy.",
+      "popHighPlan": "Bring rain gear and keep the outdoor circuit flexible.",
       "drizzlePlan": "Light drizzle – paths turn slippery; take care on steps and slopes.",
       "drizzleItems": "A compact umbrella.",
-      "rainPlan": "Rain will dampen outdoor exploring – focus on the greenhouses and covered spots.",
+      "rainPlan": "Take a shorter outdoor route or schedule a museum visit.",
       "rainItems": "A compact umbrella.",
       "heavyRisk": "Heavy rain today – puddles may form on lower paths; don't shelter under trees.",
-      "heavyPlan": "When the rain is heavy, wait it out under cover (greenhouses, orangery).",
+      "heavyPlan": "Pause your outdoor plans and check local weather notices.",
       "heavyItems": "A raincoat (easier than a big umbrella in wet weather).",
       "stormRisk": "Thunderstorms – never shelter under a tree and keep away from open areas by the ponds.",
       "stormPlan": "Stay under cover while the storm passes, then continue your visit.",
       "fogRisk": "Fog is reducing visibility – slow down on slopes and pondside paths.",
-      "fogPlan": "Views will be limited – enjoy the greenhouses while the fog clears.",
-      "snowPlan": "Snow – watch your step, keep warm and favour a route through the greenhouses.",
+      "fogPlan": "Visibility may be limited. Keep to familiar paths and check signs at junctions.",
+      "snowPlan": "Allow for slippery surfaces and check local advisories before leaving.",
       "defaultDress": "Dress simply for the season.",
       "defaultPlan": "The park is made for a gentle stroll."
     }
@@ -543,7 +523,7 @@
     "summer": {
       "season": "Summer · Jun-Aug",
       "climate": "About 13-25 °C, with occasional heatwaves above 30 °C; drier spells mixed with thunderstorms.",
-      "garden": "The rose garden peaks from early June; tropical greenhouses, pond and flowerbeds are at their most lush.",
+      "garden": "Watch for roses in bloom and seasonal planting around the beds.",
       "wildlife": "Wildfowl and ducklings on the pond; butterflies and dragonflies around the flowerbeds.",
       "crowd": "The busiest months, especially weekends and school holidays. Come early morning or late afternoon, and bring water and sun protection."
     },
@@ -557,9 +537,9 @@
     "winter": {
       "season": "Winter · Dec-Feb",
       "climate": "About 3-9 °C; frequent rain, occasional frost and rare snow.",
-      "garden": "The structure of the French garden and the old trees is clearly visible; the greenhouses feel especially welcoming.",
+      "garden": "The outlines of the formal garden and the mature trees are particularly visible.",
       "wildlife": "Wintering birds use the trees and the pond; the aviary is a good warm stop.",
-      "crowd": "The quietest months with short daylight - plan a midday visit and combine it with the greenhouses."
+      "crowd": "With short days, plan around the seasonal closing time."
     }
   },
   "visitPlans": {
@@ -575,7 +555,7 @@
           "Start at the main entrance facing Saint-Melaine Church and cross the French garden.",
           "Continue to the rose garden (at its best from May to October).",
           "Walk down to the English garden and the duck pond for a rest stop.",
-          "Discover the tropical greenhouses, then the bird cage.",
+          "Look for the music pavilion and continue toward the aviary.",
           "Stroll back through the arboretum and exit toward the city centre."
         ]
       },
@@ -602,7 +582,7 @@
           "Start on the lawns of the French garden where children can run safely.",
           "Visit the duck pond - a favourite stop for young visitors (watch from the edge).",
           "Use the children's play areas for a longer break.",
-          "On cooler days, the tropical greenhouses make a warm, interesting indoor stop.",
+          "For a change of pace, look at the botanical labels or shorten the route if it is cold.",
           "Pack a simple picnic for the benches and lawns."
         ],
         "tips": "Allow generous extra time, and check the on-site map for toilets and nearby facilities."
@@ -613,7 +593,7 @@
         "steps": [
           "Shoot the rose garden at opening time for clean compositions.",
           "Capture the pond reflections and wildfowl in the English garden.",
-          "Work close-ups and detail shots inside the greenhouses.",
+          "Try close-ups of the garden details from an open path.",
           "Move on to the aviary and the arboretum for birds and tree textures.",
           "Stay on the paths and respect the flowerbeds while shooting."
         ],
@@ -705,6 +685,6 @@
   },
   "officialManagement": {
     "title": "About Parc du Thabor",
-    "text": "Parc du Thabor is a beautiful municipal park located in the heart of Rennes, designed by landscape architect Denis Bühler in the 19th century. Covering 10 hectares, it combines a geometric French garden and a more natural English garden.\n\nThe park is managed by the City of Rennes and is an important part of the Breton capital's green heritage. It welcomes hundreds of thousands of visitors each year, attracted by the beautiful rose garden, tropical greenhouses and arboretum."
+    "text": "The City of Rennes manages this municipal park through its Parks and Biodiversity Department. The city publishes seasonal opening hours and information on its public gardens."
   }
 }

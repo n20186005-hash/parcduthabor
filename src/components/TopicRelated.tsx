@@ -1,4 +1,5 @@
 const TOPIC_PAGES = [
+  { slug: 'alentours', href: '/fr/alentours', label: 'Jardins et monuments autour du Thabor' },
   { slug: 'horaires', href: '/fr/horaires', label: 'Horaires d’ouverture' },
   { slug: 'acces', href: '/fr/acces', label: 'Comment venir' },
   { slug: 'roseraie', href: '/fr/roseraie', label: 'La roseraie' },

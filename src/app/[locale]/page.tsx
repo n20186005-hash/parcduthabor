@@ -1,4 +1,8 @@
-import { setRequestLocale } from 'next-intl/server';
+import { NearbyCards } from '@/components/nearby/NearbyGuide';
+import type { NearbyLocale } from '@/lib/nearby/types';
+import { getTranslations, setRequestLocale } from 'next-intl/server';
+import JsonLd from '@/components/JsonLd';
+import { faqSchema, touristAttractionSchema } from '@/lib/site';
 import Header from '@/components/Header';
 import Hero from '@/components/Hero';
 import Intro from '@/components/Intro';
@@ -30,9 +34,13 @@ export default async function HomePage({
 }) {
   const { locale } = await params;
   setRequestLocale(locale);
+  const messages = await getTranslations({ locale });
+  const questions = messages.raw('faq.items') as { q: string; a: string }[];
 
   return (
     <>
+      <JsonLd data={touristAttractionSchema(messages('seo.jsonLdDescription'))} />
+      <JsonLd data={faqSchema(questions)} />
       <Header />
       <main>
         <Hero />
@@ -50,6 +58,7 @@ export default async function HomePage({
         <PhotoSpotsSection />
         <HotelsSection />
         <FacilitiesSection />
+        <NearbyCards locale={locale as NearbyLocale} home />
         <Gallery />
         <Reviews />
         <FaqSection />

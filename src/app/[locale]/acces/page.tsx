@@ -7,6 +7,8 @@ import { SITE } from '@/lib/site';
 
 const baseUrl = 'https://parcduthabor.com';
 
+export const dynamicParams = false;
+
 export function generateStaticParams() {
   return [{ locale: 'fr' }];
 }
@@ -41,7 +43,7 @@ export default async function AccesPage() {
 
   return (
     <>
-      <Header />
+      <Header solid />
       <main>
         <section className="section-padding pt-28">
           <div className="max-w-4xl mx-auto">

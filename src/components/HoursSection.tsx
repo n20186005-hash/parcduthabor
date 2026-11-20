@@ -1,11 +1,11 @@
 'use client';
 
 import { useLocale, useTranslations } from 'next-intl';
-import type { ReactNode } from 'react';
+import { useEffect, useState } from 'react';
 
 // Returns the index of the currently active seasonal period (0-3) for a date.
 function currentPeriodIndex(date: Date): number {
-  const m = date.getMonth(); // 0 = Jan
+  const m = Number(new Intl.DateTimeFormat('en', { timeZone: 'Europe/Paris', month: 'numeric' }).format(date)) - 1;
   if (m === 8) return 3; // September
   if (m >= 2 && m <= 3) return 1; // March–April
   if (m >= 4 && m <= 7) return 2; // May–August
@@ -16,8 +16,9 @@ export default function HoursSection() {
   const t = useTranslations('hours');
   const locale = useLocale();
   const seasonal = t.raw('seasonal') as { period: string; time: string }[];
-  const active = currentPeriodIndex(new Date());
-  const activeTime = seasonal[active]?.time;
+  const [active, setActive] = useState<number>();
+  useEffect(() => setActive(currentPeriodIndex(new Date())), []);
+  const activeTime = active === undefined ? undefined : seasonal[active]?.time;
 
   return (
     <section className="section-padding">
@@ -90,7 +91,7 @@ export default function HoursSection() {
                           className="ml-2 text-xs px-2 py-0.5 rounded-full"
                           style={{ background: 'var(--accent)', color: 'var(--accent-contrast)' }}
                         >
-                          Actuel
+                          {t('activePeriod')}
                         </span>
                       )}
                     </td>

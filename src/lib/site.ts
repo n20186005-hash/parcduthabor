@@ -36,7 +36,7 @@ export const SITE = {
   /** {{NEARBY_LANDMARK_2}} */
   nearbyLandmark2: 'Parliament of Brittany (Palais du Parlement de Bretagne)',
   /** {{GOVT_TOURISM_URL}} */
-  tourismUrl: 'https://www.tourisme-rennes.com/',
+  tourismUrl: 'https://www.tourisme-rennes.com/sortir/parc-du-thabor/',
   /** Canonical hero image (also used as og:image / schema image) */
   heroImagePath: '/gallery/parc-du-thabor-6.jpg',
   phone: '+33 2 23 62 19 40',

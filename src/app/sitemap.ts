@@ -1,3 +1,5 @@
+import { nearbyAlternates, nearbyPath, nearbyPlaces } from '@/lib/nearby';
+import { nearbyLocales } from '@/lib/nearby/types';
 import type { MetadataRoute } from 'next';
 
 const base = 'https://parcduthabor.com';
@@ -46,6 +48,15 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: 'monthly',
       priority,
     });
+  }
+
+  for (const locale of nearbyLocales) {
+    for (const slug of [undefined, ...nearbyPlaces.map((place) => place.slug)]) {
+      entries.push({
+        url: `${base}${nearbyPath(locale, slug)}`,
+        alternates: { languages: nearbyAlternates(slug) },
+      });
+    }
   }
 
   return entries;

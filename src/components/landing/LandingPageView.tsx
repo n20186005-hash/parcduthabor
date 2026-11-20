@@ -1,4 +1,6 @@
+import { NearbyCards } from '@/components/nearby/NearbyGuide';
 import { SITE } from '@/lib/site';
+import { nearbyUI } from '@/lib/nearby/ui';
 import type { LandingContent } from '@/lib/landing-content';
 
 function mapEmbedSrc(locale: string): string {
@@ -28,18 +30,18 @@ export default function LandingPageView({ content }: { content: LandingContent }
       >
         <div className="max-w-5xl mx-auto flex items-center justify-between gap-4">
           <a
-            href="/fr"
+            href={`/${content.locale}`}
             className="font-display font-semibold tracking-tight"
             style={{ color: 'var(--text-primary)' }}
           >
             Parc du Thabor
           </a>
           <a
-            href="/fr"
+            href={`/${content.locale}/alentours`}
             className="text-sm font-medium"
             style={{ color: 'var(--accent)' }}
           >
-            {content.topLinkLabel}
+            {nearbyUI[content.locale].explore}
           </a>
         </div>
       </header>
@@ -285,6 +287,7 @@ export default function LandingPageView({ content }: { content: LandingContent }
             </div>
           </div>
         </section>
+        <NearbyCards locale={content.locale} home />
       </main>
 
       <footer className="px-4 sm:px-6 py-8" style={{ background: 'var(--bg-tertiary)', borderTop: '1px solid var(--border-color)' }}>

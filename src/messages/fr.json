@@ -1,7 +1,7 @@
 {
   "meta": {
-    "title": "Parc du Thabor à Rennes : horaires, accès et visite",
-    "description": "Préparez votre visite du Parc du Thabor à Rennes : horaires d'ouverture selon la saison, entrée gratuite, accès, roseraie, jardins et conseils pratiques."
+    "title": "Parc du Thabor à Rennes | Horaires, accès et visite",
+    "description": "Préparez votre visite gratuite du parc du Thabor à Rennes. Retrouvez les horaires selon la saison, les entrées, la roseraie et les idées de promenades alentour."
   },
   "header": {
     "home": "Accueil",
@@ -20,15 +20,15 @@
   },
   "intro": {
     "title": "À propos du Parc du Thabor (Rennes)",
-    "lead": "Bienvenue au **Parc du Thabor**, largement reconnu comme le **poumon vert de Rennes**. Situé au cœur de **Rennes**, en **Bretagne**, **France**, ce parc et jardin botanique du XVIIIe siècle est l'un des plus beaux jardins publics du pays et constitue un lieu de référence pour les voyageurs visitant la région.",
-    "description": "Situé en plein cœur de Rennes, le Parc du Thabor est un véritable havre de paix de 10 hectares, considéré comme l'un des plus beaux jardins de France. Autrefois un jardin monastique appartenant à l'abbaye Saint-Melaine, il a été aménagé au XIXe siècle par l'architecte paysagiste Denis Bühler.\n\nLe parc se divise en plusieurs espaces distincts : un jardin à la française géométrique, un jardin à l'anglaise plus sauvage, une magnifique roseraie comptant plus de 2 000 rosiers, des serres tropicales abritant des plantes exotiques, et une volière où vivent des oiseaux de diverses espèces.\n\nL'entrée principale se fait par la Place Saint-Mélaine. L'architecture du parc reflète le savoir-faire paysager français, tout en intégrant des éléments botaniques variés. C'est un lieu prisé des Rennais et des touristes pour la promenade, le repos et la découverte de la flore.\n\nLe parc dispose également d'un café-restaurant ouvert durant les beaux jours, et d'espaces de jeux pour les enfants. De nombreux événements culturels y sont organisés tout au long de l'année.",
+    "lead": "Le Parc du Thabor est un jardin municipal et botanique au centre de Rennes. La place Saint-Melaine donne accès au jardin à la française et la rue de la Palestine dessert le côté est.",
+    "description": "Ancien jardin de l’abbaye bénédictine Saint-Melaine, le parc a été aménagé au XIXe siècle par Denis Bühler. Sur une dizaine d’hectares, le jardin à la française, le parc à l’anglaise, la roseraie et la collection botanique offrent plusieurs parcours. Cherchez aussi la volière, la grotte, le kiosque à musique et l’orangerie.",
     "visitGuide": {
       "title": "Conseils de visite",
       "items": [
         "Ouvert tous les jours, accès libre et gratuit",
         "Idéal pour un pique-nique ou une promenade en famille",
         "La roseraie est magnifique de mai à octobre",
-        "Les serres tropicales se visitent gratuitement aux heures d'ouverture",
+        "Pour éviter le grand escalier, utilisez l’entrée place Saint-Melaine ou rue de la Palestine.",
         "Accès facile depuis le centre-ville de Rennes à pied ou en transports"
       ]
     },
@@ -36,8 +36,8 @@
       "title": "Points forts",
       "items": [
         "10 hectares de jardins classés parmi les plus beaux de France",
-        "Roseraie avec plus de 2 000 rosiers et 150 variétés",
-        "Serres tropicales abritant des plantes exotiques et des cactus",
+        "Roseraie aux nombreuses variétés",
+        "Orangerie et kiosque à musique",
         "Cages à oiseaux avec diverses espèces d'oiseaux",
         "Jardin botanique avec des essences rares et un arboretum"
       ]
@@ -59,12 +59,12 @@
       {
         "id": "design",
         "title": "Conception et architecture",
-        "content": "Le génie de Denis Bühler a consisté à articuler deux styles de jardins contrastés mais complémentaires :\n\n1. Le jardin à la française : géométrique, ordonné, avec des buis taillés et des perspectives axées sur l'église Saint-Melaine\n2. Le jardin à l'anglaise : plus libre, imitant la nature sauvage, avec un plan d'eau et des essences d'arbres variées\n\nCette dualité est la signature du parc. On y trouve également une orangerie du XVIIIe siècle, des serres du XIXe siècle, et de nombreux éléments d'architecture paysagère qui en font un site classé."
+        "content": "Denis Bühler a associé un jardin à la française, géométrique, à un jardin à l’anglaise aux allées sinueuses. Les parterres ordonnés contrastent avec la grotte, les pentes et les jeux d’eau."
       },
       {
         "id": "botanical",
         "title": "Richesses botaniques",
-        "content": "Le Parc du Thabor n'est pas seulement un lieu de promenade, c'est aussi un jardin botanique riche de plusieurs milliers d'espèces végétales. La roseraie, créée dans les années 1960, est l'une des plus belles de l'Ouest de la France.\n\nLes serres tropicales, restaurées récemment, abritent des collections de plantes des zones chaudes : cactus, orchidées, bananiers, et bien d'autres espèces fascinantes. L'arboretum compte des arbres centenaires et des essences rares, offrant un véritable inventaire de la biodiversité végétale."
+        "content": "Prenez le temps de lire les étiquettes de la collection botanique et de comparer les formes et couleurs des roses en période de floraison."
       }
     ]
   },
@@ -88,7 +88,7 @@
   },
   "hours": {
     "title": "Horaires d'ouverture du Parc du Thabor",
-    "intro": "Le parc est ouvert toute l'année, du lever au coucher du soleil selon une grille saisonnière. Entrée libre et gratuite.",
+    "intro": "Le parc ouvre tous les jours selon une grille saisonnière. L’entrée est libre et gratuite.",
     "tableTitle": "Horaires par période de l'année",
     "periodLabel": "Période",
     "hoursLabel": "Horaires du parc",
@@ -98,9 +98,10 @@
       { "period": "1er mai – 31 août", "time": "07:30 – 20:30" },
       { "period": "1er septembre – 30 septembre", "time": "07:30 – 20:00" }
     ],
-    "greenhouseTitle": "Serres tropicales",
-    "greenhouseTime": "Ouvertes pendant les heures du parc ; fermeture des serres à 17h en hiver et 19h en été.",
-    "tip": "Les horaires peuvent être adaptés en cas de mauvais temps. Source : Office de Tourisme de Rennes (tourisme-rennes.com)."
+    "greenhouseTitle": "Orangerie",
+    "greenhouseTime": "Consultez la programmation si vous souhaitez voir une exposition ou assister à un événement dans l’orangerie.",
+    "tip": "Les horaires peuvent être adaptés en cas de mauvais temps. Source : Office de Tourisme de Rennes (tourisme-rennes.com).",
+    "activePeriod": "Période en cours"
   },
   "tickets": {
     "title": "Tarifs",
@@ -108,36 +109,36 @@
     "parkPrice": "Entrée gratuite, accès libre toute l'année",
     "parking": "Stationnement",
     "parkingPrice": "Parking payant à proximité, transports en commun fortement recommandés",
-    "greenhouse": "Serres tropicales",
-    "greenhousePrice": "Entrée gratuite, ouvert aux heures d'ouverture du parc"
+    "greenhouse": "Orangerie",
+    "greenhousePrice": "Consultez les conditions de chaque événement."
   },
   "transport": {
     "title": "Comment s'y rendre",
     "fromCenter": "Depuis le centre-ville (Place de la Mairie)",
-    "fromCenterDesc": "À 10 minutes à pied. Suivre les panneaux « Parc Thabor » ou « Saint-Mélaine ». Traversez la Vilaine par le Pont de Strasbourg, puis remontez vers la Place Saint-Mélaine.",
+    "fromCenterDesc": "De la place de la Mairie, dirigez-vous vers le Parlement de Bretagne, puis rejoignez l’entrée place Saint-Melaine.",
     "fromStation": "Depuis la Gare de Rennes",
-    "fromStationDesc": "À 20 minutes à pied ou 10 minutes en bus (lignes C1, C2, 56, arrêt « Saint-Mélaine »). Sortie nord de la gare, traverser le centre historique.",
+    "fromStationDesc": "Sortez de la gare côté nord et choisissez une entrée du parc sur la carte piétonne. Pour les transports en commun, consultez l’itinéraire STAR du jour.",
     "fromAirport": "Depuis l'aéroport de Rennes Bretagne",
-    "fromAirportDesc": "Prenez le bus C6 jusqu'au centre-ville (environ 20 min), puis prenez le métro ligne A jusqu'à « Sainte-Anne », à 5 min à pied.",
+    "fromAirportDesc": "Vérifiez les correspondances de l’aéroport et l’itinéraire STAR pour votre jour d’arrivée.",
     "publicTransport": "Transports en commun",
-    "publicTransportDesc": "Métro ligne a : arrêt « Sainte-Anne », puis 5 min à pied. Bus STAR : nombreuses lignes desservent l'arrêt « Saint-Mélaine » à proximité du parc.",
+    "publicTransportDesc": "Les lignes a et b du métro desservent Sainte-Anne. Rejoignez le parc par la rue Saint-Melaine. Les arrêts de bus Thabor et Fossés sont également indiqués par l’Office de tourisme.",
     "walking": "À pied",
     "walkingDesc": "Parfaitement intégré au centre-ville de Rennes. Combinez avec la visite du centre historique, de la Cathédrale Saint-Pierre et du Parlement de Bretagne.",
     "driving": "En voiture et stationnement",
-    "drivingDesc": "Stationnement limité dans le quartier. Parkings conseillés : Parking « Saint-Mélaine » ou Parking « Charles de Gaulle ». Le parc est accessible en voiture, mais le centre historique de Rennes est très piéton."
+    "drivingDesc": "L’Office de tourisme indique le parking Kléber et le stationnement place Saint-Melaine. Vérifiez les tarifs et la disponibilité."
   },
   "route": {
     "title": "Itinéraire de visite recommandé",
-    "overview": "Entrée par la Place Saint-Mélaine, visitez d'abord le jardin à la française, poursuivez par la roseraie, descendez vers le jardin à l'anglaise et le plan d'eau, visitez les serres tropicales, et terminez par l'arboretum. Prévoyez 2 à 3 heures pour une visite complète.",
+    "overview": "Entrez place Saint-Melaine pour le jardin à la française. Poursuivez vers la roseraie, les allées du jardin à l’anglaise et les collections botaniques. Consultez le plan officiel pour choisir votre sortie.",
     "steps": [
       "Entrée principale par la Place Saint-Mélaine, admirez la façade de l'église Saint-Melaine",
       "Parcourez le jardin à la française avec ses buis taillés et ses perspectives",
       "Visitez la roseraie (meilleure période : mai à octobre)",
       "Descendez vers le jardin à l'anglaise et son plan d'eau aux canards",
-      "Explorez les serres tropicales (orchidées, cactus, plantes exotiques)",
+      "Repérez l’orangerie et le kiosque à musique depuis les allées",
       "Visitez la volière et observez les diverses espèces d'oiseaux",
       "Poursuivez vers l'arboretum et ses arbres centenaires",
-      "Faites une pause au café du parc (ouvert en saison)",
+      "Revenez vers le centre historique par la place Saint-Melaine",
       "Terminez par le jardin botanique et ses essences rares",
       "Sortie par l'avenue Jean Janvier, direction centre-ville"
     ]
@@ -147,15 +148,15 @@
     "spots": [
       {
         "name": "Roseraie",
-        "desc": "La roseraie avec plus de 2 000 rosiers, magnifique au printemps et en été"
+        "desc": "En période de floraison, cadrez les massifs depuis les allées ouvertes."
       },
       {
         "name": "Jardin à la française",
         "desc": "Perspectives géométriques parfaites, idéales pour la photographie architecturale"
       },
       {
-        "name": "Serres tropicales",
-        "desc": "Architecture de verre magnifique, intérieur luxuriant avec plantes exotiques"
+        "name": "Kiosque à musique",
+        "desc": "Depuis l’allée, cadrez le rythme des poteaux et la silhouette du toit."
       },
       {
         "name": "Plan d'eau",
@@ -232,33 +233,7 @@
   "reviews": {
     "title": "Avis des visiteurs",
     "declaration": "Les commentaires des visiteurs peuvent être consultés via Google Maps (lien externe).",
-    "moreReviews": "Voir plus d'avis sur Google Maps",
-    "items": [
-      {
-        "name": "Marie Dupont",
-        "date": "Mai 2026",
-        "rating": 5,
-        "text": "Un parc absolument magnifique ! La roseraie est exceptionnelle en mai-juin. Un vrai havre de paix en plein centre-ville. Je recommande vivement !"
-      },
-      {
-        "name": "Jean Lefevre",
-        "date": "Avril 2026",
-        "rating": 5,
-        "text": "Découvert par hasard en me promenant. Quelle belle surprise ! L'architecture des jardins est superbe. À ne pas manquer si vous visitez Rennes."
-      },
-      {
-        "name": "Sophie Martin",
-        "date": "Mars 2026",
-        "rating": 5,
-        "text": "Magnifique parc avec une belle diversité de plantes. C'est gratuit et ouvert à tous. Nous avons combiné avec la visite du centre historique - parfait pour une journée à Rennes !"
-      },
-      {
-        "name": "Pierre Leclerc",
-        "date": "Février 2026",
-        "rating": 5,
-        "text": "En tant que Rennais, le Thabor est mon parc préféré. Il représente le vrai Rennes - vert, élégant et accueillant. Un joyau de la ville."
-      }
-    ]
+    "moreReviews": "Lire les avis sur Google Maps"
   },
   "mapSection": {
     "title": "Localisation et carte du Parc du Thabor à Rennes",
@@ -347,7 +322,12 @@
   },
   "breadcrumb": {
     "ariaLabel": "Fil d'Ariane de localisation",
-    "items": ["Parc du Thabor", "Rennes", "Bretagne", "France"]
+    "items": [
+      "Parc du Thabor",
+      "Rennes",
+      "Bretagne",
+      "France"
+    ]
   },
   "seo": {
     "jsonLdDescription": "Guide de visite complet du Parc du Thabor à Rennes, en Bretagne, France."
@@ -390,19 +370,19 @@
       },
       {
         "q": "L'entrée du Parc du Thabor est-elle gratuite ?",
-        "a": "Oui, le Parc du Thabor est un parc municipal public et son accès est entièrement gratuit toute l'année. Les serres tropicales et la volière sont également gratuites pendant les heures d'ouverture."
+        "a": "Oui. L’accès au parc municipal est gratuit toute l’année."
       },
       {
         "q": "Quels sont les horaires d'ouverture du Parc du Thabor ?",
-        "a": "Le parc est ouvert toute l'année selon une grille saisonnière : 07:30–18:30 du 1er octobre au 28 février, 07:30–20:00 en mars-avril, 07:30–20:30 en mai-août, et 07:30–20:00 en septembre. Les serres tropicales ferment à 17h en hiver et 19h en été."
+        "a": "Les horaires habituels sont de 7h30 à 18h30 d’octobre à février, de 7h30 à 20h en mars et avril, de 7h30 à 20h30 de mai à août et de 7h30 à 20h en septembre. Vérifiez les avis de fermeture par mauvais temps."
       },
       {
         "q": "Que voir au Parc du Thabor ?",
-        "a": "Les visiteurs peuvent découvrir un jardin à la française, un jardin à l'anglaise romantique avec plan d'eau, une roseraie de plus de 2 000 rosiers, des serres tropicales, une volière, un arboretum, un jardin botanique et des aires de jeux pour enfants."
+        "a": "Découvrez le jardin à la française, les allées du jardin à l’anglaise, la roseraie, les collections botaniques, la volière et l’aire de jeux."
       },
       {
         "q": "Comment se rendre au Parc du Thabor depuis le centre de Rennes ou la gare ?",
-        "a": "Depuis la place de la Mairie, le parc se rejoint en environ 10 minutes à pied. Depuis la gare de Rennes, comptez environ 20 minutes à pied, ou prenez les bus STAR C1, C2 ou 56 jusqu'à l'arrêt Saint-Mélaine, près du parc."
+        "a": "Depuis le métro Sainte-Anne (lignes a et b), suivez la rue Saint-Melaine. Depuis la gare, utilisez la carte piétonne à partir de la sortie nord ou consultez l’itinéraire STAR."
       },
       {
         "q": "Que peut-on visiter à proximité du Parc du Thabor ?",
@@ -507,19 +487,19 @@
       "wind56Items": "Les chapeaux peuvent s'envoler : tenez bien vos affaires.",
       "wind7Risk": "Vent très fort : tenez-vous éloigné des grands arbres et des tonnelles (risque de chutes de branches).",
       "wind7Plan": "Par rafales, privilégiez les allées arborées et les zones abritées.",
-      "popHighPlan": "Risque de pluie important : alternez avec les serres et l'orangerie et gardez un parapluie sur vous.",
+      "popHighPlan": "Prévoyez de quoi vous protéger de la pluie et gardez un parcours flexible.",
       "drizzlePlan": "Bruine : sentiers glissants, prudence sur les escaliers et les pentes.",
       "drizzleItems": "Un parapluie pliant.",
-      "rainPlan": "Pluie : la visite en plein air perd de son charme, misez sur les serres et les lieux couverts.",
+      "rainPlan": "Raccourcissez la promenade ou prévoyez la visite d’un musée.",
       "rainItems": "Un parapluie pliant.",
       "heavyRisk": "Fortes pluies : des flaques possibles dans les allées basses ; évitez de vous abriter sous les arbres.",
-      "heavyPlan": "Par forte pluie, attendez à l'abri (serres, orangerie).",
+      "heavyPlan": "Reportez la promenade et consultez les avis météorologiques locaux.",
       "heavyItems": "Un imperméable (plus pratique qu'un grand parapluie sous la pluie).",
       "stormRisk": "Orages : ne vous abritez jamais sous un arbre et éloignez-vous des espaces ouverts près des bassins.",
       "stormPlan": "Restez à l'abri pendant l'orage, puis reprenez tranquillement votre visite.",
       "fogRisk": "Brouillard : visibilité réduite, ralentissez sur les pentes et près des bassins.",
-      "fogPlan": "Le brouillard gêne les points de vue : profitez des serres en attendant qu'il se dissipe.",
-      "snowPlan": "Neige : prudence, surfaces glissantes ; privilégiez un circuit passant par les serres.",
+      "fogPlan": "La visibilité peut être réduite. Restez sur les chemins familiers et suivez la signalétique.",
+      "snowPlan": "Les sols peuvent être glissants. Consultez les avis locaux avant de partir.",
       "defaultDress": "Habillez-vous simplement selon la saison.",
       "defaultPlan": "Le parc se parcourt facilement à pied, sans se presser."
     }
@@ -543,7 +523,7 @@
     "summer": {
       "season": "Été · juin-août",
       "climate": "Environ 13-25 °C, avec quelques canicules au-delà de 30 °C ; périodes plus sèches entrecoupées d'orages.",
-      "garden": "La roseraie atteint son apogée dès début juin ; serres tropicales, plan d'eau et massifs sont au plus vert.",
+      "garden": "Cherchez les roses en fleurs et les plantations d’été dans les parterres.",
       "wildlife": "Oiseaux d'eau et canetons sur le plan d'eau ; papillons et libellules autour des massifs.",
       "crowd": "Les mois les plus fréquentés, surtout les week-ends et les vacances scolaires. Venez tôt le matin ou en fin d'après-midi, avec de l'eau et une protection solaire."
     },
@@ -557,9 +537,9 @@
     "winter": {
       "season": "Hiver · déc-fév",
       "climate": "Environ 3-9 °C ; pluies fréquentes, gelées occasionnelles et neige rare.",
-      "garden": "La structure du jardin à la française et des grands arbres se lit parfaitement ; les serres sont particulièrement accueillantes.",
+      "garden": "Le dessin du jardin à la française et les silhouettes des grands arbres ressortent.",
       "wildlife": "Les oiseaux hivernants fréquentent les arbres et le plan d'eau ; la volière est une belle étape au chaud.",
-      "crowd": "Les mois les plus calmes avec des journées courtes : prévoyez une visite en milieu de journée, en la combinant avec les serres."
+      "crowd": "Les journées sont courtes. Tenez compte de l’heure saisonnière de fermeture."
     }
   },
   "visitPlans": {
@@ -575,7 +555,7 @@
           "Commencez à l'entrée principale face à l'église Saint-Melaine et traversez le jardin à la française.",
           "Poursuivez vers la roseraie (à son meilleur de mai à octobre).",
           "Descendez vers le jardin à l'anglaise et le plan d'eau aux canards pour une pause.",
-          "Découvrez les serres tropicales, puis la volière.",
+          "Repérez le kiosque à musique puis continuez vers la volière.",
           "Revenez tranquillement par l'arboretum et sortez vers le centre-ville."
         ]
       },
@@ -602,7 +582,7 @@
           "Commencez sur les pelouses du jardin à la française, où les enfants peuvent courir en sécurité.",
           "Faites une halte au plan d'eau aux canards - un rendez-vous apprécié des petits (surveillez-les au bord).",
           "Profitez des aires de jeux pour enfants pour une pause plus longue.",
-          "Par temps frais, les serres tropicales offrent une étape intérieure intéressante.",
+          "Lisez les étiquettes botaniques ou raccourcissez le tour s’il fait froid.",
           "Prévoyez un pique-nique simple pour les bancs et les pelouses."
         ],
         "tips": "Prévoyez une marge de temps généreuse et repérez sur le plan les toilettes et les commodités à proximité."
@@ -613,7 +593,7 @@
         "steps": [
           "Photographiez la roseraie à l'ouverture pour des compositions épurées.",
           "Capturez les reflets du plan d'eau et les oiseaux d'eau dans le jardin à l'anglaise.",
-          "Travaillez les gros plans et les détails à l'intérieur des serres.",
+          "Cadrez des détails du jardin depuis les allées ouvertes.",
           "Continuez vers la volière et l'arboretum pour les oiseaux et les textures d'arbres.",
           "Restez sur les allées et respectez les massifs pendant vos prises de vue."
         ],
@@ -705,6 +685,6 @@
   },
   "officialManagement": {
     "title": "À propos du Parc du Thabor",
-    "text": "Le Parc du Thabor est un magnifique parc public situé en plein cœur de Rennes, aménagé au XIXe siècle par l'architecte paysagiste Denis Bühler. D'une superficie de 10 hectares, il combine un jardin à la française géométrique et un jardin à l'anglaise plus sauvage.\n\nLe parc est géré par la Ville de Rennes et constitue un élément important du patrimoine vert de la capitale bretonne. Il accueille chaque année des centaines de milliers de visiteurs, séduits par la beauté de sa roseraie, de ses serres tropicales et de son arboretum."
+    "text": "Le parc municipal est géré par la Ville de Rennes, via la Direction des jardins et de la biodiversité. La Ville publie ses horaires saisonniers et les informations sur ses jardins publics."
   }
 }

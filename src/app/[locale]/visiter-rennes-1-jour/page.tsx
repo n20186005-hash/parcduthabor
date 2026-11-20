@@ -5,6 +5,8 @@ import TopicRelated from '@/components/TopicRelated';
 
 const baseUrl = 'https://parcduthabor.com';
 
+export const dynamicParams = false;
+
 export function generateStaticParams() {
   return [{ locale: 'fr' }];
 }
@@ -38,7 +40,7 @@ const steps = [
   {
     time: 'Après-midi · 14 h – 17 h',
     title: 'Parc du Thabor (le clou de la visite)',
-    body: 'Rejoignez le Parc du Thabor, à deux pas du centre. Comptez 2 à 3 h pour le jardin à la française, la roseraie, les serres tropicales et la volière. Entrée libre et gratuite — l’étape la plus reposante et la plus photogénique de la journée.',
+    body: 'Rejoignez le Parc du Thabor, à deux pas du centre. Comptez 2 à 3 h pour le jardin à la française, la roseraie, le jardin botanique et la volière. Entrée libre et gratuite — l’étape la plus reposante et la plus photogénique de la journée.',
   },
   {
     time: 'Fin d’après-midi · 17 h – 19 h',
@@ -55,7 +57,7 @@ const steps = [
 export default function VisiterPage() {
   return (
     <>
-      <Header />
+      <Header solid />
       <main>
         <section className="section-padding pt-28">
           <div className="max-w-4xl mx-auto">

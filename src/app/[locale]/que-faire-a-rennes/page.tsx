@@ -5,6 +5,8 @@ import TopicRelated from '@/components/TopicRelated';
 
 const baseUrl = 'https://parcduthabor.com';
 
+export const dynamicParams = false;
+
 export function generateStaticParams() {
   return [{ locale: 'fr' }];
 }
@@ -30,10 +32,12 @@ const groups = [
     items: [
       {
         name: 'Parc du Thabor',
-        desc: 'Notre coup de cœur et point de départ idéal : 10 hectares de jardins, roseraie, serres et volière, entrée libre et gratuite, à deux pas du centre.',
+        href: '/fr',
+        desc: 'Notre coup de cœur et point de départ idéal : 10 hectares de jardins, roseraie, jardin botanique et volière, entrée libre et gratuite, à deux pas du centre.',
       },
       {
         name: 'Parc des Gayeulles',
+        href: '/fr/alentours/parc-gayeulles',
         desc: 'Grand parc au nord de la ville, autour d’un étang, avec activités de loisirs en famille (mini-golf, accrobranche…).',
       },
     ],
@@ -43,14 +47,17 @@ const groups = [
     items: [
       {
         name: 'Parlement de Bretagne',
-        desc: 'Joyau de l’architecture classique du XVIIᵉ siècle, sur la place du même nom. Sa façade illuminée le soir est un spectacle à ne pas manquer.',
+        href: '/fr/alentours/parlement-bretagne',
+        desc: 'Joyau de l’architecture classique du XVIIᵉ siècle, sur la place du même nom. Le palais abrite toujours la Cour d’appel.',
       },
       {
         name: 'Cathédrale Saint-Pierre',
-        desc: 'Cathédrale gothique reconstruite après l’incendie de 1754, au cœur de la ville.',
+        href: '/fr/alentours/cathedrale-saint-pierre',
+        desc: 'Cathédrale dont la nef et le décor évoquent les basiliques romaines, près des Portes mordelaises.',
       },
       {
         name: 'Centre historique',
+        href: '/fr/alentours/portes-mordelaises',
         desc: 'Ruelles à colombages (rue du Chêne, rue de la Psalette) et Tour Duchesne, témoins des fortifications anciennes.',
       },
     ],
@@ -60,18 +67,22 @@ const groups = [
     items: [
       {
         name: 'Les Champs Libres',
+        href: '/fr/alentours/champs-libres',
         desc: 'Pôle culturel regroupant le Musée de Bretagne, l’Espace des Sciences et un planétarium.',
       },
       {
         name: 'Musée des Beaux-Arts',
+        href: '/fr/alentours/musee-beaux-arts',
         desc: 'L’un des plus anciens musées de France, à deux pas de la Mairie.',
       },
       {
         name: 'Couvent des Jacobins',
+        href: '/fr/alentours/couvent-jacobins',
         desc: 'Ancien couvent devenu lieu d’événements, remarquable par son extension contemporaine.',
       },
       {
         name: 'Opéra de Rennes',
+        href: '/fr/alentours/opera',
         desc: 'Programmation lyrique et musicale au cœur de la ville.',
       },
     ],
@@ -81,10 +92,12 @@ const groups = [
     items: [
       {
         name: 'Marché des Lices',
+        href: '/fr/alentours/marche-des-lices',
         desc: 'L’un des plus grands marchés de France, chaque samedi matin, place des Lices.',
       },
       {
         name: 'Canal d’Ille-et-Rance',
+        href: '/fr/alentours/prairies-saint-martin',
         desc: 'Promenades et cyclisme le long du canal Saint-Martin, au calme en ville.',
       },
     ],
@@ -94,7 +107,7 @@ const groups = [
 export default function QueFairePage() {
   return (
     <>
-      <Header />
+      <Header solid />
       <main>
         <section className="section-padding pt-28">
           <div className="max-w-4xl mx-auto">
@@ -127,7 +140,7 @@ export default function QueFairePage() {
                         style={{ background: 'var(--bg-tertiary)', border: '1px solid var(--border-color)' }}
                       >
                         <h3 className="font-medium mb-2" style={{ color: 'var(--text-primary)' }}>
-                          {it.name}
+                          <a href={it.href} className="underline hover:no-underline">{it.name}</a>
                         </h3>
                         <p className="text-sm" style={{ color: 'var(--text-secondary)' }}>
                           {it.desc}

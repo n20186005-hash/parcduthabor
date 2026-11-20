@@ -5,15 +5,17 @@ import TopicRelated from '@/components/TopicRelated';
 
 const baseUrl = 'https://parcduthabor.com';
 
+export const dynamicParams = false;
+
 export function generateStaticParams() {
   return [{ locale: 'fr' }];
 }
 
 export const metadata: Metadata = {
   metadataBase: new URL(baseUrl),
-  title: 'La roseraie du Parc du Thabor à Rennes | 2 000 rosiers, meilleure période',
+  title: 'La roseraie du Parc du Thabor à Rennes | Floraison et visite',
   description:
-    "Découvrez la roseraie du Parc du Thabor à Rennes : plus de 2 000 rosiers et 150 variétés, la floraison de mai à octobre, et des conseils pour profiter du plus beau rosier de l'Ouest de la France.",
+    "Découvrez la roseraie du Parc du Thabor à Rennes : la collection, les périodes de floraison et les accès pour préparer votre promenade.",
   alternates: {
     canonical: `${baseUrl}/fr/roseraie`,
     languages: {
@@ -27,7 +29,7 @@ export const metadata: Metadata = {
 export default function RoseraiePage() {
   return (
     <>
-      <Header />
+      <Header solid />
       <main>
         <section className="section-padding pt-28">
           <div className="max-w-4xl mx-auto">
@@ -41,9 +43,7 @@ export default function RoseraiePage() {
               La roseraie du Parc du Thabor
             </h1>
             <p className="text-lg mb-10" style={{ color: 'var(--text-secondary)' }}>
-              Créée dans les années 1960, la roseraie du Parc du Thabor est l'une des plus belles
-              de l'Ouest de la France : plus de 2 000 rosiers et environ 150 variétés s'y épanouissent
-              chaque année au cœur de Rennes.
+              La roseraie du Parc du Thabor réunit de nombreuses variétés. Les massifs se découvrent depuis les allées, au cœur du parc municipal de Rennes.
             </p>
 
             <div className="rounded-xl overflow-hidden mb-10 border" style={{ borderColor: 'var(--border-color)' }}>
@@ -59,10 +59,7 @@ export default function RoseraiePage() {
               Quand la voir en fleur ?
             </h2>
             <p className="text-base mb-8" style={{ color: 'var(--text-secondary)' }}>
-              La roseraie est la plus belle de mai à octobre, avec un pic de floraison en mai et juin.
-              Le printemps et le début de l'été offrent aussi la lumière la plus douce pour la
-              photographie. En dehors de cette période, les rosiers sont taillés et au repos, mais
-              les allées du parc restent un cadre agréable en toute saison.
+              Le printemps et le début de l’été sont de bonnes périodes pour chercher les premières fleurs. La floraison varie selon les variétés et la météo. Revenez par le jardin botanique si vous souhaitez prolonger la promenade.
             </p>
 
             <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
@@ -71,7 +68,7 @@ export default function RoseraiePage() {
                   Ce qu'on y découvre
                 </h3>
                 <ul className="text-sm list-disc pl-5" style={{ color: 'var(--text-secondary)' }}>
-                  <li>Plus de 2 000 rosiers et 150 variétés</li>
+                  <li>Rosiers de formes et de couleurs variées</li>
                   <li>Massifs parfaitement entretenus et parterres colorés</li>
                   <li>Allées planes, idéales pour une pause au calme</li>
                   <li>Points de vue photogéniques sur les jardins</li>

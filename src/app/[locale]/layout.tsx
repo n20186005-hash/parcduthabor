@@ -3,13 +3,10 @@ import { getMessages, setRequestLocale } from 'next-intl/server';
 import { notFound } from 'next/navigation';
 import { routing } from '@/i18n/routing';
 import type { Metadata, Viewport } from 'next';
-import JsonLd from '@/components/JsonLd';
 import ConsentManager from '@/components/ConsentManager';
 import {
   SITE,
   heroImageUrl,
-  touristAttractionSchema,
-  faqSchema,
 } from '@/lib/site';
 
 export function generateStaticParams() {
@@ -26,6 +23,7 @@ export async function generateMetadata({
   params: Promise<{ locale: string }>;
 }): Promise<Metadata> {
   const { locale } = await params;
+  if (!routing.locales.includes(locale as (typeof routing.locales)[number])) notFound();
   const messages = (await import(`@/messages/${locale}.json`)).default;
   const baseUrl = SITE.baseUrl;
 
@@ -104,22 +102,12 @@ export default async function LocaleLayout({
 }) {
   const { locale } = await params;
 
-  if (!routing.locales.includes(locale as any)) {
+  if (!routing.locales.includes(locale as (typeof routing.locales)[number])) {
     notFound();
   }
 
   setRequestLocale(locale);
   const messages = await getMessages();
-
-  // Structured-data inputs (FAQ mirrors the visible FAQ section copy)
-  const msg = messages as any;
-  const faqItems: { q: string; a: string }[] = Array.isArray(msg?.faq?.items)
-    ? msg.faq.items.map((item: any) => ({
-        q: String(item?.q ?? ''),
-        a: String(item?.a ?? ''),
-      }))
-    : [];
-  const jsonLdDescription = String(msg?.seo?.jsonLdDescription ?? '');
 
   return (
     <html lang={locale === 'zh' ? 'zh-CN' : locale === 'fr' ? 'fr' : 'en'} suppressHydrationWarning>
@@ -136,11 +124,6 @@ export default async function LocaleLayout({
         <meta name="apple-mobile-web-app-status-bar-style" content="default" />
         <meta name="apple-mobile-web-app-title" content={SITE.fullName} />
         <meta name="application-name" content={SITE.fullName} />
-
-        {/* Schema.org structured data: TouristAttraction geo-entity binding */}
-        <JsonLd data={touristAttractionSchema(jsonLdDescription)} />
-        {/* Schema.org structured data: FAQPage (Featured Snippet) */}
-        {faqItems.length > 0 && <JsonLd data={faqSchema(faqItems)} />}
 
         <script
           dangerouslySetInnerHTML={{

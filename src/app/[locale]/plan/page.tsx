@@ -5,6 +5,8 @@ import TopicRelated from '@/components/TopicRelated';
 
 const baseUrl = 'https://parcduthabor.com';
 
+export const dynamicParams = false;
+
 export function generateStaticParams() {
   return [{ locale: 'fr' }];
 }
@@ -13,7 +15,7 @@ export const metadata: Metadata = {
   metadataBase: new URL(baseUrl),
   title: 'Plan du Parc du Thabor à Rennes | Carte et organisation du parc',
   description:
-    'Plan et organisation du Parc du Thabor à Rennes : jardin à la française, roseraie, jardin botanique, serres tropicales, volière et promenades. Boucle de visite suggérée.',
+    'Plan et organisation du Parc du Thabor à Rennes : jardin à la française, roseraie, jardin botanique, orangerie, volière et promenades. Boucle de visite suggérée.',
   alternates: {
     canonical: `${baseUrl}/fr/plan`,
     languages: {
@@ -31,15 +33,15 @@ const zones = [
   },
   {
     title: 'La roseraie',
-    body: 'Plus de 2 000 rosiers et une centaine de variétés. La floraison s’étend de mai à octobre, avec un pic au printemps. L’un des plus beaux rosiers de l’Ouest de la France.',
+    body: 'La collection rassemble de nombreuses variétés. La floraison s’étend de mai à octobre, avec un pic au printemps. Les floraisons varient selon les conditions de l’année.',
   },
   {
     title: 'Jardin des plantes (botanique)',
     body: 'Collections botaniques étiquetées, pelouses et l’orangerie : un espace calme et ombragé, parfait pour une pause.',
   },
   {
-    title: 'Serres tropicales',
-    body: 'Palmiers et plantes exotiques sous verre. Ouvertes pendant les heures du parc ; fermeture des serres à 17h en hiver et 19h en été.',
+    title: 'Orangerie et kiosque à musique',
+    body: 'Ces deux édifices sont visibles depuis les allées du parc. Vérifiez la programmation avant de prévoir une visite de l’orangerie.',
   },
   {
     title: 'La volière',
@@ -54,7 +56,7 @@ const zones = [
 export default function PlanPage() {
   return (
     <>
-      <Header />
+      <Header solid />
       <main>
         <section className="section-padding pt-28">
           <div className="max-w-4xl mx-auto">
@@ -100,7 +102,7 @@ export default function PlanPage() {
                 <li>Entrée Place Saint-Mélaine</li>
                 <li>Jardin à la française et grand bassin</li>
                 <li>Roseraie</li>
-                <li>Serres tropicales et orangerie</li>
+                <li>Orangerie et kiosque à musique</li>
                 <li>Jardin botanique</li>
                 <li>Promenade haute et belvédères</li>
                 <li>Sortie vers le centre historique</li>

@@ -2,13 +2,17 @@
 
 import { useLocale } from 'next-intl';
 import { useRouter, usePathname } from 'next/navigation';
-import { routing, type Locale } from '@/i18n/routing';
+import { routing } from '@/i18n/routing';
+import { nearbyLocales, type NearbyLocale } from '@/lib/nearby/types';
 import { useState, useRef, useEffect } from 'react';
 
 const labels: Record<string, string> = {
   fr: 'FR',
   zh: '中文',
   en: 'EN',
+  de: 'DE',
+  it: 'IT',
+  es: 'ES',
 };
 
 export default function LanguageToggle() {
@@ -28,7 +32,7 @@ export default function LanguageToggle() {
     return () => document.removeEventListener('mousedown', handleClick);
   }, []);
 
-  function switchLocale(next: Locale) {
+  function switchLocale(next: NearbyLocale) {
     setOpen(false);
     
     // 如果当前已经在目标语言，不执行任何操作
@@ -37,15 +41,14 @@ export default function LanguageToggle() {
     const segments = pathname.split('/').filter(Boolean);
     
     // Remove current locale prefix if present
-    if (routing.locales.includes(segments[0] as Locale)) {
+    if (nearbyLocales.includes(segments[0] as NearbyLocale)) {
       segments.shift();
     }
     
-    // Construct new path - always add locale prefix for mode: 'always'
-    const pathWithoutLocale = segments.length > 0 ? `/${segments.join('/')}` : '';
-    
-    // Navigate - always include locale prefix
-    router.push(`/${next}${pathWithoutLocale}`);
+    const legal = ['privacy-policy', 'terms-of-service', 'cookie-settings'];
+    const hasTarget = segments[0] === 'alentours' ||
+      (legal.includes(segments[0]) && routing.locales.some((locale) => locale === next));
+    router.push(`/${next}${hasTarget ? `/${segments.join('/')}` : ''}`);
   }
 
   return (
@@ -75,7 +78,7 @@ export default function LanguageToggle() {
           className="absolute right-0 mt-2 w-40 rounded-lg shadow-lg overflow-hidden z-50"
           style={{ background: 'var(--card-bg)', border: '1px solid var(--border-color)' }}
         >
-          {routing.locales.map((loc) => (
+          {nearbyLocales.map((loc) => (
             <button
               key={loc}
               onClick={() => switchLocale(loc)}
