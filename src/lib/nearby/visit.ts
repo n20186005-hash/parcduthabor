@@ -3,6 +3,10 @@ import type { NearbyLocale, Place } from './types';
 const localized = (fr: string, en: string, zh: string, de: string, it: string, es: string) => ({ fr, en, zh, de, it, es });
 
 export const guideLabels = {
+  features: localized('Les points forts', 'Highlights', '景点特色', 'Die Höhepunkte', 'I punti salienti', 'Lo más destacado'),
+  about: localized('À propos du lieu', 'About the site', '关于景点', 'Über den Ort', 'Storia del luogo', 'Sobre el lugar'),
+  discover: localized('Repères sur place', 'What to look for on site', '现场看点', 'Vor Ort entdecken', 'Cosa osservare sul posto', 'Qué observar en el lugar'),
+  moreNearby: localized('D’autres visites dans les environs', 'More places to visit nearby', '更多周边专页', 'Weitere Ziele in der Nähe', 'Altri luoghi da visitare nei dintorni', 'Más lugares que visitar cerca'),
   intro: localized('Découvrir le lieu', 'Discover the place', '探索景点', 'Den Ort entdecken', 'Scopri il luogo', 'Descubre el lugar'),
   facts: localized('Informations pratiques', 'Visitor essentials', '基本信息', 'Besucherinformationen', 'Informazioni utili', 'Información práctica'),
   duration: localized('Temps conseillé sur place', 'Suggested time on site', '建议停留', 'Empfohlene Aufenthaltsdauer', 'Tempo consigliato sul posto', 'Tiempo recomendado en el lugar'),
@@ -22,6 +26,7 @@ export const guideLabels = {
   notes: localized('À savoir', 'Before you go', '游览须知', 'Vor dem Besuch', 'Prima di partire', 'Antes de ir'),
   stay: localized('Où loger à Rennes', 'Where to stay in Rennes', '住宿建议', 'Übernachten in Rennes', 'Dove dormire a Rennes', 'Dónde alojarse en Rennes'),
   reviews: localized('Avis des visiteurs', 'Visitor reviews', '游客评价', 'Besucherbewertungen', 'Recensioni dei visitatori', 'Opiniones de visitantes'),
+  mapRatings: localized('Notes sur Google Maps', 'Google Maps ratings', 'Google 地图评分', 'Bewertungen auf Google Maps', 'Valutazioni su Google Maps', 'Valoraciones en Google Maps'),
   readReviews: localized('Lire les avis sur Google Maps', 'Read reviews on Google Maps', '在 Google 地图查看点评', 'Bewertungen auf Google Maps lesen', 'Leggi le recensioni su Google Maps', 'Lee las reseñas en Google Maps'),
   official: localized('Informations de visite', 'Visitor information', '查看参观信息', 'Besuchsinformationen', 'Informazioni per la visita', 'Información de visita'),
   stepStart: localized('Quittez le Thabor par', 'Leave Thabor via', '从塔波公园此处出发', 'Verlasse den Thabor über', 'Esci dal Thabor da', 'Sal del Thabor por'),
@@ -47,6 +52,7 @@ const maurepasSchedule = ['08:15–17:45', '08:15–19:15', '08:15–19:45'];
 const details: Record<string, { hours?: ReturnType<typeof localized>; price?: ReturnType<typeof localized>; link?: string }> = {
   'parlement-bretagne': { hours: guided, price: booking, link: 'https://www.tourisme-rennes.com/sortir/parlement-de-bretagne/' },
   'piscine-saint-georges': {
+    price: localized('Entrée piscine : adulte 5,85 €, moins de 18 ans 2,50 €, gratuit avant 5 ans.', 'Pool entry: €5.85 for adults, €2.50 for under-18s, free for under-5s.', '泳池单次票成人 5.85 欧元，未满 18 岁 2.50 欧元，未满 5 岁免费。', 'Schwimmbad: Erwachsene 5,85 €, unter 18 Jahren 2,50 €, unter 5 Jahren frei.', 'Biglietto piscina: adulti 5,85 €, minori di 18 anni 2,50 €, gratis sotto i 5 anni.', 'Entrada a la piscina: adultos 5,85 €, menores de 18 años 2,50 €, menores de 5 años gratis.'),
     hours: localized('Les créneaux du bassin et des bains-douches sont distincts. Pour nager, arrivez au moins 45 minutes avant la fermeture.', 'The pool and public showers have separate schedules. For a swim, arrive at least 45 minutes before closing.', '泳池与公共淋浴分别排班。来游泳请至少在闭馆前 45 分钟到达。', 'Schwimmbecken und öffentliche Duschen haben eigene Zeiten. Zum Schwimmen mindestens 45 Minuten vor Schließung ankommen.', 'La vasca e le docce pubbliche seguono orari distinti. Per nuotare, arriva almeno 45 minuti prima della chiusura.', 'La piscina y las duchas públicas tienen horarios separados. Para nadar, llega al menos 45 minutos antes del cierre.'),
     link: 'https://culture-sport.metropole.rennes.fr/les-horaires-des-piscines/',
   },
@@ -64,7 +70,31 @@ const details: Record<string, { hours?: ReturnType<typeof localized>; price?: Re
   'plages-de-baud': { hours: localized('Ouvert tous les jours.', 'Open daily.', '每天开放。', 'Täglich geöffnet.', 'Aperto tutti i giorni.', 'Abierto todos los días.') },
   'champs-libres': {
     hours: localized('Mardi à vendredi 12:00–19:00, samedi et dimanche 14:00–19:00. Fermé le lundi et les jours fériés.', 'Tuesday–Friday 12:00–19:00, weekends 14:00–19:00. Closed Mondays and public holidays.', '周二至周五 12:00–19:00，周末 14:00–19:00。周一及公共假日闭馆。', 'Dienstag bis Freitag 12:00–19:00, am Wochenende 14:00–19:00. Montags und an Feiertagen geschlossen.', 'Da martedì a venerdì 12:00–19:00, nel fine settimana 14:00–19:00. Chiuso lunedì e festivi.', 'De martes a viernes 12:00–19:00, fines de semana 14:00–19:00. Cierra los lunes y festivos.'),
+    price: localized('Exposition permanente du Musée de Bretagne gratuite. Les séances du planétarium et les activités payantes se réservent séparément.', 'Musée de Bretagne’s permanent exhibition is free. Book planetarium sessions and paid activities separately.', '布列塔尼博物馆常设展免费。天文馆场次和收费活动另行预约。', 'Die Dauerausstellung des Musée de Bretagne ist kostenlos. Planetarium und kostenpflichtige Angebote separat buchen.', 'La mostra permanente del Musée de Bretagne è gratuita. Prenota a parte il planetario e le attività a pagamento.', 'La exposición permanente del Musée de Bretagne es gratuita. Reserva aparte el planetario y las actividades de pago.'),
     link: 'https://www.leschampslibres.fr/venir/informations-pratiques',
+  },
+  'eglise-toussaints': {
+    hours: localized('Lundi à vendredi 09:30–18:00, samedi 09:30–17:00 et dimanche 14:00–18:00.', 'Monday–Friday 09:30–18:00, Saturday 09:30–17:00 and Sunday 14:00–18:00.', '周一至周五 09:30–18:00，周六 09:30–17:00，周日 14:00–18:00。', 'Montag bis Freitag 09:30–18:00, Samstag 09:30–17:00 und Sonntag 14:00–18:00.', 'Da lunedì a venerdì 09:30–18:00, sabato 09:30–17:00 e domenica 14:00–18:00.', 'De lunes a viernes 09:30–18:00, sábados 09:30–17:00 y domingos 14:00–18:00.'),
+  },
+  'chapelle-saint-yves': {
+    hours: localized('Façade visible depuis la rue. Intérieur ouvert pendant les expositions.', 'View the façade from the street. The interior opens during exhibitions.', '街上可看立面，室内在展期开放。', 'Die Fassade ist von der Straße aus sichtbar. Der Innenraum öffnet während Ausstellungen.', 'Facciata visibile dalla strada. Interno aperto durante le mostre.', 'Fachada visible desde la calle. Interior abierto durante las exposiciones.'),
+    price: localized('La façade se visite librement depuis la rue. Pour entrer, consultez la fiche de l’exposition.', 'The street-side façade is free to see. For interior admission, see the exhibition listing.', '街上可免费欣赏立面。室内参观按展览公告安排。', 'Die Fassade ist frei zugänglich. Für den Eintritt siehe die jeweilige Ausstellung.', 'La facciata si vede liberamente dalla strada. Per entrare, consulta la scheda della mostra.', 'La fachada se ve gratis desde la calle. Para entrar, consulta la ficha de la exposición.'),
+  },
+  'couvent-jacobins': {
+    hours: localized('Façade sur la place Sainte-Anne. Le cloître s’ouvre lors des visites et événements publics.', 'The façade faces Place Sainte-Anne. The cloister opens for tours and public events.', '从圣安娜广场看外观。回廊在公众导览和公开活动期间开放。', 'Die Fassade liegt am Place Sainte-Anne. Der Kreuzgang öffnet zu Führungen und öffentlichen Veranstaltungen.', 'La facciata si affaccia su Place Sainte-Anne. Il chiostro apre per visite ed eventi pubblici.', 'La fachada da a Place Sainte-Anne. El claustro abre para visitas y actos públicos.'),
+    link: 'https://www.tourisme-rennes.com/sortir/le-couvent-des-jacobins-centre-des-congres-de-rennes-metropole/',
+  },
+  'saint-germain': {
+    hours: localized('Ouverte en journée, sauf le dimanche après-midi.', 'Open during the day except Sunday afternoon.', '白天开放，周日下午关闭。', 'Tagsüber geöffnet, außer am Sonntagnachmittag.', 'Aperta di giorno, tranne la domenica pomeriggio.', 'Abierta de día, salvo el domingo por la tarde.'),
+    link: 'https://www.tourisme-rennes.com/sortir/eglise-saint-germain/',
+  },
+  'saint-sauveur': {
+    hours: localized('Tous les jours 07:00–19:00.', 'Daily 07:00–19:00.', '每天 07:00–19:00。', 'Täglich 07:00–19:00 Uhr.', 'Ogni giorno 07:00–19:00.', 'Todos los días, 07:00–19:00.'),
+    link: 'https://www.tourisme-rennes.com/sortir/basilique-saint-sauveur/',
+  },
+  'hotel-de-ville': {
+    hours: localized('Façade sur la place publique. Mairie ouverte du lundi au vendredi, 08:30–17:00. Visites guidées sur calendrier.', 'The façade faces a public square. City Hall opens Monday–Friday, 08:30–17:00. Guided visits follow a separate calendar.', '广场可看外观。市政厅周一至周五 08:30–17:00 开放，导览按专门日程安排。', 'Die Fassade liegt am öffentlichen Platz. Rathaus geöffnet Montag bis Freitag, 08:30–17:00 Uhr. Führungen nach Terminplan.', 'Facciata sulla piazza pubblica. Municipio aperto da lunedì a venerdì, 08:30–17:00. Visite guidate a calendario.', 'Fachada en una plaza pública. Ayuntamiento abierto de lunes a viernes, 08:30–17:00. Visitas guiadas según calendario.'),
+    link: 'https://www.tourisme-rennes.com/sortir/hotel-de-ville-de-rennes/',
   },
   'saint-melaine': {
     hours: localized('Lundi à samedi 09:00–18:30, mercredi à partir de 10:00. Dimanche 14:00–18:30.', 'Monday–Saturday 09:00–18:30, opening at 10:00 on Wednesday. Sunday 14:00–18:30.', '周一至周六 09:00–18:30，周三 10:00 开门。周日 14:00–18:30。', 'Montag bis Samstag 09:00–18:30, mittwochs ab 10:00. Sonntag 14:00–18:30.', 'Da lunedì a sabato 09:00–18:30, mercoledì dalle 10:00. Domenica 14:00–18:30.', 'De lunes a sábado 09:00–18:30, el miércoles desde las 10:00. Domingo 14:00–18:30.'),
@@ -122,6 +152,10 @@ const exteriorTime = localized('façade et abords', 'exterior and surroundings',
 
 const transportStops: Record<string, string> = {
   'jardin-saint-georges': 'Saint-Germain · b',
+  'parc-oberthur': 'Oberthür · C5',
+  'parc-maurepas': 'Joliot-Curie – Chateaubriand · b',
+  'parc-tanneurs': 'Les Prairies · C3',
+  'piscine-saint-georges': 'Place Pasteur · C2 / C3 / C5',
   'saint-melaine': 'Sainte-Anne · a / b',
   'place-hoche': 'Sainte-Anne · a / b',
   'place-sainte-anne': 'Sainte-Anne · a / b',

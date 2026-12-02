@@ -1,6 +1,7 @@
 import Link from 'next/link';
 import ThemeToggle from '@/components/ThemeToggle';
 import { categories, getRelatedPlaces, nearbyPath, nearbyPlaces } from '@/lib/nearby';
+import { fieldCopy } from '@/lib/nearby/field';
 import { gates, languageNames, nearbyUI } from '@/lib/nearby/ui';
 import { guideLabels, visitorDetails } from '@/lib/nearby/visit';
 import { nearbyLocales, type NearbyLocale, type Place } from '@/lib/nearby/types';
@@ -95,8 +96,8 @@ function mapsUrl(query: string) {
   return 'https://www.google.com/maps/search/?' + new URLSearchParams({ api: '1', query });
 }
 
-function GuideSection({ title, children }: { title: string; children: React.ReactNode }) {
-  return <section>
+function GuideSection({ title, id, children }: { title: string; id?: string; children: React.ReactNode }) {
+  return <section id={id}>
     <h2 className="font-display mb-3 text-2xl font-semibold" style={ink}>{title}</h2>
     <div className="max-w-3xl leading-relaxed">{children}</div>
   </section>;
@@ -105,14 +106,21 @@ function GuideSection({ title, children }: { title: string; children: React.Reac
 export function NearbyArticle({ locale, place }: { locale: NearbyLocale; place: Place }) {
   const t = nearbyUI[locale];
   const copy = place.copy[locale];
-  const start = `${gates[place.gate]}, Parc du Thabor, Rennes`;
+  const [tagline, introduction, firstStop, secondStop, question, answer, practicalTip] = fieldCopy[place.slug][locale];
+  const sentence = locale === 'zh' ? /[。！？]/u : /[.!?](?=\s)/u;
+  const boundary = introduction.search(sentence) + 1;
+  const lead = boundary ? introduction.slice(0, boundary) : introduction;
+  const detail = introduction.slice(boundary).trim();
+  const gate = gates[place.gate];
+  const waypoint = place.waypoint === gate || place.waypoint === place.name ? '' : place.waypoint;
+  const start = `${gate}, Parc du Thabor, Rennes`;
   const destination = `${place.name}, ${place.location}, Rennes, France`;
   const directions = 'https://www.google.com/maps/dir/?' + new URLSearchParams({
     api: '1',
     origin: start,
     destination,
     travelmode: 'walking',
-    ...(place.waypoint ? { waypoints: `${place.waypoint}, Rennes` } : {}),
+    ...(waypoint ? { waypoints: `${waypoint}, Rennes` } : {}),
   });
   const labels = (key: keyof typeof guideLabels) => guideLabels[key][locale];
   const info = visitorDetails(place, locale, t[place.access]);
@@ -120,11 +128,12 @@ export function NearbyArticle({ locale, place }: { locale: NearbyLocale; place: 
   const localName = place.displayNames?.[locale] ?? place.name;
   const map = mapsUrl(destination);
   const route = [
-    `${labels('stepStart')} · ${gates[place.gate]}`,
-    ...(place.waypoint ? [`${labels('stepVia')} · ${place.waypoint}`] : []),
+    `${labels('stepStart')} · ${gate}`,
+    ...(waypoint ? [`${labels('stepVia')} · ${waypoint}`] : []),
     `${labels('stepArrive')} · ${place.location}`,
   ];
   const questions = [
+    [question, answer],
     [labels('qHours'), info.hours],
     [labels('qPrice'), info.price],
     [labels('qSee'), copy.highlights],
@@ -140,10 +149,13 @@ export function NearbyArticle({ locale, place }: { locale: NearbyLocale; place: 
             <p className="mb-3 text-sm font-semibold" style={accent}>{t[place.category]} · Rennes</p>
             <h1 className="font-display mb-4 text-4xl font-semibold sm:text-6xl" style={ink}>{localName}</h1>
             {localName !== place.name && <p className="mb-3">{place.name}</p>}
-            <p className="mb-4 text-lg leading-relaxed">{copy.highlights}</p>
+            <p className="mb-4 text-lg leading-relaxed">{tagline}</p>
             <p className="mb-2 font-semibold">{info.hours}</p>
             <p className="mb-5 text-lg">{place.location} · Rennes</p>
-            <a href={map} className="font-semibold underline" style={accent}>{t.destination} ↗</a>
+            <div className="flex flex-wrap gap-x-5 gap-y-2">
+              <a href={map} className="font-semibold underline" style={accent}>{t.destination} ↗</a>
+              <a href="#reviews" className="font-semibold underline" style={accent}>{labels('mapRatings')}</a>
+            </div>
           </div>
           {place.image ? <figure>
             <img src={place.image.url} alt={localName} className="mx-auto max-h-[30rem] max-w-full rounded-2xl object-contain" />
@@ -157,23 +169,29 @@ export function NearbyArticle({ locale, place }: { locale: NearbyLocale; place: 
       <div className="section-padding">
         <div className="mx-auto grid max-w-5xl gap-9">
           <GuideSection title={labels('intro')}>
-            <p>{copy.history}</p>
+            <p>{lead}</p>
             {place.manager && <p className="mt-3"><strong>{t.management}</strong> · {place.manager}</p>}
           </GuideSection>
           <GuideSection title={t.visit}>
             <p>{copy.visit}</p>
             <p className="mt-2"><strong>{labels('duration')}</strong> · {info.duration}</p>
           </GuideSection>
+          <GuideSection title={labels('features')}><p>{copy.highlights}</p></GuideSection>
+          <GuideSection title={labels('about')}><p>{copy.history}</p></GuideSection>
           <GuideSection title={labels('facts')}>
             <dl className="grid gap-3 rounded-xl p-5 sm:grid-cols-[10rem_1fr]" style={panel}>
               <dt className="font-semibold">{labels('type')}</dt><dd>{t[place.category]}</dd>
               <dt className="font-semibold">{labels('address')}</dt><dd>{place.location} · Rennes</dd>
               <dt className="font-semibold">{labels('hours')}</dt><dd>{info.hours}</dd>
               <dt className="font-semibold">{labels('price')}</dt><dd>{info.price}</dd>
+              <dt className="font-semibold">{labels('duration')}</dt><dd>{info.duration}</dd>
+              {info.stop && <><dt className="font-semibold">{labels('transit')}</dt><dd>{info.stop}</dd></>}
             </dl>
           </GuideSection>
           <GuideSection title={labels('hours')}>
-            <p>{info.hours}</p>
+            {info.hours.includes(' · ')
+              ? <ul className="mb-2 list-disc space-y-1 pl-6">{info.hours.split(' · ').map((period) => <li key={period}>{period}</li>)}</ul>
+              : <p className="mb-2">{info.hours}</p>}
             <a href={info.link} className="underline" style={accent}>{labels('official')} ↗</a>
           </GuideSection>
           <GuideSection title={labels('price')}><p>{info.price}</p></GuideSection>
@@ -184,23 +202,27 @@ export function NearbyArticle({ locale, place }: { locale: NearbyLocale; place: 
               <a href="https://www.star.fr/se-deplacer/plans-du-reseau" className="underline" style={accent}>STAR · Rennes ↗</a>
             </div>
           </GuideSection>
-          <GuideSection title={t.highlight}><p>{copy.highlights}</p></GuideSection>
+          {boundary > 0 && detail && <GuideSection title={labels('discover')}><p>{detail}</p></GuideSection>}
           <GuideSection title={labels('route')}>
             <ol className="list-decimal space-y-2 pl-6">
               {route.map((step) => <li key={step}>{step}</li>)}
-              <li>{copy.visit}</li>
+              <li>{firstStop}</li>
+              <li>{secondStop}</li>
             </ol>
           </GuideSection>
-          <GuideSection title={labels('notes')}><p>{t[place.access]}</p></GuideSection>
+          <GuideSection title={labels('notes')}>
+            {practicalTip && <p className="mb-2">{practicalTip}</p>}
+            <p>{t[place.access]}</p>
+          </GuideSection>
           <GuideSection title={t.photo}><p>{copy.photo}</p></GuideSection>
           <GuideSection title={labels('stay')}><p>{info.stay}</p></GuideSection>
-          <GuideSection title={labels('reviews')}>
+          <GuideSection id="reviews" title={labels('reviews')}>
             <a href={map} className="underline" style={accent}>{labels('readReviews')} ↗</a>
           </GuideSection>
           <section className="rounded-xl p-5" style={panel}>
             <h2 className="font-display mb-3 text-2xl font-semibold" style={ink}>{t.gettingThere}</h2>
             <p className="mb-2">{place.location} · Rennes, France</p>
-            <p><strong>{t.start}</strong> · {gates[place.gate]} → {[place.waypoint, place.name].filter(Boolean).join(' → ')}</p>
+            <p><strong>{t.start}</strong> · {gate} → {[waypoint, place.name].filter(Boolean).join(' → ')}</p>
             <div className="mt-4 flex flex-wrap gap-x-6 gap-y-2">
               <a href={directions} className="underline" style={accent}>{t.walking} ↗</a>
               <a href={map} className="underline" style={accent}>{t.destination} ↗</a>
@@ -224,13 +246,19 @@ export function NearbyArticle({ locale, place }: { locale: NearbyLocale; place: 
             </ul>
           </section>
           <section>
-            <h2 className="font-display mb-3 text-2xl font-semibold" style={ink}>{t.related}</h2>
-            <ul className="flex flex-wrap gap-4">
-              {related.map((other) => <li key={other.slug}>
-                <Link href={nearbyPath(locale, other.slug)} className="underline" style={accent}>{other.displayNames?.[locale] ?? other.name}</Link>
+            <h2 className="font-display mb-4 text-2xl font-semibold" style={ink}>{labels('moreNearby')}</h2>
+            <ul className="grid gap-4 sm:grid-cols-2">
+              {related.map((other) => <li key={other.slug} className="rounded-xl p-4" style={panel}>
+                <Link href={nearbyPath(locale, other.slug)} className="font-semibold underline" style={accent}>
+                  {other.displayNames?.[locale] ?? other.name}
+                </Link>
+                <p className="mt-2 text-sm">{fieldCopy[other.slug][locale][0]}</p>
               </li>)}
-              <li><Link href={`/${locale}`} className="underline" style={accent}>{t.home}</Link></li>
             </ul>
+            <nav className="mt-4 flex flex-wrap gap-4">
+              <Link href={nearbyPath(locale)} className="underline" style={accent}>{t.all} →</Link>
+              <Link href={`/${locale}`} className="underline" style={accent}>{t.home}</Link>
+            </nav>
           </section>
         </div>
       </div>
