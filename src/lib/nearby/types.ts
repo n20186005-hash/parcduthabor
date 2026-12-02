@@ -10,6 +10,7 @@ export type PlaceCopy = {
 export type Place = {
   slug: string;
   name: string;
+  displayNames?: Partial<Record<NearbyLocale, string>>;
   category: Category;
   location: string;
   gate: 'west' | 'east' | 'south' | 'north';

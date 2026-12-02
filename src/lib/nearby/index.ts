@@ -1,3 +1,4 @@
+import { chineseNames } from './names';
 import { nearbyLocales, type NearbyLocale, type Place, type PlaceCopy } from './types';
 import { nearbyUI } from './ui';
 import { SITE } from '@/lib/site';
@@ -15,7 +16,7 @@ export const nearbyPlaces: Place[] = places.map((place) => {
     const [history, highlights, visit, photo] = value.split('|');
     return [locale, { history, highlights, visit, photo }];
   })) as Record<NearbyLocale, PlaceCopy>;
-  return { ...place, copy, image: photos[place.slug] };
+  return { ...place, copy, displayNames: { zh: chineseNames[place.slug] }, image: photos[place.slug] };
 });
 
 export function getPlace(slug: string) {
@@ -39,7 +40,7 @@ export function nearbyAlternates(slug?: string) {
 
 export function nearbyMetadata(locale: NearbyLocale, place?: Place) {
   const copy = nearbyUI[locale];
-  const title = place ? `${place.name} · ${copy.summary}` : `${copy.heading} · Rennes`;
+  const title = place ? `${place.displayNames?.[locale] ?? place.name} · ${copy.summary}` : `${copy.heading} · Rennes`;
   const description = place ? place.copy[locale].history.split(/(?<=[。.!?])\s+/)[0] : copy.intro;
   const canonical = `${SITE.baseUrl}${nearbyPath(locale, place?.slug)}`;
   return {
