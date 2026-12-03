@@ -1,0 +1,68 @@
+{
+  "header": {
+    "backToHome": "Zur Startseite"
+  },
+  "privacy": {
+    "title": "Datenschutzerklärung",
+    "lastUpdated": "Stand: Mai 2026",
+    "sections": [
+      {
+        "heading": "1. Erhebung von Informationen",
+        "content": "In der Regel erheben wir keine personenbezogenen Daten aktiv. Informationen, die Sie uns über Kontaktformulare oder per E-Mail mitteilen, behandeln wir vertraulich."
+      },
+      {
+        "heading": "2. Verwendung von Informationen",
+        "content": "Wir verwenden die erhobenen Informationen ausschließlich, um unsere Dienste bereitzustellen, zu pflegen und zu verbessern und mit Ihnen zu kommunizieren. Wir verkaufen Ihre personenbezogenen Daten nicht und geben sie nicht zu Werbezwecken an Dritte weiter."
+      },
+      {
+        "heading": "3. Cookies und Tracking",
+        "content": "Wir verwenden Cookies und ähnliche Technologien, um Aktivitäten auf unserer Website zu erfassen und bestimmte Informationen zu speichern. Sie können Ihren Browser so einstellen, dass er alle Cookies ablehnt oder Sie über das Setzen von Cookies informiert."
+      },
+      {
+        "heading": "4. Datensicherheit",
+        "content": "Der Schutz Ihrer Daten ist uns wichtig. Wir setzen branchenübliche Schutzmaßnahmen ein. Eine Datenübertragung im Internet kann jedoch nie zu 100 Prozent sicher sein."
+      }
+    ]
+  },
+  "terms": {
+    "title": "Nutzungsbedingungen",
+    "lastUpdated": "Stand: Mai 2026",
+    "sections": [
+      {
+        "heading": "1. Annahme der Bedingungen",
+        "content": "Mit dem Zugriff auf diese Website und ihrer Nutzung erklären Sie sich mit diesen Bedingungen einverstanden. Wenn Sie einem Teil der Bedingungen nicht zustimmen, dürfen Sie den Dienst nicht nutzen."
+      },
+      {
+        "heading": "2. Nutzung des Dienstes",
+        "content": "Diese Website ist ein unabhängiges touristisches Informationsangebot eines Drittanbieters. Die Inhalte dienen der allgemeinen Information. Sie verpflichten sich, die Website verantwortungsvoll und rechtmäßig zu nutzen."
+      },
+      {
+        "heading": "3. Geistiges Eigentum",
+        "content": "Soweit nicht anders angegeben, gehören sämtliche Inhalte dieser Website einschließlich Texten, Bildern und Logos dem Betreiber. Die unbefugte Nutzung, Vervielfältigung oder Verbreitung ist untersagt."
+      },
+      {
+        "heading": "4. Haftungsbeschränkung",
+        "content": "Wir haften nicht für direkte, indirekte, beiläufig entstandene Schäden oder Folgeschäden, die aus der Nutzung oder der Unmöglichkeit der Nutzung dieser Website oder ihrer Informationen entstehen."
+      }
+    ]
+  },
+  "cookieSettings": {
+    "title": "Cookie-Einstellungen",
+    "description": "Verwalten Sie Ihre Cookie-Einstellungen.",
+    "essential": {
+      "title": "Notwendige Cookies",
+      "description": "Für die grundlegenden Funktionen der Website erforderlich.",
+      "badge": "Immer aktiv"
+    },
+    "analytics": {
+      "title": "Analyse-Cookies",
+      "description": "Helfen uns zu verstehen, wie Besucher die Website nutzen."
+    },
+    "marketing": {
+      "title": "Marketing-Cookies",
+      "description": "Dienen dazu, Besuche über mehrere Websites hinweg zu verfolgen."
+    },
+    "save": "Einstellungen speichern",
+    "saved": "Einstellungen gespeichert"
+  }
+}

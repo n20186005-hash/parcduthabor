@@ -13,7 +13,6 @@ const panel = { background: 'var(--bg-tertiary)', border: '1px solid var(--borde
 
 function GuideFrame({ locale, slug, children }: { locale: NearbyLocale; slug?: string; children: React.ReactNode }) {
   const t = nearbyUI[locale];
-  const policyLocale = ['fr', 'en', 'zh'].includes(locale) ? locale : 'fr';
   return <>
     <header className="border-b px-4 py-4" style={panel}>
       <div className="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-3">
@@ -39,9 +38,9 @@ function GuideFrame({ locale, slug, children }: { locale: NearbyLocale; slug?: s
         <p>© {new Date().getFullYear()} Parc du Thabor · {guideLabels.rights[locale]}</p>
         <p className="mt-2">{guideLabels.independent[locale]}</p>
         <nav className="mt-3 flex flex-wrap gap-x-5 gap-y-2">
-          <Link href={`/${policyLocale}/privacy-policy`} className="underline">{guideLabels.privacy[locale]}</Link>
-          <Link href={`/${policyLocale}/terms-of-service`} className="underline">{guideLabels.terms[locale]}</Link>
-          <Link href={`/${policyLocale}/cookie-settings`} className="underline">{guideLabels.cookies[locale]}</Link>
+          <Link href={`/${locale}/privacy-policy`} className="underline">{guideLabels.privacy[locale]}</Link>
+          <Link href={`/${locale}/terms-of-service`} className="underline">{guideLabels.terms[locale]}</Link>
+          <Link href={`/${locale}/cookie-settings`} className="underline">{guideLabels.cookies[locale]}</Link>
         </nav>
       </div>
     </footer>

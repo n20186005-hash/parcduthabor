@@ -48,6 +48,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: 'monthly',
       priority,
     });
+    for (const page of legalPages) {
+      entries.push({ url: `${base}/${locale}/${page}`, changeFrequency: 'monthly', priority: 0.2 });
+    }
   }
 
   for (const locale of nearbyLocales) {

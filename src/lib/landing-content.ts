@@ -97,11 +97,11 @@ export const deContent: LandingContent = {
     'Im vollständigen Guide findest du die Öffnungszeiten nach Saison, ausführliche Wegbeschreibungen, Rundwege durch den Park, Tipps für Regentage sowie viele Fotos.',
   guideLinks: [
     { href: '/fr', label: 'Zum vollständigen Guide (Französisch)' },
-    { href: '/en', label: 'English guide' },
+    { href: '/en', label: 'Englischer Reiseführer' },
   ],
   topLinkLabel: 'Zum vollständigen Guide',
   footerNote:
-    'Parc du Thabor, Place Saint-Mélaine, 35000 Rennes, France. Unabhängiger Reise-Guide – kein offizielles Angebot der Stadt Rennes.',
+    'Parc du Thabor, Place Saint-Mélaine, 35000 Rennes, Frankreich. Unabhängiger Reise-Guide – kein offizielles Angebot der Stadt Rennes.',
 };
 
 export const itContent: LandingContent = {
@@ -168,11 +168,11 @@ export const itContent: LandingContent = {
     'Nella guida completa trovi orari per stagione, indicazioni dettagliate, itinerari a piedi dentro il parco, consigli per i giorni di pioggia e molte foto.',
   guideLinks: [
     { href: '/fr', label: 'Vai alla guida completa (in francese)' },
-    { href: '/en', label: 'English guide' },
+    { href: '/en', label: 'Guida in inglese' },
   ],
   topLinkLabel: 'Vai alla guida completa',
   footerNote:
-    'Parc du Thabor, Place Saint-Mélaine, 35000 Rennes, France. Guida indipendente – non è un sito ufficiale del comune di Rennes.',
+    'Parc du Thabor, Place Saint-Mélaine, 35000 Rennes, Francia. Guida indipendente – non è un sito ufficiale del comune di Rennes.',
 };
 
 export const esContent: LandingContent = {
@@ -239,9 +239,9 @@ export const esContent: LandingContent = {
     'En la guía completa encontrarás horarios por temporada, indicaciones detalladas, recorridos a pie por el parque, ideas para días de lluvia y muchas fotos.',
   guideLinks: [
     { href: '/fr', label: 'Ir a la guía completa (en francés)' },
-    { href: '/en', label: 'English guide' },
+    { href: '/en', label: 'Guía en inglés' },
   ],
   topLinkLabel: 'Ir a la guía completa',
   footerNote:
-    'Parc du Thabor, Place Saint-Mélaine, 35000 Rennes, France. Guía independiente – no es un sitio oficial del Ayuntamiento de Rennes.',
+    'Parc du Thabor, Place Saint-Mélaine, 35000 Rennes, Francia. Guía independiente – no es un sitio oficial del Ayuntamiento de Rennes.',
 };

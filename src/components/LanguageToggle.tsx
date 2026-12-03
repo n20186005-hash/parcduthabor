@@ -2,7 +2,7 @@
 
 import { useLocale } from 'next-intl';
 import { useRouter, usePathname } from 'next/navigation';
-import { routing } from '@/i18n/routing';
+import { languageNames, nearbyUI } from '@/lib/nearby/ui';
 import { nearbyLocales, type NearbyLocale } from '@/lib/nearby/types';
 import { useState, useRef, useEffect } from 'react';
 
@@ -47,7 +47,7 @@ export default function LanguageToggle() {
     
     const legal = ['privacy-policy', 'terms-of-service', 'cookie-settings'];
     const hasTarget = segments[0] === 'alentours' ||
-      (legal.includes(segments[0]) && routing.locales.some((locale) => locale === next));
+      legal.includes(segments[0]);
     router.push(`/${next}${hasTarget ? `/${segments.join('/')}` : ''}`);
   }
 
@@ -60,7 +60,8 @@ export default function LanguageToggle() {
           background: 'var(--tag-bg)',
           color: 'var(--tag-text)',
         }}
-        aria-label="Switch language"
+        aria-label={nearbyUI[locale as NearbyLocale]?.language ?? nearbyUI.fr.language}
+        aria-expanded={open}
       >
         <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
           <circle cx="12" cy="12" r="10"/>
@@ -81,6 +82,7 @@ export default function LanguageToggle() {
           {nearbyLocales.map((loc) => (
             <button
               key={loc}
+              lang={loc}
               onClick={() => switchLocale(loc)}
               className="w-full text-left px-4 py-2.5 text-sm transition-colors"
               style={{
@@ -91,7 +93,7 @@ export default function LanguageToggle() {
               onMouseEnter={(e) => (e.currentTarget.style.background = 'var(--bg-tertiary)')}
               onMouseLeave={(e) => (e.currentTarget.style.background = 'transparent')}
             >
-              {labels[loc]}
+              {languageNames[loc]}
             </button>
           ))}
         </div>

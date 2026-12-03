@@ -1,0 +1,68 @@
+{
+  "header": {
+    "backToHome": "Torna alla pagina iniziale"
+  },
+  "privacy": {
+    "title": "Informativa sulla privacy",
+    "lastUpdated": "Ultimo aggiornamento: maggio 2026",
+    "sections": [
+      {
+        "heading": "1. Raccolta delle informazioni",
+        "content": "In genere non raccogliamo attivamente dati che permettono di identificare gli utenti. Le informazioni che ci fornisci tramite moduli di contatto o e-mail vengono trattate con riservatezza."
+      },
+      {
+        "heading": "2. Uso delle informazioni",
+        "content": "Usiamo le informazioni raccolte soltanto per fornire, mantenere e migliorare i nostri servizi e per comunicare con te. Non vendiamo né condividiamo dati personali con terzi per finalità di marketing."
+      },
+      {
+        "heading": "3. Cookie e tracciamento",
+        "content": "Usiamo cookie e tecnologie simili per rilevare le attività sul sito e conservare alcune informazioni. Puoi impostare il browser in modo da rifiutare tutti i cookie o ricevere un avviso quando ne viene inviato uno."
+      },
+      {
+        "heading": "4. Sicurezza dei dati",
+        "content": "Proteggere i tuoi dati è importante per noi. Adottiamo misure di sicurezza comunemente accettate, ma nessun metodo di trasmissione su Internet è sicuro al 100%."
+      }
+    ]
+  },
+  "terms": {
+    "title": "Condizioni di servizio",
+    "lastUpdated": "Ultimo aggiornamento: maggio 2026",
+    "sections": [
+      {
+        "heading": "1. Accettazione delle condizioni",
+        "content": "Accedendo al sito e utilizzandolo accetti le presenti condizioni di servizio. Se non accetti una parte delle condizioni, non puoi utilizzare il servizio."
+      },
+      {
+        "heading": "2. Uso del servizio",
+        "content": "Questo sito è un progetto indipendente di informazione turistica gestito da terzi. I contenuti hanno carattere informativo generale. Ti impegni a usare il sito in modo responsabile e nel rispetto della legge."
+      },
+      {
+        "heading": "3. Proprietà intellettuale",
+        "content": "Salvo diversa indicazione, tutti i contenuti del sito, inclusi testi, immagini e loghi, appartengono al titolare del sito. È vietato utilizzarli, riprodurli o distribuirli senza autorizzazione."
+      },
+      {
+        "heading": "4. Limitazione di responsabilità",
+        "content": "Non rispondiamo di danni diretti, indiretti, incidentali o consequenziali derivanti dall’uso o dall’impossibilità di usare questo sito o le informazioni in esso contenute."
+      }
+    ]
+  },
+  "cookieSettings": {
+    "title": "Preferenze sui cookie",
+    "description": "Gestisci le tue preferenze sui cookie.",
+    "essential": {
+      "title": "Cookie essenziali",
+      "description": "Necessari per le funzioni di base del sito.",
+      "badge": "Sempre attivi"
+    },
+    "analytics": {
+      "title": "Cookie di analisi",
+      "description": "Ci aiutano a capire come i visitatori usano il sito."
+    },
+    "marketing": {
+      "title": "Cookie di marketing",
+      "description": "Servono a tracciare i visitatori su più siti."
+    },
+    "save": "Salva preferenze",
+    "saved": "Preferenze salvate"
+  }
+}

@@ -1,12 +1,8 @@
+import { guideLabels } from '@/lib/nearby/visit';
 import { NearbyCards } from '@/components/nearby/NearbyGuide';
-import { SITE } from '@/lib/site';
-import { nearbyUI } from '@/lib/nearby/ui';
+import { SITE, localizedMapEmbed } from '@/lib/site';
+import { languageNames, nearbyUI } from '@/lib/nearby/ui';
 import type { LandingContent } from '@/lib/landing-content';
-
-function mapEmbedSrc(locale: string): string {
-  const base = SITE.mapsEmbedSrc;
-  return `${base}${base.includes('?') ? '&' : '?'}hl=${locale}`;
-}
 
 function currentPeriodIndex(date: Date): number {
   const m = date.getMonth();
@@ -241,7 +237,7 @@ export default function LandingPageView({ content }: { content: LandingContent }
             </p>
             <div className="overflow-hidden rounded-2xl border" style={{ borderColor: 'var(--border-color)' }}>
               <iframe
-                src={mapEmbedSrc(content.locale)}
+                src={localizedMapEmbed(content.locale)}
                 title={content.mapTitle}
                 loading="lazy"
                 width="100%"
@@ -293,13 +289,18 @@ export default function LandingPageView({ content }: { content: LandingContent }
       <footer className="px-4 sm:px-6 py-8" style={{ background: 'var(--bg-tertiary)', borderTop: '1px solid var(--border-color)' }}>
         <div className="max-w-5xl mx-auto text-center text-xs leading-relaxed" style={{ color: 'var(--text-muted)' }}>
           <p>
-            <a href="/fr" style={{ color: 'var(--text-secondary)' }} className="hover:underline">Parc du Thabor – Guide FR</a>
-            {' · '}
-            <a href="/en" style={{ color: 'var(--text-secondary)' }} className="hover:underline">EN</a>
-            {' · '}
-            <a href="/zh" style={{ color: 'var(--text-secondary)' }} className="hover:underline">中文</a>
-            {' · '}
-            <a href="/fr/cookie-settings" style={{ color: 'var(--text-secondary)' }} className="hover:underline">Cookies</a>
+            {Object.entries(languageNames).map(([locale, name]) => <span key={locale} className="inline-block mr-3">
+              <a href={`/${locale}`} lang={locale} hrefLang={locale} className="hover:underline">{name}</a>
+            </span>)}
+          </p>
+          <p className="mt-3">
+            {([
+              ['privacy', 'privacy-policy'],
+              ['terms', 'terms-of-service'],
+              ['cookies', 'cookie-settings'],
+            ] as const).map(([label, route]) => <a key={route} href={`/${content.locale}/${route}`} className="inline-block mr-3 hover:underline">
+              {guideLabels[label][content.locale]}
+            </a>)}
           </p>
           <p className="mt-3">{content.footerNote}</p>
         </div>

@@ -1,3 +1,4 @@
+import { legalAlternates } from '@/components/legal/LocalizedLegalPage';
 import { setRequestLocale } from 'next-intl/server';
 import type { Metadata } from 'next';
 import CookieSettingsClient from './CookieSettingsClient';
@@ -8,23 +9,7 @@ export async function generateMetadata({
   params: Promise<{ locale: string }>;
 }): Promise<Metadata> {
   const { locale } = await params;
-  const baseUrl = 'https://parcduthabor.com';
-  const zhUrl = `${baseUrl}/zh/cookie-settings`;
-  const enUrl = `${baseUrl}/en/cookie-settings`;
-  const frUrl = `${baseUrl}/fr/cookie-settings`;
-  const selfUrl = locale === 'zh' ? zhUrl : locale === 'en' ? enUrl : frUrl;
-
-  return {
-    alternates: {
-      canonical: selfUrl,
-      languages: {
-        'zh': zhUrl,
-        'en': enUrl,
-        'fr': frUrl,
-        'x-default': frUrl,
-      },
-    },
-  };
+  return { alternates: legalAlternates(locale, 'cookie-settings') };
 }
 
 export default async function CookiePage({

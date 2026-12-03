@@ -55,7 +55,7 @@ const COPY: Record<string, Copy> = {
     accept: 'Alle akzeptieren',
     reject: 'Alle ablehnen',
     manage: 'Einstellungen',
-    settingsPath: '/fr/cookie-settings',
+    settingsPath: '/de/cookie-settings',
   },
   it: {
     title: 'La tua privacy conta',
@@ -64,7 +64,7 @@ const COPY: Record<string, Copy> = {
     accept: 'Accetta tutto',
     reject: 'Rifiuta tutto',
     manage: 'Personalizza',
-    settingsPath: '/fr/cookie-settings',
+    settingsPath: '/it/cookie-settings',
   },
   es: {
     title: 'Tu privacidad importa',
@@ -73,7 +73,7 @@ const COPY: Record<string, Copy> = {
     accept: 'Aceptar todo',
     reject: 'Rechazar todo',
     manage: 'Personalizar',
-    settingsPath: '/fr/cookie-settings',
+    settingsPath: '/es/cookie-settings',
   },
 };
 

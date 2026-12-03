@@ -108,3 +108,9 @@ export function faqSchema(items: { q: string; a: string }[]) {
 export function jsonLdHtml(data: unknown): string {
   return JSON.stringify(data).replace(/</g, '\\u003c');
 }
+
+export function localizedMapEmbed(locale: string) {
+  const url = new URL(SITE.mapsEmbedSrc);
+  url.searchParams.set('hl', locale === 'zh' ? 'zh-CN' : locale);
+  return url.toString();
+}

@@ -1,7 +1,8 @@
-import { useTranslations } from 'next-intl';
-import { SITE } from '@/lib/site';
+import { useLocale, useTranslations } from 'next-intl';
+import { SITE, localizedMapEmbed } from '@/lib/site';
 
 export default function MapEmbed() {
+  const locale = useLocale();
   const t = useTranslations('mapSection');
 
   return (
@@ -26,14 +27,14 @@ export default function MapEmbed() {
             This is for visual cleanliness only. Google's Terms of Service apply.
           */}
           <iframe
-            src={SITE.mapsEmbedSrc}
+            src={localizedMapEmbed(locale)}
             width="100%"
             height="450"
             style={{ border: 0 }}
             allowFullScreen
             loading="lazy"
             referrerPolicy="strict-origin-when-cross-origin"
-            title="Google Maps - Parc du Thabor"
+            title={t('title')}
           />
         </div>
 
