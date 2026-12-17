@@ -1,3 +1,4 @@
+import { pageAlternates } from '@/lib/alternates';
 import type { Metadata } from 'next';
 import { getTranslations } from 'next-intl/server';
 import Header from '@/components/Header';
@@ -6,24 +7,12 @@ import TopicRelated from '@/components/TopicRelated';
 
 const baseUrl = 'https://parcduthabor.com';
 
-export const dynamicParams = false;
-
-export function generateStaticParams() {
-  return [{ locale: 'fr' }];
-}
-
 export const metadata: Metadata = {
   metadataBase: new URL(baseUrl),
   title: 'Horaires du Parc du Thabor à Rennes | Calendrier saisonnier',
   description:
     "Horaires d'ouverture officiels du Parc du Thabor à Rennes par période de l'année, accès libre et gratuit et conseils pour planifier votre visite.",
-  alternates: {
-    canonical: `${baseUrl}/fr/horaires`,
-    languages: {
-      fr: `${baseUrl}/fr/horaires`,
-      'x-default': `${baseUrl}/fr/horaires`,
-    },
-  },
+  alternates: pageAlternates('fr', '/horaires'),
   robots: { index: true, follow: true },
 };
 

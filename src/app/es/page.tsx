@@ -1,3 +1,4 @@
+import { pageAlternates } from '@/lib/alternates';
 import type { Metadata } from 'next';
 import JsonLd from '@/components/JsonLd';
 import { touristAttractionSchema, heroImageUrl } from '@/lib/site';
@@ -10,18 +11,7 @@ export const metadata: Metadata = {
   metadataBase: new URL(baseUrl),
   title: esContent.title,
   description: esContent.description,
-  alternates: {
-    canonical: 'https://parcduthabor.com/es',
-    languages: {
-      fr: '/fr',
-      en: '/en',
-      zh: '/zh',
-      de: '/de',
-      it: '/it',
-      es: '/es',
-      'x-default': '/fr',
-    },
-  },
+  alternates: pageAlternates('es'),
   openGraph: {
     title: esContent.title,
     description: esContent.description,

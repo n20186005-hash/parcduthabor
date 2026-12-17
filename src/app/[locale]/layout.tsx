@@ -1,3 +1,4 @@
+import { pageAlternates } from '@/lib/alternates';
 import { NextIntlClientProvider } from 'next-intl';
 import { getMessages, setRequestLocale } from 'next-intl/server';
 import { notFound } from 'next/navigation';
@@ -27,21 +28,7 @@ export async function generateMetadata({
   const messages = (await import(`@/messages/${locale}.json`)).default;
   const baseUrl = SITE.baseUrl;
 
-  const zhUrl = `${baseUrl}/zh`;
-  const enUrl = `${baseUrl}/en`;
-  const frUrl = `${baseUrl}/fr`;
-  const deUrl = `${baseUrl}/de`;
-  const itUrl = `${baseUrl}/it`;
-  const esUrl = `${baseUrl}/es`;
-  const urlMap: Record<string, string> = {
-    fr: frUrl,
-    zh: zhUrl,
-    en: enUrl,
-    de: deUrl,
-    it: itUrl,
-    es: esUrl,
-  };
-  const selfUrl = urlMap[locale] || frUrl;
+  const selfUrl = pageAlternates(locale).canonical;
   const ogImage = heroImageUrl();
   const ogImageAlt = `${SITE.fullName} in ${SITE.city}, ${SITE.country}`;
 
@@ -49,18 +36,7 @@ export async function generateMetadata({
     metadataBase: new URL(baseUrl),
     title: messages.meta.title,
     description: messages.meta.description,
-    alternates: {
-      canonical: selfUrl,
-      languages: {
-        'fr': frUrl,
-        'en': enUrl,
-        'zh': zhUrl,
-        'de': deUrl,
-        'it': itUrl,
-        'es': esUrl,
-        'x-default': frUrl,
-      },
-    },
+    alternates: pageAlternates(locale),
     openGraph: {
       title: messages.meta.title,
       description: messages.meta.description,

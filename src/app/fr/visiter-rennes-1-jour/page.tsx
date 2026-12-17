@@ -1,3 +1,4 @@
+import { pageAlternates } from '@/lib/alternates';
 import type { Metadata } from 'next';
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
@@ -5,24 +6,12 @@ import TopicRelated from '@/components/TopicRelated';
 
 const baseUrl = 'https://parcduthabor.com';
 
-export const dynamicParams = false;
-
-export function generateStaticParams() {
-  return [{ locale: 'fr' }];
-}
-
 export const metadata: Metadata = {
   metadataBase: new URL(baseUrl),
   title: 'Visiter Rennes en 1 jour : itinéraire et conseils',
   description:
     'Visiter Rennes en 1 jour : itinéraire centre historique, Parlement de Bretagne, Cathédrale Saint-Pierre, Marché des Lices, et le clou de la visite — le Parc du Thabor — l’après-midi.',
-  alternates: {
-    canonical: `${baseUrl}/fr/visiter-rennes-1-jour`,
-    languages: {
-      fr: `${baseUrl}/fr/visiter-rennes-1-jour`,
-      'x-default': `${baseUrl}/fr/visiter-rennes-1-jour`,
-    },
-  },
+  alternates: pageAlternates('fr', '/visiter-rennes-1-jour'),
   robots: { index: true, follow: true },
 };
 

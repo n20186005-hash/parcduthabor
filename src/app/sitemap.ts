@@ -1,3 +1,4 @@
+import { frenchTopics } from '@/lib/alternates';
 import { nearbyAlternates, nearbyPath, nearbyPlaces } from '@/lib/nearby';
 import { nearbyLocales } from '@/lib/nearby/types';
 import type { MetadataRoute } from 'next';
@@ -29,7 +30,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   }
 
   // French topic pages (high-intent)
-  for (const page of ['horaires', 'acces', 'roseraie', 'plan', 'que-faire-a-rennes', 'visiter-rennes-1-jour'] as const) {
+  for (const page of frenchTopics) {
     entries.push({
       url: `${base}/fr/${page}`,
       changeFrequency: 'monthly',

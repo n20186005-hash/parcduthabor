@@ -1,3 +1,4 @@
+import { pageAlternates } from '@/lib/alternates';
 import type { Metadata } from 'next';
 import { getTranslations } from 'next-intl/server';
 import Header from '@/components/Header';
@@ -7,24 +8,12 @@ import { SITE } from '@/lib/site';
 
 const baseUrl = 'https://parcduthabor.com';
 
-export const dynamicParams = false;
-
-export function generateStaticParams() {
-  return [{ locale: 'fr' }];
-}
-
 export const metadata: Metadata = {
   metadataBase: new URL(baseUrl),
   title: 'Accès au Parc du Thabor à Rennes | Transport, parking et itinéraire',
   description:
     "Comment venir au Parc du Thabor à Rennes : à pied depuis le centre-ville et la gare, en bus et métro STAR, en voiture et stationnement à proximité. Itinéraire et conseils pratiques.",
-  alternates: {
-    canonical: `${baseUrl}/fr/acces`,
-    languages: {
-      fr: `${baseUrl}/fr/acces`,
-      'x-default': `${baseUrl}/fr/acces`,
-    },
-  },
+  alternates: pageAlternates('fr', '/acces'),
   robots: { index: true, follow: true },
 };
 

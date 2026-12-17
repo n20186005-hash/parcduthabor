@@ -1,3 +1,4 @@
+import { pageAlternates } from '@/lib/alternates';
 import type { Metadata } from 'next';
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
@@ -5,24 +6,12 @@ import TopicRelated from '@/components/TopicRelated';
 
 const baseUrl = 'https://parcduthabor.com';
 
-export const dynamicParams = false;
-
-export function generateStaticParams() {
-  return [{ locale: 'fr' }];
-}
-
 export const metadata: Metadata = {
   metadataBase: new URL(baseUrl),
   title: 'Que faire à Rennes : les incontournables à voir et à faire',
   description:
     'Que faire à Rennes ? Le Parc du Thabor bien sûr, mais aussi le Parlement de Bretagne, la Cathédrale Saint-Pierre, le Marché des Lices, Les Champs Libres, le Musée des Beaux-Arts et les balades dans le centre historique.',
-  alternates: {
-    canonical: `${baseUrl}/fr/que-faire-a-rennes`,
-    languages: {
-      fr: `${baseUrl}/fr/que-faire-a-rennes`,
-      'x-default': `${baseUrl}/fr/que-faire-a-rennes`,
-    },
-  },
+  alternates: pageAlternates('fr', '/que-faire-a-rennes'),
   robots: { index: true, follow: true },
 };
 

@@ -1,3 +1,4 @@
+import { pageAlternates } from '@/lib/alternates';
 import type { Metadata } from 'next';
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
@@ -5,24 +6,12 @@ import TopicRelated from '@/components/TopicRelated';
 
 const baseUrl = 'https://parcduthabor.com';
 
-export const dynamicParams = false;
-
-export function generateStaticParams() {
-  return [{ locale: 'fr' }];
-}
-
 export const metadata: Metadata = {
   metadataBase: new URL(baseUrl),
   title: 'Plan du Parc du Thabor à Rennes | Carte et organisation du parc',
   description:
     'Plan et organisation du Parc du Thabor à Rennes : jardin à la française, roseraie, jardin botanique, orangerie, volière et promenades. Boucle de visite suggérée.',
-  alternates: {
-    canonical: `${baseUrl}/fr/plan`,
-    languages: {
-      fr: `${baseUrl}/fr/plan`,
-      'x-default': `${baseUrl}/fr/plan`,
-    },
-  },
+  alternates: pageAlternates('fr', '/plan'),
   robots: { index: true, follow: true },
 };
 

@@ -1,3 +1,4 @@
+import { pageAlternates } from '@/lib/alternates';
 import type { Metadata } from 'next';
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
@@ -5,24 +6,12 @@ import TopicRelated from '@/components/TopicRelated';
 
 const baseUrl = 'https://parcduthabor.com';
 
-export const dynamicParams = false;
-
-export function generateStaticParams() {
-  return [{ locale: 'fr' }];
-}
-
 export const metadata: Metadata = {
   metadataBase: new URL(baseUrl),
   title: 'La roseraie du Parc du Thabor à Rennes | Floraison et visite',
   description:
     "Découvrez la roseraie du Parc du Thabor à Rennes : la collection, les périodes de floraison et les accès pour préparer votre promenade.",
-  alternates: {
-    canonical: `${baseUrl}/fr/roseraie`,
-    languages: {
-      fr: `${baseUrl}/fr/roseraie`,
-      'x-default': `${baseUrl}/fr/roseraie`,
-    },
-  },
+  alternates: pageAlternates('fr', '/roseraie'),
   robots: { index: true, follow: true },
 };
 

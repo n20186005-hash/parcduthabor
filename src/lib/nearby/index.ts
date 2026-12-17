@@ -1,3 +1,4 @@
+import { pageAlternates } from '@/lib/alternates';
 import { chineseNames } from './names';
 import { nearbyLocales, type NearbyLocale, type Place, type PlaceCopy } from './types';
 import { nearbyUI } from './ui';
@@ -32,10 +33,7 @@ export function nearbyPath(locale: NearbyLocale, slug?: string) {
 }
 
 export function nearbyAlternates(slug?: string) {
-  return {
-    ...Object.fromEntries(nearbyLocales.map((locale) => [locale, `${SITE.baseUrl}${nearbyPath(locale, slug)}`])),
-    'x-default': `${SITE.baseUrl}${nearbyPath('fr', slug)}`,
-  };
+  return pageAlternates('fr', slug ? `/alentours/${slug}` : '/alentours').languages;
 }
 
 export function nearbyMetadata(locale: NearbyLocale, place?: Place) {

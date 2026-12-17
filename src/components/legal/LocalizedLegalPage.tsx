@@ -1,6 +1,5 @@
+import { pageAlternates } from '@/lib/alternates';
 import { NextIntlClientProvider } from 'next-intl';
-import { SITE } from '@/lib/site';
-import { nearbyLocales } from '@/lib/nearby/types';
 import de from '@/messages/de.json';
 import es from '@/messages/es.json';
 import it from '@/messages/it.json';
@@ -18,11 +17,7 @@ const sections = {
 type Page = keyof typeof sections;
 
 export function legalAlternates(locale: string, page: Page) {
-  const url = (language: string) => `${SITE.baseUrl}/${language}/${page}`;
-  return {
-    canonical: url(locale),
-    languages: { ...Object.fromEntries(nearbyLocales.map(language => [language, url(language)])), 'x-default': url('fr') },
-  };
+  return pageAlternates(locale, `/${page}`);
 }
 
 export function localizedLegalMetadata(locale: Locale, page: Page) {
