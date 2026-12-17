@@ -11,6 +11,7 @@ import { useState, useEffect } from 'react';
 export default function Header({ solid = false }: { solid?: boolean }) {
   const t = useTranslations('header');
   const locale = useLocale();
+  const standalone = ['de', 'it', 'es'].includes(locale);
   const [scrolled, setScrolled] = useState(false);
 
   useEffect(() => {
@@ -36,10 +37,10 @@ export default function Header({ solid = false }: { solid?: boolean }) {
         </a>
 
         <nav className="hidden md:flex items-center gap-6">
-          {(['gallery', 'reviews', 'map'] as const).map((section) => (
+          {(standalone ? ['horaires', 'plan', 'map'] : ['gallery', 'reviews', 'map']).map((section) => (
             <a
               key={section}
-              href={`/${locale}#${section}`}
+              href={standalone && section !== 'map' ? `/${locale}/${section}` : `/${locale}#${section}`}
               className="text-sm font-medium transition-colors"
               style={{ color: showBackground ? 'var(--text-secondary)' : 'rgba(255,255,255,0.85)' }}
             >

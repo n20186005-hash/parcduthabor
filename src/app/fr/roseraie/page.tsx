@@ -38,7 +38,7 @@ export default function RoseraiePage() {
             <div className="rounded-xl overflow-hidden mb-10 border" style={{ borderColor: 'var(--border-color)' }}>
               <img
                 src="/gallery/parc-du-thabor-3.jpg"
-                alt="Roseraie du Parc du Thabor en fleurs à Rennes"
+                alt="Allée de gravier entre les massifs et les arches végétales de la roseraie du Thabor"
                 className="w-full h-72 object-cover"
                 loading="lazy"
               />

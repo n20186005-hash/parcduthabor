@@ -1,3 +1,4 @@
+import { TopicLinks } from './TopicRelated';
 import { SITE } from '@/lib/site';
 import type { NearbyLocale } from '@/lib/nearby/types';
 
@@ -92,6 +93,7 @@ export default function ParkWalk({ locale }: { locale: NearbyLocale }) {
           {walk.links.map((label, i) => <a key={label} className="underline" href={urls[i]}>{label}</a>)}
           {locale === 'fr' && <a className="underline" href="#map">Carte du Thabor</a>}
         </div>
+        <TopicLinks locale={locale} />
       </div>
     </section>
   );

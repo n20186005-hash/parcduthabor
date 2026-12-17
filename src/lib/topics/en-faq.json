@@ -1,0 +1,158 @@
+{
+  "horaires": [
+    {
+      "q": "How early can I enter the park?",
+      "a": "The gates normally open at 7:30 am year-round. Check city notices before setting out in severe weather."
+    },
+    {
+      "q": "Is 6 pm too late for a full circuit in December?",
+      "a": "You have only 30 minutes before the 6:30 pm close. Stick to the flower beds near Place Saint-Melaine and return through the same gate."
+    },
+    {
+      "q": "When can I stay past 8 pm?",
+      "a": "From May through August the gates close at 8:30 pm. The earlier 8 pm closing time takes effect on 1 September."
+    },
+    {
+      "q": "When should I start a 90-minute walk in March?",
+      "a": "A 6:15 pm start gets you back around 7:45 pm, leaving a quarter of an hour before the gates close at 8 pm."
+    },
+    {
+      "q": "Does the park timetable cover the Orangery?",
+      "a": "The timetable covers the garden gates. Check the exhibition listing for dates and times when you can go inside the Orangery."
+    },
+    {
+      "q": "Can I stay late for an evening event in Rennes?",
+      "a": "Check the venue, date and gate on the organiser’s notice. Plan to leave by normal closing time unless the notice explicitly allows later access."
+    }
+  ],
+  "acces": [
+    {
+      "q": "How do I walk from Sainte-Anne metro?",
+      "a": "Follow Rue Saint-Melaine to the square of the same name. Allow about ten minutes on foot."
+    },
+    {
+      "q": "Which gate avoids the long staircase?",
+      "a": "Choose Place Saint-Melaine or Rue de la Palestine. The Rue de Paris entrance is stairs only."
+    },
+    {
+      "q": "What should I put in my navigation app to meet friends?",
+      "a": "Search for Place Saint-Melaine, Rennes, and agree to meet by the church gate. The park pin alone does not identify a specific entrance."
+    },
+    {
+      "q": "Can I ride a bike through the gardens?",
+      "a": "Walk your bicycle or scooter from the gate. Allow time to cross the park on foot."
+    },
+    {
+      "q": "Where can I park nearby?",
+      "a": "Compare the Kléber car park with parking at Place Saint-Melaine. Check posted charges and leave time to walk from your space."
+    },
+    {
+      "q": "Which entrance is near refreshments?",
+      "a": "There is a food outlet near the Rue de la Palestine gate. Check whether it is open before relying on it for lunch."
+    }
+  ],
+  "roseraie": [
+    {
+      "q": "Can I predict the exact week the roses will flower?",
+      "a": "Different varieties bloom at different times. Aim for late spring or early summer and allow for recent weather."
+    },
+    {
+      "q": "Do I need a separate rose garden ticket?",
+      "a": "The rose beds are part of the free municipal park. You do not need a timed booking to walk around them on your own."
+    },
+    {
+      "q": "How can I compare the roses from the path?",
+      "a": "Look at a bud and an open flower on the same bush. Move to the next row to compare petal shapes and colours."
+    },
+    {
+      "q": "When is the light best for close-ups?",
+      "a": "Try the morning or an overcast day. Diffuse light helps retain detail in pale petals."
+    },
+    {
+      "q": "What if few roses are out?",
+      "a": "Continue to the spiral beds of the botanical garden, then look at the patterns of the formal flower beds."
+    },
+    {
+      "q": "Can I visit after a shower?",
+      "a": "Stay on the paths and avoid leaning on wet stems. If the city closes the park in severe weather, postpone your walk."
+    }
+  ],
+  "plan": [
+    {
+      "q": "How do I recognise the formal garden?",
+      "a": "From Place Saint-Melaine, look for straight lines of flower beds and the pool. Use the bandstand as a landmark on your return."
+    },
+    {
+      "q": "How do I tell the botanical garden from the rose garden?",
+      "a": "Follow the spiral of labelled botanical beds. The neighbouring rose garden groups roses together for comparison."
+    },
+    {
+      "q": "Where do the paths become less formal?",
+      "a": "Leave the straight vistas of the French garden for the winding paths and mature trees of the English garden."
+    },
+    {
+      "q": "What fits into half an hour?",
+      "a": "Walk from the gate by the church towards the bandstand. Turn back halfway through your time instead of looking for another exit."
+    },
+    {
+      "q": "How can I plan a walk with children?",
+      "a": "Pick the aviary or the playground as the main stop. Agree on a meeting point at your starting gate before you split up."
+    },
+    {
+      "q": "Which way leads back to Sainte-Anne?",
+      "a": "Return to Place Saint-Melaine and follow Rue Saint-Melaine towards the metro. The Rue de Paris exit leads to a long flight of steps."
+    }
+  ],
+  "que-faire-a-rennes": [
+    {
+      "q": "What can I see for free near Thabor?",
+      "a": "Combine the gardens with Place du Parlement and the timber-framed houses in the old town. You can see the façades without buying tickets."
+    },
+    {
+      "q": "Where should I go on Saturday morning?",
+      "a": "Start at Place des Lices while the market is trading. Visit the halls and stalls before lunch."
+    },
+    {
+      "q": "What works well on a rainy day?",
+      "a": "Les Champs Libres brings several indoor attractions together. For paintings, check the opening hours of the Musée des Beaux-Arts."
+    },
+    {
+      "q": "Can I walk straight into the Parliament of Brittany?",
+      "a": "The building houses the Court of Appeal. View the façade from the square and check guided visits with the tourist office for interior access."
+    },
+    {
+      "q": "Where can I walk by the water?",
+      "a": "Choose Prairies Saint-Martin for a stroll by the canal. Save Parc des Gayeulles for a longer outing in the north of town."
+    },
+    {
+      "q": "Where can I see the old defences?",
+      "a": "From Saint-Pierre Cathedral, head to the Portes Mordelaises. Look for the twin towers from the public approaches."
+    }
+  ],
+  "visiter-rennes-1-jour": [
+    {
+      "q": "What order works on a Saturday?",
+      "a": "Start at the Lices market, then visit the cathedral and Parliament square. That leaves the afternoon for Thabor."
+    },
+    {
+      "q": "Can I follow this route on a Tuesday?",
+      "a": "Replace the market with the timber-framed streets around Place des Lices. Check the weekly closing day of your chosen museum."
+    },
+    {
+      "q": "What should I skip if I arrive at noon?",
+      "a": "Have lunch in the centre, then see Parliament square and the formal garden. Leave the canal and Gayeulles for another day."
+    },
+    {
+      "q": "How should I adjust the day in winter?",
+      "a": "Go to the park just after lunch and leave before 6:30 pm. Save the old town streets for the evening."
+    },
+    {
+      "q": "How do I fit in a timed visit?",
+      "a": "Reserve the museum or guided tour slot first and include the journey there. Shorten the garden loop to fit the time left."
+    },
+    {
+      "q": "Where should I finish before an evening train?",
+      "a": "From Les Champs Libres, continue to the station rather than doubling back to the canal. Check your departure time and platform."
+    }
+  ]
+}

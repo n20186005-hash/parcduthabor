@@ -1,0 +1,178 @@
+{
+  "pages": {
+    "horaires": {
+      "title": "Orari del Parc du Thabor",
+      "body": "I cancelli aprono alle 7:30 in ogni stagione. Prima di partire dal centro di Rennes per una passeggiata serale al roseto, controlla a che ora chiude il parco nel mese della visita."
+    },
+    "acces": {
+      "title": "Come arrivare al Parc du Thabor",
+      "body": "Scegli l’ingresso prima di partire. Dal centro di Rennes, place Saint-Melaine è un buon punto di partenza per il giardino francese e il chiosco della musica."
+    },
+    "roseraie": {
+      "title": "Il roseto del Parc du Thabor",
+      "body": "Passeggia tra le aiuole per confrontare le varietà di rose, poi prosegui verso le collezioni botaniche. L’ingresso al parco comunale di Rennes è gratuito."
+    },
+    "plan": {
+      "title": "Mappa e percorso nel Parc du Thabor",
+      "body": "Il chiosco della musica, la vasca e le aiuole a spirale aiutano a orientarsi fra dieci ettari di giardini. Il giro proposto inizia e finisce accanto alla chiesa."
+    },
+    "que-faire-a-rennes": {
+      "title": "Cosa fare a Rennes",
+      "body": "Abbina al Thabor le vie con le case a graticcio, il mercato del sabato o un museo. Scegli le tappe vicine tra loro in base al tempo e al meteo."
+    },
+    "visiter-rennes-1-jour": {
+      "title": "Rennes in un giorno",
+      "body": "Dal centro storico cammina fino al Parc du Thabor e concludi la giornata vicino alla stazione o al canale. Gli orari indicano le tappe suggerite. Verifica le aperture delle singole sedi."
+    }
+  },
+  "hours": {
+    "title": "Orari per stagione",
+    "period": "Periodo",
+    "hours": "Apertura",
+    "autumn": "Da ottobre a febbraio",
+    "spring": "Marzo e aprile",
+    "summer": "Da maggio ad agosto",
+    "september": "Settembre",
+    "orangery": "Orangerie",
+    "note": "Per entrare nell’edificio controlla il calendario e gli orari della mostra in corso.",
+    "source": "Orari del Comune di Rennes",
+    "weather": "Il parco può chiudere in caso di maltempo."
+  },
+  "access": [
+    {
+      "title": "Da place de la Mairie",
+      "body": "Cammina verso il Parlamento di Bretagna, poi raggiungi place Saint-Melaine e il cancello accanto alla chiesa."
+    },
+    {
+      "title": "Dalla stazione di Rennes",
+      "body": "Prendi l’uscita nord verso il centro. Per camminare meno cerca sul sito di STAR un collegamento per Sainte-Anne."
+    },
+    {
+      "title": "Dall’aeroporto di Rennes Bretagne",
+      "body": "Verifica i collegamenti per la data di arrivo. Imposta come destinazione place Saint-Melaine per concludere il tragitto a piedi davanti al cancello."
+    },
+    {
+      "title": "Mezzi pubblici",
+      "body": "Le linee a e b della metro fermano a Sainte-Anne. Per gli autobus cerca le fermate Thabor e Fossés nella rete STAR."
+    },
+    {
+      "title": "A piedi",
+      "body": "Nel tragitto attraverso il centro storico includi la cattedrale Saint-Pierre e la piazza del Parlamento."
+    },
+    {
+      "title": "In auto",
+      "body": "Confronta il parcheggio Kléber e i posti in place Saint-Melaine. Leggi la segnaletica prima di lasciare l’auto."
+    }
+  ],
+  "parking": {
+    "title": "Parcheggio",
+    "body": "Prevedi la sosta a pagamento e un breve tratto a piedi. Se viaggiate in gruppo, concordate il cancello di ritrovo.",
+    "address": "Indirizzo",
+    "phone": "Telefono",
+    "map": "Apri in Google Maps"
+  },
+  "rose": {
+    "alt": "Vialetto di ghiaia tra aiuole di rose e archi verdi nel Parc du Thabor",
+    "title": "Quando fioriscono le rose?",
+    "body": "Tra la tarda primavera e l’inizio dell’estate è più facile trovare rose in fiore. Il meteo può anticipare alcune varietà. Per allungare la passeggiata torna dal giardino botanico.",
+    "lists": [
+      {
+        "title": "Cosa osservare",
+        "items": [
+          "Fiori semplici e doppi",
+          "Contrasti di colore tra le aiuole",
+          "Boccioli e fiori sullo stesso ramo",
+          "Prospettive lungo le file di rose"
+        ]
+      },
+      {
+        "title": "Consigli per la visita",
+        "items": [
+          "Approfitta della luce del mattino.",
+          "Al ritorno passa dal giardino francese.",
+          "Scatta i primi piani dal vialetto.",
+          "Tieni il tempo necessario per tornare al cancello."
+        ]
+      }
+    ]
+  },
+  "zones": [
+    {
+      "title": "Giardino alla francese",
+      "body": "Segui le aiuole simmetriche fino alla vasca. Usa il chiosco della musica per ritrovare la direzione della chiesa."
+    },
+    {
+      "title": "Roseto",
+      "body": "Passeggia tra i filari per vedere come cambia la forma del fiore man mano che si apre."
+    },
+    {
+      "title": "Giardino botanico",
+      "body": "Segui la spirale delle aiuole e leggi i cartellini per riconoscere le piante che ti incuriosiscono."
+    },
+    {
+      "title": "Orangerie e chiosco della musica",
+      "body": "Entrambi si vedono dai viali. Consulta il programma delle mostre se vuoi entrare nell’Orangerie."
+    },
+    {
+      "title": "Voliera",
+      "body": "È un buon punto per una pausa con i bambini. Osservate gli uccelli dal sentiero senza disturbarli."
+    },
+    {
+      "title": "Giardino all’inglese",
+      "body": "Dopo le aiuole geometriche, cambia ritmo seguendo i vialetti sinuosi fra i grandi alberi."
+    }
+  ],
+  "loop": {
+    "title": "Giro suggerito di circa 90 minuti",
+    "items": [
+      "Ingresso di place Saint-Melaine",
+      "Giardino francese e vasca",
+      "Roseto",
+      "Orangerie e chiosco",
+      "Spirale botanica",
+      "Sentieri del giardino inglese",
+      "Ritorno verso il centro storico"
+    ]
+  },
+  "city": {
+    "groups": [
+      "Parchi e giardini",
+      "Storia e patrimonio",
+      "Cultura",
+      "Mercati e passeggiate"
+    ],
+    "park": "Dal cancello vicino alla chiesa puoi visitare gratis il giardino francese, la collezione botanica e il roseto.",
+    "title": "Spostarsi a Rennes",
+    "body": "Esplora il centro a piedi. Per le distanze maggiori consulta le linee a e b della metro e gli autobus STAR. Verifica gli orari per le visite agli interni."
+  },
+  "steps": [
+    {
+      "title": "Centro storico",
+      "body": "Di sabato inizia al mercato delle Lices. Passa tra le case a graticcio, visita la cattedrale Saint-Pierre e ammira la facciata del Parlamento di Bretagna."
+    },
+    {
+      "title": "Pranzo in centro",
+      "body": "Cerca un locale vicino a place de la Mairie. Dopo pranzo prosegui verso Sainte-Anne e imbocca rue Saint-Melaine."
+    },
+    {
+      "title": "Parc du Thabor",
+      "body": "Dedica due o tre ore al giardino francese, al roseto, alla spirale botanica e alla voliera. Se hai prenotato il museo nel primo pomeriggio, torna indietro al chiosco."
+    },
+    {
+      "title": "Una tappa al coperto",
+      "body": "Scegli Les Champs Libres per la storia regionale o il Musée des Beaux-Arts per la pittura. Verifica l’ultimo ingresso e anticipa la tappa se necessario."
+    },
+    {
+      "title": "Cena e passeggiata",
+      "body": "Rientra in centro per cena. Se c’è ancora luce e hai tempo, concludi con una passeggiata sul canale Saint-Martin."
+    }
+  ],
+  "tips": {
+    "title": "Consigli pratici",
+    "items": [
+      "Scegli scarpe adatte alle strade lastricate.",
+      "Controlla le tratte più lunghe su STAR.",
+      "Lascia un margine per tornare alla stazione."
+    ]
+  }
+}

@@ -1,0 +1,178 @@
+{
+  "pages": {
+    "horaires": {
+      "title": "Parc du Thabor opening hours",
+      "body": "The gates open at 7:30 am in every season. Check the closing time for your month before planning a walk from central Rennes or a late visit to the rose garden."
+    },
+    "acces": {
+      "title": "Getting to Parc du Thabor",
+      "body": "Choose your gate before setting out. From central Rennes, Place Saint-Melaine is a convenient starting point for the formal garden and bandstand."
+    },
+    "roseraie": {
+      "title": "The rose garden at Parc du Thabor",
+      "body": "Follow the paths between the rose beds in Rennes to compare varieties, then continue to the botanical collection. Admission to the municipal garden is free."
+    },
+    "plan": {
+      "title": "Parc du Thabor map and walking route",
+      "body": "Use the bandstand, the formal pool and the spiral beds to find your way around ten hectares of gardens. This suggested loop starts and ends by the church."
+    },
+    "que-faire-a-rennes": {
+      "title": "Things to do in Rennes",
+      "body": "Pair a walk through Thabor with timber-framed streets, the Saturday market or a museum. Choose a group of nearby sights to suit the weather and time available."
+    },
+    "visiter-rennes-1-jour": {
+      "title": "Rennes in one day",
+      "body": "Walk from the old town to Parc du Thabor and finish near the station or the canal. The times below are suggestions for planning, not venue opening hours."
+    }
+  },
+  "hours": {
+    "title": "Seasonal timetable",
+    "period": "Season",
+    "hours": "Opening hours",
+    "autumn": "October to February",
+    "spring": "March and April",
+    "summer": "May to August",
+    "september": "September",
+    "orangery": "Orangery",
+    "note": "Check each exhibition’s schedule before planning an indoor visit.",
+    "source": "Municipal opening hours",
+    "weather": "Severe weather can lead to temporary closure."
+  },
+  "access": [
+    {
+      "title": "From Place de la Mairie",
+      "body": "Walk towards the Parlement de Bretagne, then make for Place Saint-Melaine and the gate beside the church."
+    },
+    {
+      "title": "From Rennes station",
+      "body": "Take the north exit for the city centre. For a shorter walk, check the STAR journey planner for a connection to Sainte-Anne."
+    },
+    {
+      "title": "From Rennes Bretagne Airport",
+      "body": "Check connections for your arrival date. Search for Place Saint-Melaine as the destination so the walking leg ends at a gate."
+    },
+    {
+      "title": "Public transport",
+      "body": "Metro lines a and b serve Sainte-Anne. Thabor and Fossés are useful bus stops to look up on the STAR network."
+    },
+    {
+      "title": "On foot",
+      "body": "For a walk through the old town, visit Saint-Pierre Cathedral and Parliament square on your way to the park."
+    },
+    {
+      "title": "By car",
+      "body": "Compare parking at Kléber and Place Saint-Melaine. Check local restrictions before leaving the car."
+    }
+  ],
+  "parking": {
+    "title": "Parking",
+    "body": "Allow for paid parking and a short walk. If you are meeting friends, agree on the gate as well as the street.",
+    "address": "Address",
+    "phone": "Telephone",
+    "map": "Open in Google Maps"
+  },
+  "rose": {
+    "alt": "Gravel path between rose beds and green arches at Parc du Thabor",
+    "title": "When are the roses in flower?",
+    "body": "Late spring and early summer are good times to look for flowers. A sunny spell can bring some varieties on before others. Follow the paths back through the botanical garden for a longer walk.",
+    "lists": [
+      {
+        "title": "What to look for",
+        "items": [
+          "Single and double flowers",
+          "Contrasting colours in adjacent beds",
+          "Buds and open blooms on one stem",
+          "Long views along the rows"
+        ]
+      },
+      {
+        "title": "Visiting tips",
+        "items": [
+          "Try soft morning light for photos",
+          "Include the formal garden on your return",
+          "Frame close-ups from the path",
+          "Allow time to reach the gates before closing"
+        ]
+      }
+    ]
+  },
+  "zones": [
+    {
+      "title": "Formal garden",
+      "body": "Follow the symmetrical beds towards the pool. Use the bandstand as a landmark for your return to the church."
+    },
+    {
+      "title": "Rose garden",
+      "body": "Walk between the beds to see how the outlines of individual flowers change as they open."
+    },
+    {
+      "title": "Botanical garden",
+      "body": "The spiral arrangement makes it easy to follow the collection. Pause by the labels to identify a plant."
+    },
+    {
+      "title": "Orangery and bandstand",
+      "body": "Look at both buildings from the paths. Check the programme if you hope to enter the Orangery."
+    },
+    {
+      "title": "Aviary",
+      "body": "Make this a stopping point with children. Watch the birds from the path without disturbing them."
+    },
+    {
+      "title": "English garden",
+      "body": "The paths curve between mature trees. Take this detour for a change of pace after the formal beds."
+    }
+  ],
+  "loop": {
+    "title": "Suggested loop of about 90 minutes",
+    "items": [
+      "Place Saint-Melaine gate",
+      "Formal garden and pool",
+      "Rose beds",
+      "Orangery and bandstand",
+      "Botanical spiral",
+      "English garden paths",
+      "Return towards the old town"
+    ]
+  },
+  "city": {
+    "groups": [
+      "Parks and gardens",
+      "Heritage and history",
+      "Culture",
+      "Markets and walks"
+    ],
+    "park": "Start at the church gate for a free walk through the formal garden, botanical collection and rose beds.",
+    "title": "Getting around Rennes",
+    "body": "Explore the old town on foot. For longer journeys, check metro lines a and b and the STAR bus network. Confirm visiting times before going inside a venue."
+  },
+  "steps": [
+    {
+      "title": "Old town",
+      "body": "On Saturdays start at the Lices market. Walk past the timber-framed houses, visit Saint-Pierre Cathedral and look at the façade of the Parliament of Brittany."
+    },
+    {
+      "title": "Lunch in the centre",
+      "body": "Pick a place near Place de la Mairie. From the square, head towards Sainte-Anne for the walk along Rue Saint-Melaine."
+    },
+    {
+      "title": "Parc du Thabor",
+      "body": "Allow two to three hours for the formal garden, rose beds, botanical spiral and aviary. If you have an early museum booking, turn back at the bandstand."
+    },
+    {
+      "title": "An indoor stop",
+      "body": "Choose Les Champs Libres for regional history or the Musée des Beaux-Arts for paintings. Check last admission first and move this stop earlier if needed."
+    },
+    {
+      "title": "Dinner and a walk",
+      "body": "Return to the old town for dinner. If there is daylight and time to spare, finish with a stroll along the Saint-Martin canal."
+    }
+  ],
+  "tips": {
+    "title": "Practical tips",
+    "items": [
+      "Wear shoes suited to cobbled streets.",
+      "Use the STAR planner for longer journeys.",
+      "Allow a buffer for the walk back to the station."
+    ]
+  }
+}

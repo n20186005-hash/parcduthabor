@@ -19,12 +19,12 @@ const steps = [
   {
     time: 'Matin · 9 h – 12 h',
     title: 'Le centre historique',
-    body: 'Commencez par la Cathédrale Saint-Pierre, puis descendez vers la Place du Parlement de Bretagne pour admirer sa façade classique. Flânez dans les ruelles à colombages (rue du Chêne, rue de la Psalette) jusqu’à la Place des Lices.',
+    body: 'Le samedi, commencez au marché des Lices avant de rejoindre la cathédrale Saint-Pierre. Les autres jours, commencez par la cathédrale Saint-Pierre, puis descendez vers la Place du Parlement de Bretagne pour admirer sa façade classique. Flânez dans les ruelles à colombages (rue du Chêne, rue de la Psalette) jusqu’à la Place des Lices.',
   },
   {
     time: 'Midi · 12 h – 14 h',
-    title: 'Déjeuner et marché',
-    body: 'Le samedi, ne manquez pas le Marché des Lices, l’un des plus grands de France. En semaine, profitez d’une terrasse place de la Mairie ou dans les alentours.',
+    title: 'Déjeuner dans le centre',
+    body: 'Déjeunez près de la place de la Mairie. Rejoignez ensuite Sainte-Anne pour emprunter la rue Saint-Melaine vers le parc.',
   },
   {
     time: 'Après-midi · 14 h – 17 h',
@@ -34,7 +34,7 @@ const steps = [
   {
     time: 'Fin d’après-midi · 17 h – 19 h',
     title: 'Culture au choix',
-    body: 'Selon vos envies, poursuivez vers Les Champs Libres (Musée de Bretagne, Espace des Sciences, planétarium) ou le Musée des Beaux-Arts, tous proches du centre.',
+    body: 'Choisissez Les Champs Libres pour l’histoire régionale ou le musée des Beaux-Arts pour la peinture. Vérifiez la dernière admission et avancez cette étape si nécessaire.',
   },
   {
     time: 'Soir · 19 h +',

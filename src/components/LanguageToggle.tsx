@@ -1,5 +1,6 @@
 'use client';
 
+import { topicSlugs } from '@/lib/alternates';
 import { useLocale } from 'next-intl';
 import { useRouter, usePathname } from 'next/navigation';
 import { languageNames, nearbyUI } from '@/lib/nearby/ui';
@@ -47,7 +48,7 @@ export default function LanguageToggle() {
     
     const legal = ['privacy-policy', 'terms-of-service', 'cookie-settings'];
     const hasTarget = segments[0] === 'alentours' ||
-      legal.includes(segments[0]);
+      legal.includes(segments[0]) || topicSlugs.some(slug => slug === segments[0]);
     router.push(`/${next}${hasTarget ? `/${segments.join('/')}` : ''}`);
   }
 

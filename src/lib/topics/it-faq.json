@@ -1,0 +1,158 @@
+{
+  "horaires": [
+    {
+      "q": "A che ora si può entrare al mattino?",
+      "a": "L’apertura ordinaria è alle 7:30 tutto l’anno. In caso di maltempo consulta gli avvisi del Comune prima di partire."
+    },
+    {
+      "q": "A dicembre alle 18 c’è tempo per un giro completo?",
+      "a": "Manca solo mezz’ora alla chiusura delle 18:30. Resta vicino alle aiuole di place Saint-Melaine e torna allo stesso cancello."
+    },
+    {
+      "q": "Quando posso restare oltre le 20?",
+      "a": "Da maggio ad agosto i cancelli chiudono alle 20:30. Dal primo settembre la chiusura torna alle 20."
+    },
+    {
+      "q": "A che ora iniziare un giro di 90 minuti a marzo?",
+      "a": "Partendo alle 18:15 rientri verso le 19:45, con un quarto d’ora di margine prima della chiusura delle 20."
+    },
+    {
+      "q": "Questi orari valgono anche per l’Orangerie?",
+      "a": "La tabella riguarda i cancelli del parco. Per entrare nell’Orangerie controlla le date e gli orari della singola mostra."
+    },
+    {
+      "q": "Un evento serale a Rennes consente di restare nel parco?",
+      "a": "Verifica sede, data e ingresso nel programma degli organizzatori. Senza un’apertura straordinaria esplicita, esci entro l’orario abituale."
+    }
+  ],
+  "acces": [
+    {
+      "q": "Come arrivo a piedi dalla metro Sainte-Anne?",
+      "a": "Segui rue Saint-Melaine fino alla piazza omonima. Calcola circa dieci minuti di cammino."
+    },
+    {
+      "q": "Da dove entro per evitare la scalinata?",
+      "a": "Scegli place Saint-Melaine o rue de la Palestine. Da rue de Paris l’unico accesso è la grande scalinata."
+    },
+    {
+      "q": "Quale punto imposto sul navigatore per ritrovare gli amici?",
+      "a": "Cerca «Place Saint-Melaine, Rennes» e concorda il cancello vicino alla chiesa. Il segnaposto del parco non identifica un ingresso preciso."
+    },
+    {
+      "q": "Posso attraversare il parco in bicicletta?",
+      "a": "Bici e monopattini vanno condotti a mano dal cancello. Calcola il tempo necessario per attraversare i giardini a piedi."
+    },
+    {
+      "q": "Dove posso lasciare l’auto?",
+      "a": "Confronta il parcheggio Kléber con i posti di place Saint-Melaine. Controlla le tariffe esposte e considera il tragitto a piedi fino al cancello."
+    },
+    {
+      "q": "Quale ingresso è vicino al punto ristoro?",
+      "a": "Il punto ristoro si trova vicino all’entrata di rue de la Palestine. Verifica sul posto se è aperto prima di contarci per il pranzo."
+    }
+  ],
+  "roseraie": [
+    {
+      "q": "Si può prevedere la settimana di piena fioritura?",
+      "a": "Le varietà fioriscono in momenti diversi e il tempo incide sulle date. Punta sulla tarda primavera o sull’inizio dell’estate, lasciando un po’ di flessibilità."
+    },
+    {
+      "q": "Serve un biglietto per il roseto?",
+      "a": "Il roseto fa parte del parco comunale gratuito. Per una passeggiata in autonomia non serve prenotare una fascia oraria."
+    },
+    {
+      "q": "Come confronto le rose senza entrare nelle aiuole?",
+      "a": "Dal vialetto osserva un bocciolo e una rosa aperta sullo stesso cespuglio. Passa alla fila successiva per confrontare forma e colore dei petali."
+    },
+    {
+      "q": "Quando conviene fotografare i dettagli?",
+      "a": "Prova al mattino o con il cielo velato. La luce diffusa aiuta a conservare i dettagli dei petali chiari."
+    },
+    {
+      "q": "Che cosa posso vedere se ci sono poche rose?",
+      "a": "Prosegui verso le aiuole a spirale del giardino botanico e poi cerca i disegni geometrici del giardino alla francese."
+    },
+    {
+      "q": "Posso visitare il roseto dopo un acquazzone?",
+      "a": "Resta sui vialetti e non appoggiarti ai rami bagnati. Se il Comune chiude il parco per maltempo, rimanda la visita."
+    }
+  ],
+  "plan": [
+    {
+      "q": "Come riconosco il giardino alla francese?",
+      "a": "Da place Saint-Melaine cerca le aiuole rettilinee e la vasca. Al ritorno usa il chiosco della musica come punto di riferimento."
+    },
+    {
+      "q": "Come distinguo il giardino botanico dal roseto?",
+      "a": "Le aiuole botaniche con i cartellini formano una spirale. Nel vicino roseto puoi confrontare le varietà di rose."
+    },
+    {
+      "q": "Dove trovo sentieri più sinuosi?",
+      "a": "Lascia le prospettive rettilinee del giardino francese e passa ai vialetti curvi tra i grandi alberi del giardino inglese."
+    },
+    {
+      "q": "Quale percorso sta in mezz’ora?",
+      "a": "Dal cancello vicino alla chiesa cammina verso il chiosco della musica. A metà del tempo torna sui tuoi passi senza cercare un’altra uscita."
+    },
+    {
+      "q": "Come organizzare il giro con i bambini?",
+      "a": "Scegli la voliera o l’area giochi come tappa principale. Prima di separarvi fissate un punto di ritrovo al cancello di partenza."
+    },
+    {
+      "q": "Come torno alla metro Sainte-Anne?",
+      "a": "Torna in place Saint-Melaine e percorri rue Saint-Melaine verso la metro. L’uscita di rue de Paris porta a una lunga scalinata."
+    }
+  ],
+  "que-faire-a-rennes": [
+    {
+      "q": "Cosa posso vedere gratis vicino al Thabor?",
+      "a": "Abbina al parco la piazza del Parlamento e le case a graticcio del centro storico. Per ammirare le facciate non serve il biglietto."
+    },
+    {
+      "q": "Dove vado il sabato mattina?",
+      "a": "Inizia da place des Lices mentre si tiene il mercato. Visita i padiglioni e le bancarelle prima di pranzo."
+    },
+    {
+      "q": "Che cosa posso fare se piove?",
+      "a": "Les Champs Libres riunisce varie attività al coperto. Se preferisci la pittura, controlla gli orari del Musée des Beaux-Arts."
+    },
+    {
+      "q": "Si può entrare liberamente nel Parlamento di Bretagna?",
+      "a": "Il palazzo ospita la Corte d’appello. Osserva la facciata dalla piazza e chiedi all’ufficio turistico le date delle visite guidate agli interni."
+    },
+    {
+      "q": "Dove passeggiare lungo l’acqua?",
+      "a": "Per una passeggiata sul canale scegli le Prairies Saint-Martin. Dedica più tempo al Parc des Gayeulles, a nord della città."
+    },
+    {
+      "q": "Dove vedo le antiche fortificazioni?",
+      "a": "Dalla cattedrale Saint-Pierre raggiungi le Portes Mordelaises. Dai percorsi aperti al pubblico puoi osservare le due torri."
+    }
+  ],
+  "visiter-rennes-1-jour": [
+    {
+      "q": "In che ordine conviene visitare Rennes di sabato?",
+      "a": "Prima il mercato delle Lices, poi la cattedrale e la piazza del Parlamento. Così hai il pomeriggio libero per il Thabor."
+    },
+    {
+      "q": "Il percorso funziona anche di martedì?",
+      "a": "Sostituisci il mercato con una passeggiata fra le case a graticcio intorno a place des Lices. Verifica il giorno di chiusura del museo scelto."
+    },
+    {
+      "q": "Cosa salto se arrivo a mezzogiorno?",
+      "a": "Pranza in centro, poi visita la piazza del Parlamento e il giardino francese. Lascia il canale e le Gayeulles per un’altra giornata."
+    },
+    {
+      "q": "Come adatto il giro all’inverno?",
+      "a": "Vai al parco subito dopo pranzo ed esci prima delle 18:30. Tieni le vie del centro storico per la sera."
+    },
+    {
+      "q": "Come inserisco una visita su prenotazione?",
+      "a": "Blocca prima l’orario della visita e il tempo per raggiungere il punto d’incontro. Accorcia il giro del parco in base al tempo rimasto."
+    },
+    {
+      "q": "Dove finire il giro se ho un treno serale?",
+      "a": "Da Les Champs Libres prosegui verso la stazione senza tornare al canale. Controlla l’ora di partenza e il binario."
+    }
+  ]
+}

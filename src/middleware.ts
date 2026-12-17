@@ -1,7 +1,7 @@
 import createMiddleware from 'next-intl/middleware';
 import { NextResponse, type NextRequest } from 'next/server';
 import { routing } from './i18n/routing';
-import { frenchTopics, pageAlternates } from './lib/alternates';
+import { topicSlugs, pageAlternates } from './lib/alternates';
 import { nearbyLocales } from './lib/nearby/types';
 import { places } from './lib/nearby/places';
 
@@ -18,7 +18,7 @@ export default function middleware(request: NextRequest) {
   if (!response.ok || !nearbyLocales.some(lang => lang === locale)) return response;
 
   const suffix = rest.length ? '/' + rest.join('/') : '';
-  const topic = locale === 'fr' && frenchTopics.some(slug => suffix === '/' + slug);
+  const topic = topicSlugs.some(slug => suffix === '/' + slug);
   if (topic || translated.has(suffix)) {
     const { languages } = pageAlternates(locale, suffix);
     const links = Object.entries(languages).map(([lang, url]) =>

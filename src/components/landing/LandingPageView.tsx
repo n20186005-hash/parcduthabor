@@ -225,7 +225,7 @@ export default function LandingPageView({ content }: { content: LandingContent }
         </section>
 
         {/* Map */}
-        <section className="px-4 sm:px-6 pb-14">
+        <section id="map" className="px-4 sm:px-6 pb-14">
           <div className="max-w-5xl mx-auto">
             <h2
               className="font-display text-2xl sm:text-3xl font-semibold mb-3"

@@ -1,0 +1,158 @@
+{
+  "horaires": [
+    {
+      "q": "À quelle heure peut-on entrer le matin ?",
+      "a": "L’ouverture habituelle est à 7 h 30 toute l’année. En cas d’intempéries, vérifiez les avis de la Ville avant de partir."
+    },
+    {
+      "q": "Peut-on faire le tour en arrivant à 18 h en décembre ?",
+      "a": "Il ne reste que trente minutes avant 18 h 30. Limitez-vous aux parterres près de la place Saint-Melaine et revenez par la même grille."
+    },
+    {
+      "q": "Quand le parc reste-t-il ouvert après 20 h ?",
+      "a": "De mai à août, la fermeture est à 20 h 30. En septembre, elle revient à 20 h dès le début du mois."
+    },
+    {
+      "q": "À quelle heure commencer une boucle de 90 minutes en mars ?",
+      "a": "En partant à 18 h 15, vous terminez vers 19 h 45, soit un quart d’heure avant la fermeture à 20 h."
+    },
+    {
+      "q": "Les horaires du parc valent-ils pour l’Orangerie ?",
+      "a": "Ils concernent les grilles du jardin. Pour entrer dans l’Orangerie, consultez les dates et les heures propres à l’exposition."
+    },
+    {
+      "q": "Une annonce de spectacle à Rennes permet-elle de rester le soir ?",
+      "a": "Vérifiez le lieu, la date et la grille indiqués par l’organisateur. Sans consigne particulière, prévoyez de sortir avant la fermeture habituelle."
+    }
+  ],
+  "acces": [
+    {
+      "q": "Quelle sortie viser depuis le métro Sainte-Anne ?",
+      "a": "Cherchez la rue Saint-Melaine et suivez-la jusqu’à la place du même nom. Comptez environ dix minutes à pied."
+    },
+    {
+      "q": "Quelle entrée évite le grand escalier ?",
+      "a": "Privilégiez la place Saint-Melaine ou la rue de la Palestine. Depuis la rue de Paris, le passage se fait uniquement par l’escalier."
+    },
+    {
+      "q": "Que saisir dans le GPS pour retrouver le groupe ?",
+      "a": "Indiquez « place Saint-Melaine, Rennes » et précisez la grille près de l’église. Le repère général du parc ne désigne pas une entrée précise."
+    },
+    {
+      "q": "Peut-on rouler à vélo dans le parc ?",
+      "a": "Les vélos et les trottinettes doivent être tenus en main. Prévoyez de marcher dès la grille."
+    },
+    {
+      "q": "Où chercher une place de stationnement ?",
+      "a": "Comparez le parking Kléber et la place Saint-Melaine. Vérifiez les tarifs affichés et gardez du temps pour rejoindre l’entrée à pied."
+    },
+    {
+      "q": "Quelle entrée choisir pour une pause gourmande ?",
+      "a": "Un point de restauration se trouve près de la rue de la Palestine. Vérifiez son ouverture sur place avant de compter sur ce service."
+    }
+  ],
+  "roseraie": [
+    {
+      "q": "Peut-on prévoir une date exacte pour la floraison ?",
+      "a": "Les variétés ne fleurissent pas toutes ensemble. Visez la fin du printemps ou le début de l’été et gardez une marge selon la météo."
+    },
+    {
+      "q": "Faut-il acheter un billet pour la roseraie ?",
+      "a": "La roseraie fait partie du jardin municipal gratuit. Pour une promenade libre, nul besoin de réserver un créneau."
+    },
+    {
+      "q": "Comment comparer les roses sans entrer dans les massifs ?",
+      "a": "Depuis l’allée, comparez la forme des fleurs ouvertes et des boutons puis observez les nuances sur un autre rang."
+    },
+    {
+      "q": "Quand photographier les pétales ?",
+      "a": "Essayez le matin ou sous un ciel voilé. La lumière diffuse permet de garder du détail dans les pétales clairs."
+    },
+    {
+      "q": "Que faire si peu de roses sont ouvertes ?",
+      "a": "Poursuivez vers les collections botaniques en spirale puis observez les motifs des parterres du jardin français."
+    },
+    {
+      "q": "Comment visiter après une averse ?",
+      "a": "Restez sur les allées, sans vous appuyer sur les branches mouillées. Si la Ville ferme le parc, reportez la visite."
+    }
+  ],
+  "plan": [
+    {
+      "q": "Comment repérer le jardin à la française ?",
+      "a": "Depuis la place Saint-Melaine, cherchez les lignes droites des parterres et le bassin. Le kiosque sert de repère pour revenir."
+    },
+    {
+      "q": "Comment reconnaître le jardin botanique ?",
+      "a": "Suivez les plates-bandes organisées en spirale et lisez les étiquettes. La roseraie voisine regroupe les rosiers."
+    },
+    {
+      "q": "Quelles allées choisir pour changer de paysage ?",
+      "a": "Quittez les perspectives rectilignes du jardin français pour les courbes et les arbres du jardin anglais."
+    },
+    {
+      "q": "Que garder si je n’ai que 30 minutes ?",
+      "a": "Faites un aller-retour entre la grille côté église et le kiosque. Rebroussez chemin à mi-temps plutôt que de chercher une autre sortie."
+    },
+    {
+      "q": "Comment organiser une promenade avec des enfants ?",
+      "a": "Choisissez la volière ou l’aire de jeux comme étape principale, puis convenez d’un point de rendez-vous à la grille de départ."
+    },
+    {
+      "q": "Comment rentrer vers Sainte-Anne ?",
+      "a": "Revenez place Saint-Melaine et suivez la rue Saint-Melaine vers le métro. La sortie rue de Paris débouche sur un grand escalier."
+    }
+  ],
+  "que-faire-a-rennes": [
+    {
+      "q": "Que voir gratuitement autour du Thabor ?",
+      "a": "Associez le jardin à la place du Parlement et aux façades à pans de bois du centre. Ce parcours extérieur ne nécessite pas de billet."
+    },
+    {
+      "q": "Où aller le samedi matin ?",
+      "a": "Commencez place des Lices pendant le marché. Les halles et les étals sont plus faciles à intégrer avant le déjeuner."
+    },
+    {
+      "q": "Que choisir en cas de pluie ?",
+      "a": "Les Champs Libres réunissent plusieurs activités sous un même toit. Pour la peinture, choisissez le musée des Beaux-Arts et vérifiez ses heures d’ouverture."
+    },
+    {
+      "q": "Peut-on entrer librement au Parlement de Bretagne ?",
+      "a": "Le palais abrite la cour d’appel. Admirez la façade depuis la place et vérifiez les visites proposées par l’office de tourisme pour voir l’intérieur."
+    },
+    {
+      "q": "Quelle balade choisir au bord de l’eau ?",
+      "a": "Les Prairies Saint-Martin conviennent à une promenade près du canal. Réservez le parc des Gayeulles à une sortie plus longue au nord de la ville."
+    },
+    {
+      "q": "Où voir des vestiges des remparts ?",
+      "a": "Depuis la cathédrale Saint-Pierre, rejoignez les Portes mordelaises. Observez les deux tours depuis les espaces ouverts au public."
+    }
+  ],
+  "visiter-rennes-1-jour": [
+    {
+      "q": "Dans quel ordre visiter le samedi ?",
+      "a": "Placez le marché des Lices en premier, puis la cathédrale et la place du Parlement. Vous gardez ainsi l’après-midi pour le Thabor."
+    },
+    {
+      "q": "Puis-je suivre le même programme un mardi ?",
+      "a": "Remplacez le marché par les rues à pans de bois autour de la place des Lices. Contrôlez le jour de fermeture du musée choisi."
+    },
+    {
+      "q": "Que retirer si je n’arrive qu’à midi ?",
+      "a": "Déjeunez dans le centre, puis choisissez le Parlement et le jardin français. Gardez le canal et les Gayeulles pour une autre journée."
+    },
+    {
+      "q": "Comment adapter la journée en hiver ?",
+      "a": "Avancez la visite du parc après le déjeuner et prévoyez la sortie avant 18 h 30. Réservez les rues du centre pour la soirée."
+    },
+    {
+      "q": "Comment intégrer une visite à heure fixe ?",
+      "a": "Bloquez d’abord le créneau du musée ou de la visite guidée, avec le temps de trajet. Raccourcissez ensuite la boucle du parc si nécessaire."
+    },
+    {
+      "q": "Que faire avant un train du soir ?",
+      "a": "Si vous terminez aux Champs Libres, poursuivez vers la gare plutôt que de repartir au canal. Vérifiez l’heure du départ et le quai."
+    }
+  ]
+}

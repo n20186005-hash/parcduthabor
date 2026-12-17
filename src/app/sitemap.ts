@@ -1,4 +1,4 @@
-import { frenchTopics } from '@/lib/alternates';
+import { topicSlugs, pageAlternates } from '@/lib/alternates';
 import { nearbyAlternates, nearbyPath, nearbyPlaces } from '@/lib/nearby';
 import { nearbyLocales } from '@/lib/nearby/types';
 import type { MetadataRoute } from 'next';
@@ -29,13 +29,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
     }
   }
 
-  // French topic pages (high-intent)
-  for (const page of frenchTopics) {
-    entries.push({
-      url: `${base}/fr/${page}`,
-      changeFrequency: 'monthly',
-      priority: 0.7,
-    });
+  for (const locale of nearbyLocales) {
+    for (const slug of topicSlugs) {
+      const { canonical, languages } = pageAlternates(locale, `/${slug}`);
+      entries.push({ url: canonical, alternates: { languages }, changeFrequency: 'monthly', priority: 0.7 });
+    }
   }
 
   // Target-language SEO landing pages
