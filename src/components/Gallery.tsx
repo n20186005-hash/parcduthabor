@@ -1,6 +1,8 @@
 'use client';
 
-import { useTranslations, useMessages } from 'next-intl';
+import GalleryCredit from './GalleryCredit';
+import type { NearbyLocale } from '@/lib/nearby/types';
+import { useTranslations, useMessages, useLocale } from 'next-intl';
 import { useState, useCallback } from 'react';
 
 const photoCount = 17;
@@ -11,6 +13,7 @@ const photos = Array.from(
 
 export default function Gallery() {
   const t = useTranslations('gallery');
+  const locale = useLocale() as NearbyLocale;
   const messages = useMessages() as any;
   const alts: string[] = messages?.gallery?.altTexts || [];
   const [currentIndex, setCurrentIndex] = useState(0);
@@ -126,6 +129,7 @@ export default function Gallery() {
             >
               {t('credit')}
             </p>
+            <GalleryCredit locale={locale} />
           </div>
         </div>
       </section>

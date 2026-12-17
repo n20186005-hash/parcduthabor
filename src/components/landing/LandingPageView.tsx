@@ -1,3 +1,4 @@
+import GalleryCredit from '@/components/GalleryCredit';
 import ParkWalk from '@/components/ParkWalk';
 import { guideLabels } from '@/lib/nearby/visit';
 import { NearbyCards } from '@/components/nearby/NearbyGuide';
@@ -305,6 +306,7 @@ export default function LandingPageView({ content }: { content: LandingContent }
             </a>)}
           </p>
           <p className="mt-3">{content.footerNote}</p>
+          <GalleryCredit locale={content.locale} />
         </div>
       </footer>
     </div>
