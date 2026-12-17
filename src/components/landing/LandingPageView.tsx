@@ -1,3 +1,4 @@
+import ParkWalk from '@/components/ParkWalk';
 import { guideLabels } from '@/lib/nearby/visit';
 import { NearbyCards } from '@/components/nearby/NearbyGuide';
 import { SITE, localizedMapEmbed } from '@/lib/site';
@@ -283,6 +284,7 @@ export default function LandingPageView({ content }: { content: LandingContent }
             </div>
           </div>
         </section>
+        <ParkWalk locale={content.locale} />
         <NearbyCards locale={content.locale} home />
       </main>
 

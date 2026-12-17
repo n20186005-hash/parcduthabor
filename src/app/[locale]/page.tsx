@@ -1,3 +1,4 @@
+import ParkWalk from '@/components/ParkWalk';
 import { NearbyCards } from '@/components/nearby/NearbyGuide';
 import type { NearbyLocale } from '@/lib/nearby/types';
 import { getTranslations, setRequestLocale } from 'next-intl/server';
@@ -52,6 +53,7 @@ export default async function HomePage({
         <HoursSection />
         <TicketsSection />
         <TransportSection />
+        <ParkWalk locale={locale as NearbyLocale} />
         <RouteSection />
         <VisitPlansSection />
         <LandmarksSection />

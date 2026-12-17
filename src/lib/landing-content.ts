@@ -38,7 +38,7 @@ export const deContent: LandingContent = {
   htmlLang: 'de',
   title: 'Parc du Thabor Rennes | Top Sehenswürdigkeit in Rennes (Kostenlos)',
   description:
-    'Was in Rennes sehen? Der Parc du Thabor ist einer der schönsten Parks Frankreichs: französischer, englischer und botanischer Garten, Rosengarten, Volière – kostenlos im Zentrum von Rennes.',
+    'Parc du Thabor in Rennes: Zu Fuß von Sainte-Anne zum Park, Eingänge ohne große Treppe, Spaziergang zum Rosengarten und Öffnungszeiten nach Saison.',
   heading: 'Parc du Thabor in Rennes: Rennes\u2019 schönster Park & Top-Sehenswürdigkeit',
   lede: 'Wer nach Rennes-Sehenswürdigkeiten sucht, kommt am Parc du Thabor nicht vorbei: 10 Hektar Gartenkunst, kostenlos mitten in der Innenstadt.',
   facts: [
@@ -109,7 +109,7 @@ export const itContent: LandingContent = {
   htmlLang: 'it',
   title: 'Cosa vedere a Rennes: visita al Parc du Thabor (Ingresso Gratuito)',
   description:
-    'Cosa vedere a Rennes? Il Parc du Thabor è uno dei giardini più belli di Francia: giardino alla francese, all\u2019inglese, orto botanico, roseto e voliera, gratis nel cuore di Rennes.',
+    'Parc du Thabor a Rennes: a piedi da Sainte-Anne, ingressi per evitare la scalinata, passeggiata fino al roseto e orari di chiusura per stagione.',
   heading: 'Cosa vedere a Rennes: il Parc du Thabor, il giardino da non perdere',
   lede: 'Se cerchi cosa vedere a Rennes, il Parc du Thabor è la risposta: 10 ettari di giardini magnifici, gratis nel centro città.',
   facts: [
@@ -180,7 +180,7 @@ export const esContent: LandingContent = {
   htmlLang: 'es',
   title: 'Qué ver en Rennes: Parc du Thabor, el jardín imprescindible',
   description:
-    'Qué ver en Rennes, Francia: visita el Parc du Thabor, uno de los jardines más bonitos del país – rosedal, voladero y jardín botánico gratis en pleno centro de Rennes.',
+    'Parc du Thabor en Rennes: cómo llegar a pie desde Sainte-Anne, evitar la escalinata y recorrer la rosaleda. Consulta el horario de cierre según la temporada.',
   heading: 'Qué ver en Rennes: el Parc du Thabor, el jardín imprescindible',
   lede: 'Si buscas qué ver en Rennes, el Parc du Thabor es la parada obligada: 10 hectáreas de jardines magníficos y entrada gratuita en el centro.',
   facts: [
