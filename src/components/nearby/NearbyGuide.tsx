@@ -1,3 +1,6 @@
+import JsonLd from '@/components/JsonLd';
+import { faqSchema } from '@/lib/site';
+import { visitPlan } from '@/lib/nearby/planning';
 import Link from 'next/link';
 import ThemeToggle from '@/components/ThemeToggle';
 import { categories, getRelatedPlaces, nearbyPath, nearbyPlaces } from '@/lib/nearby';
@@ -111,7 +114,7 @@ export function NearbyArticle({ locale, place }: { locale: NearbyLocale; place: 
   const lead = boundary ? introduction.slice(0, boundary) : introduction;
   const detail = introduction.slice(boundary).trim();
   const gate = gates[place.gate];
-  const waypoint = place.waypoint === gate || place.waypoint === place.name ? '' : place.waypoint;
+  const waypoint = place.waypoint === gate || place.waypoint === place.name || place.waypoint === place.location ? '' : place.waypoint;
   const start = `${gate}, Parc du Thabor, Rennes`;
   const destination = `${place.name}, ${place.location}, Rennes, France`;
   const directions = 'https://www.google.com/maps/dir/?' + new URLSearchParams({
@@ -129,17 +132,26 @@ export function NearbyArticle({ locale, place }: { locale: NearbyLocale; place: 
   const route = [
     `${labels('stepStart')} · ${gate}`,
     ...(waypoint ? [`${labels('stepVia')} · ${waypoint}`] : []),
-    `${labels('stepArrive')} · ${place.location}`,
+    `${labels('stepArrive')} · ${place.slug === 'saint-melaine' ? localName : place.location}`,
   ];
+  const { choices, question: decision, text } = visitPlan(place, locale);
+  const options = choices.map(choice => ({
+    ...choice,
+    detail: ` · ${choice.duration} — ${choice.reason}`,
+  }));
   const questions = [
-    [question, answer],
-    [labels('qHours'), info.hours],
-    [labels('qPrice'), info.price],
-    [labels('qSee'), copy.highlights],
-    [labels('qRoute'), route.join(' → ')],
-    [labels('qPhoto'), copy.photo],
-    [labels('qNext'), related.slice(0, 2).map((other) => other.displayNames?.[locale] ?? other.name).join(' · ')],
+    { q: question, a: answer },
+    decision,
+    { q: text.duration, a: `${info.duration} — ${firstStop}` },
+    { q: labels('qSee'), a: copy.highlights },
+    { q: text.history, a: copy.history },
+    { q: text.route, a: `${route.join(' → ')}${locale === 'zh' ? '。' : '. '}${labels('transit')} · ${info.stop}` },
+    { q: labels('qPhoto'), a: copy.photo },
+    { q: text.next, a: [text.note, ...options.map(o => o.name + o.detail)].join(' ') },
   ];
+  const marketSource = ['place-hoche', 'place-sainte-anne', 'mail-francois-mitterrand'].includes(place.slug)
+    ? 'https://www.tourisme-rennes.com/infos-pratiques/marches-rennes-metropole/'
+    : undefined;
   return <GuideFrame locale={locale} slug={place.slug}>
     <main style={subdued}>
       <section className="section-padding" style={{ background: 'var(--bg-secondary)' }}>
@@ -150,6 +162,7 @@ export function NearbyArticle({ locale, place }: { locale: NearbyLocale; place: 
             {localName !== place.name && <p className="mb-3">{place.name}</p>}
             <p className="mb-4 text-lg leading-relaxed">{tagline}</p>
             <p className="mb-2 font-semibold">{info.hours}</p>
+            {place.slug === 'champs-libres' && <p className="mb-2">{decision.a}</p>}
             <p className="mb-5 text-lg">{place.location} · Rennes</p>
             <div className="flex flex-wrap gap-x-5 gap-y-2">
               <a href={map} className="font-semibold underline" style={accent}>{t.destination} ↗</a>
@@ -226,20 +239,29 @@ export function NearbyArticle({ locale, place }: { locale: NearbyLocale; place: 
               <a href={directions} className="underline" style={accent}>{t.walking} ↗</a>
               <a href={map} className="underline" style={accent}>{t.destination} ↗</a>
               <a href={mapsUrl('Rennes, Ille-et-Vilaine, Bretagne, France')} className="underline" style={accent}>{t.around} ↗</a>
+              <Link href={`/${locale}/plan`} className="underline" style={accent}>{text.map}</Link>
+              <Link href={`/${locale}/visiter-rennes-1-jour`} className="underline" style={accent}>{text.day}</Link>
             </div>
           </section>
           <section>
             <h2 className="font-display mb-3 text-2xl font-semibold" style={ink}>{t.faq}</h2>
-            {questions.map(([q, a]) => (
+            <JsonLd data={faqSchema(questions)} />
+            {questions.map(({ q, a }) => (
               <details key={q} className="mb-2 rounded-xl p-4" style={panel}>
-                <summary className="cursor-pointer font-semibold" style={ink}>{q}</summary><p className="mt-2">{a}</p>
+                <summary className="cursor-pointer font-semibold" style={ink}>{q}</summary>
+                <p className="mt-2">{q === text.next ? <>
+                  {text.note}
+                  {options.map(o => <span key={o.href} className="mt-2 block">
+                    {' '}<Link href={o.href} className="underline" style={accent}>{o.name}</Link>{o.detail}
+                  </span>)}
+                </> : a}</p>
               </details>
             ))}
           </section>
           <section>
             <h2 className="font-display mb-3 text-2xl font-semibold" style={ink}>{t.sources}</h2>
             <ul className="list-inside list-disc">
-              {Array.from(new Set([info.link, place.source, place.source2])).filter((url): url is string => Boolean(url)).map((url) => (
+              {Array.from(new Set([info.link, place.source, place.source2, marketSource])).filter((url): url is string => Boolean(url)).map((url) => (
                 <li key={url}><a href={url} className="underline" style={accent}>{new URL(url).hostname.replace(/^www\./, '')} ↗</a></li>
               ))}
             </ul>

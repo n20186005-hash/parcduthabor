@@ -41,7 +41,14 @@ export const guideLabels = {
 };
 
 const free = localized('Accès libre et gratuit.', 'Free entry.', '免费进入。', 'Eintritt frei.', 'Ingresso gratuito.', 'Entrada gratuita.');
-const publicSpace = localized('Espace public en plein air.', 'Outdoor public space.', '室外公共空间。', 'Öffentlicher Außenbereich.', 'Spazio pubblico all’aperto.', 'Espacio público al aire libre.');
+const publicSpace = localized(
+  'Promenade extérieure en accès libre. Les bâtiments et les marchés ont leurs propres horaires.',
+  'Explore the public space independently. Buildings and markets keep separate hours.',
+  '可自行游览户外公共区域，沿街建筑和市集另有开放时间。',
+  'Der Außenbereich ist frei zugänglich. Für Gebäude und Märkte gelten eigene Zeiten.',
+  'Lo spazio esterno è accessibile liberamente. Edifici e mercati hanno orari propri.',
+  'El espacio exterior es de libre acceso. Los edificios y mercados tienen horarios propios.',
+);
 const always = localized('Accès 24 h/24.', 'Open 24 hours.', '全天开放。', 'Rund um die Uhr geöffnet.', 'Aperto 24 ore su 24.', 'Abierto las 24 horas.');
 const guided = localized('Les visites intérieures se réservent sur un créneau de visite guidée.', 'Book a guided tour slot to see the interior.', '入内参观须预约导览场次。', 'Für die Innenbesichtigung einen Führungstermin buchen.', 'Prenota una visita guidata per vedere gli interni.', 'Reserva una visita guiada para ver el interior.');
 const booking = localized('Le tarif figure sur la fiche du créneau choisi.', 'See the selected session for its ticket price.', '所选场次的预约页面会列出价格。', 'Der Preis steht beim gewählten Termin.', 'Il prezzo è indicato nella scheda dell’appuntamento.', 'El precio figura en la ficha de la sesión elegida.');
@@ -50,10 +57,18 @@ const parkSchedule = ['08:00–18:00', '08:00–19:30', '08:00–20:00'];
 const maurepasSchedule = ['08:15–17:45', '08:15–19:15', '08:15–19:45'];
 
 const details: Record<string, { hours?: ReturnType<typeof localized>; price?: ReturnType<typeof localized>; link?: string }> = {
+  'portes-mordelaises': { link: 'https://www.tourisme-rennes.com/sortir/les-portes-mordelaises/' },
   'parlement-bretagne': { hours: guided, price: booking, link: 'https://www.tourisme-rennes.com/sortir/parlement-de-bretagne/' },
   'piscine-saint-georges': {
     price: localized('Entrée piscine : adulte 5,85 €, moins de 18 ans 2,50 €, gratuit avant 5 ans.', 'Pool entry: €5.85 for adults, €2.50 for under-18s, free for under-5s.', '泳池单次票成人 5.85 欧元，未满 18 岁 2.50 欧元，未满 5 岁免费。', 'Schwimmbad: Erwachsene 5,85 €, unter 18 Jahren 2,50 €, unter 5 Jahren frei.', 'Biglietto piscina: adulti 5,85 €, minori di 18 anni 2,50 €, gratis sotto i 5 anni.', 'Entrada a la piscina: adultos 5,85 €, menores de 18 años 2,50 €, menores de 5 años gratis.'),
-    hours: localized('Les créneaux du bassin et des bains-douches sont distincts. Pour nager, arrivez au moins 45 minutes avant la fermeture.', 'The pool and public showers have separate schedules. For a swim, arrive at least 45 minutes before closing.', '泳池与公共淋浴分别排班。来游泳请至少在闭馆前 45 分钟到达。', 'Schwimmbecken und öffentliche Duschen haben eigene Zeiten. Zum Schwimmen mindestens 45 Minuten vor Schließung ankommen.', 'La vasca e le docce pubbliche seguono orari distinti. Per nuotare, arriva almeno 45 minuti prima della chiusura.', 'La piscina y las duchas públicas tienen horarios separados. Para nadar, llega al menos 45 minutos antes del cierre.'),
+    hours: localized(
+      "Consultez les créneaux du bassin. La caisse ferme 45 minutes avant la piscine.",
+      "Check the pool sessions. The ticket desk closes 45 minutes before the pool closes.",
+      "请查泳池开放场次。售票处比泳池提前 45 分钟关闭。",
+      "Prüfe die Schwimmzeiten. Die Kasse schließt 45 Minuten vor dem Bad.",
+      "Controlla gli orari della vasca. La cassa chiude 45 minuti prima della piscina.",
+      "Consulta los turnos de baño. La taquilla cierra 45 minutos antes que la piscina.",
+    ),
     link: 'https://culture-sport.metropole.rennes.fr/les-horaires-des-piscines/',
   },
   'marche-des-lices': {
@@ -69,7 +84,14 @@ const details: Record<string, { hours?: ReturnType<typeof localized>; price?: Re
   'jardin-confluence': { hours: always },
   'plages-de-baud': { hours: localized('Ouvert tous les jours.', 'Open daily.', '每天开放。', 'Täglich geöffnet.', 'Aperto tutti i giorni.', 'Abierto todos los días.') },
   'champs-libres': {
-    hours: localized('Mardi à vendredi 12:00–19:00, samedi et dimanche 14:00–19:00. Fermé le lundi et les jours fériés.', 'Tuesday–Friday 12:00–19:00, weekends 14:00–19:00. Closed Mondays and public holidays.', '周二至周五 12:00–19:00，周末 14:00–19:00。周一及公共假日闭馆。', 'Dienstag bis Freitag 12:00–19:00, am Wochenende 14:00–19:00. Montags und an Feiertagen geschlossen.', 'Da martedì a venerdì 12:00–19:00, nel fine settimana 14:00–19:00. Chiuso lunedì e festivi.', 'De martes a viernes 12:00–19:00, fines de semana 14:00–19:00. Cierra los lunes y festivos.'),
+    hours: localized(
+      "Horaires habituels du mardi au vendredi de 12 h à 19 h, le week-end de 14 h à 19 h. Fermé le lundi et les jours fériés. Fermeture à 17 h les 24 et 31 décembre. Vérifiez les horaires de vacances et ceux de chaque espace.",
+      "Usual hours are noon to 7 pm Tuesday to Friday and 2 to 7 pm at weekends. Closed Mondays and public holidays. Closing time is 5 pm on 24 and 31 December. Check school holiday hours and individual spaces.",
+      "通常周二至周五 12:00–19:00、周末 14:00–19:00 开放。周一和公共假日闭馆。12 月 24 日及 31 日提前至 17:00 闭馆。学校假期和各馆时段请另查。",
+      "Regulär Dienstag bis Freitag 12–19 Uhr, am Wochenende 14–19 Uhr. Montags und an Feiertagen geschlossen. Am 24. und 31. Dezember nur bis 17 Uhr. Prüfe Ferienzeiten und die Zeiten der einzelnen Bereiche.",
+      "Di norma da martedì a venerdì 12–19, nel fine settimana 14–19. Chiuso lunedì e festivi. Il 24 e il 31 dicembre chiude alle 17. Verifica gli orari delle vacanze scolastiche e dei singoli spazi.",
+      "Horario habitual de martes a viernes de 12:00 a 19:00 y fines de semana de 14:00 a 19:00. Cierra los lunes y festivos. El 24 y el 31 de diciembre cierra a las 17:00. Consulta los horarios de vacaciones y de cada espacio.",
+    ),
     price: localized('Exposition permanente du Musée de Bretagne gratuite. Les séances du planétarium et les activités payantes se réservent séparément.', 'Musée de Bretagne’s permanent exhibition is free. Book planetarium sessions and paid activities separately.', '布列塔尼博物馆常设展免费。天文馆场次和收费活动另行预约。', 'Die Dauerausstellung des Musée de Bretagne ist kostenlos. Planetarium und kostenpflichtige Angebote separat buchen.', 'La mostra permanente del Musée de Bretagne è gratuita. Prenota a parte il planetario e le attività a pagamento.', 'La exposición permanente del Musée de Bretagne es gratuita. Reserva aparte el planetario y las actividades de pago.'),
     link: 'https://www.leschampslibres.fr/venir/informations-pratiques',
   },
@@ -93,6 +115,14 @@ const details: Record<string, { hours?: ReturnType<typeof localized>; price?: Re
     link: 'https://www.tourisme-rennes.com/sortir/basilique-saint-sauveur/',
   },
   'hotel-de-ville': {
+    price: localized(
+      "La place et la vue sur la façade sont gratuites. Vérifiez les conditions de la visite des salons.",
+      "The square and façade are free to view. Check the terms of any reception room tour separately.",
+      "在广场看市政厅外观免费，接待厅导览的参加条件请另查。",
+      "Platz und Fassade sind frei zugänglich. Für Führungen durch die Säle gelten eigene Bedingungen.",
+      "La vista della facciata dalla piazza è gratuita. Verifica a parte le condizioni delle visite ai saloni.",
+      "Ver la fachada desde la plaza es gratis. Consulta las condiciones de las visitas a los salones.",
+    ),
     hours: localized('Façade sur la place publique. Mairie ouverte du lundi au vendredi, 08:30–17:00. Visites guidées sur calendrier.', 'The façade faces a public square. City Hall opens Monday–Friday, 08:30–17:00. Guided visits follow a separate calendar.', '广场可看外观。市政厅周一至周五 08:30–17:00 开放，导览按专门日程安排。', 'Die Fassade liegt am öffentlichen Platz. Rathaus geöffnet Montag bis Freitag, 08:30–17:00 Uhr. Führungen nach Terminplan.', 'Facciata sulla piazza pubblica. Municipio aperto da lunedì a venerdì, 08:30–17:00. Visite guidate a calendario.', 'Fachada en una plaza pública. Ayuntamiento abierto de lunes a viernes, 08:30–17:00. Visitas guiadas según calendario.'),
     link: 'https://www.tourisme-rennes.com/sortir/hotel-de-ville-de-rennes/',
   },
@@ -109,7 +139,17 @@ const details: Record<string, { hours?: ReturnType<typeof localized>; price?: Re
   },
   'parc-gayeulles': { hours: always },
   'parc-tanneurs': { hours: always },
-  opera: { price: booking, link: 'https://www.opera-rennes.fr/' },
+  opera: {
+    hours: localized(
+      "Les représentations et les visites ont des horaires distincts. Vérifiez la date et l’heure sur votre billet.",
+      "Performances and tours run on different schedules. Check the date and start time on your ticket.",
+      "演出与导览分别排期，请按票面核对日期和开始时间。",
+      "Vorstellungen und Führungen haben eigene Termine. Prüfe Datum und Beginn auf deiner Karte.",
+      "Spettacoli e visite seguono calendari diversi. Controlla data e ora sul biglietto.",
+      "Las funciones y las visitas tienen horarios distintos. Comprueba la fecha y la hora de la entrada.",
+    ),
+    price: booking, link: 'https://www.opera-rennes.fr/',
+  },
 };
 
 const cityStay = localized('Logez près de Sainte-Anne pour enchaîner les visites du centre à pied, ou près de la gare pour un départ en train tôt le matin.', 'Stay near Sainte-Anne to explore the centre on foot, or near the train station for an early departure.', '住宿选圣安娜广场附近，步行串游老城方便。次日要赶早班火车，就住雷恩火车站周边。', 'Übernachte nahe Sainte-Anne für Rundgänge zu Fuß oder am Bahnhof, wenn dein Zug früh abfährt.', 'Soggiorna vicino a Sainte-Anne per visitare il centro a piedi o vicino alla stazione per prendere un treno al mattino presto.', 'Alójate cerca de Sainte-Anne para recorrer el centro a pie o cerca de la estación si tu tren sale temprano.');

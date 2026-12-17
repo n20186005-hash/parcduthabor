@@ -1,0 +1,962 @@
+{
+  "saint-melaine": {
+    "next": [
+      "place-hoche",
+      "place-sainte-anne"
+    ],
+    "faq": {
+      "fr": {
+        "q": "Que visiter en premier le dimanche matin ?",
+        "a": "Commencez par le Thabor. L’église ouvre normalement à 14 h le dimanche. Revenez alors par la grille de la place Saint-Melaine."
+      },
+      "en": {
+        "q": "Which should I visit first on Sunday morning?",
+        "a": "Start in Thabor. The church normally opens at 2 pm on Sundays, so return via the Place Saint-Melaine gate in the afternoon."
+      },
+      "zh": {
+        "q": "周日上午先逛教堂还是公园？",
+        "a": "先逛塔波公园。教堂周日通常下午两点开门，午后再从圣梅兰广场的园门出来参观。"
+      },
+      "de": {
+        "q": "Womit beginne ich am Sonntagvormittag?",
+        "a": "Beginne im Thabor. Die Kirche öffnet sonntags normalerweise um 14 Uhr. Komm dann durch das Tor an der Place Saint-Melaine zurück."
+      },
+      "it": {
+        "q": "Da dove comincio la domenica mattina?",
+        "a": "Inizia dal Thabor. La domenica la chiesa apre di solito alle 14. Torna nel pomeriggio dal cancello di place Saint-Melaine."
+      },
+      "es": {
+        "q": "¿Qué visito primero el domingo por la mañana?",
+        "a": "Empieza por el Thabor. Los domingos la iglesia suele abrir a las 14:00. Vuelve entonces por la puerta de la place Saint-Melaine."
+      }
+    }
+  },
+  "jardin-saint-georges": {
+    "next": [
+      "piscine-saint-georges",
+      "musee-beaux-arts"
+    ],
+    "faq": {
+      "fr": {
+        "q": "La visite du jardin donne-t-elle accès au palais ?",
+        "a": "Les parterres sont publics, mais le palais accueille des services municipaux. Prévoyez de voir la façade depuis le jardin sans compter sur une visite intérieure."
+      },
+      "en": {
+        "q": "Can I go inside the palace from the garden?",
+        "a": "The flower beds are public, but the palace houses municipal offices. Plan to see the façade from the paths without counting on indoor access."
+      },
+      "zh": {
+        "q": "从花园能直接进宫殿参观吗？",
+        "a": "花园对公众开放，宫殿内有市政部门办公。可从园路欣赏整面建筑，别把入内参观列为必经环节。"
+      },
+      "de": {
+        "q": "Kann ich vom Garten aus in den Palast gehen?",
+        "a": "Die Beete sind öffentlich zugänglich, im Palast arbeiten städtische Dienststellen. Plane die Besichtigung der Fassade vom Garten aus."
+      },
+      "it": {
+        "q": "Dal giardino posso entrare nel palazzo?",
+        "a": "Le aiuole sono pubbliche, ma il palazzo ospita uffici comunali. Organizza la visita intorno alla facciata visibile dai viali."
+      },
+      "es": {
+        "q": "¿Se puede entrar al palacio desde el jardín?",
+        "a": "Los parterres son públicos, pero el palacio alberga oficinas municipales. Cuenta con ver la fachada desde los caminos del jardín."
+      }
+    }
+  },
+  "parc-oberthur": {
+    "next": [
+      "jardin-saint-georges",
+      "parc-maurepas"
+    ],
+    "faq": {
+      "fr": {
+        "q": "Quel jardin voir en premier en fin de journée ?",
+        "a": "Commencez par Oberthür. D’octobre à février, il ferme à 18 h, une demi-heure avant le Thabor. Gardez du temps pour le trajet entre les deux."
+      },
+      "en": {
+        "q": "Which garden should I visit first late in the day?",
+        "a": "Start at Oberthür. From October to February it closes at 6 pm, half an hour before Thabor. Allow for the walk between the two gates."
+      },
+      "zh": {
+        "q": "傍晚想逛两座公园，先去哪座？",
+        "a": "先逛奥贝图尔。10 月至次年 2 月这里 18:00 闭园，比塔波早半小时。两园之间还要留步行时间。"
+      },
+      "de": {
+        "q": "Welchen Park besuche ich am späten Nachmittag zuerst?",
+        "a": "Beginne in Oberthür. Von Oktober bis Februar schließt der Park um 18 Uhr, eine halbe Stunde vor dem Thabor. Rechne den Weg zwischen den Toren mit ein."
+      },
+      "it": {
+        "q": "Quale parco visito prima nel tardo pomeriggio?",
+        "a": "Inizia da Oberthür. Da ottobre a febbraio chiude alle 18, mezz’ora prima del Thabor. Considera il tragitto fra i due ingressi."
+      },
+      "es": {
+        "q": "¿Qué parque visito primero a última hora?",
+        "a": "Empieza por Oberthür. De octubre a febrero cierra a las 18:00, media hora antes que el Thabor. Cuenta también el trayecto entre ambas puertas."
+      }
+    }
+  },
+  "parlement-bretagne": {
+    "next": [
+      "hotel-de-ville",
+      "opera"
+    ],
+    "faq": {
+      "fr": {
+        "q": "Les 10 à 20 minutes incluent-elles la Grand’Chambre ?",
+        "a": "Ce temps suffit pour l’extérieur sur la place. Pour voir les salles, réservez une visite et vérifiez sa durée et son point de rendez-vous sur le billet."
+      },
+      "en": {
+        "q": "Does the 10–20 minute stop include the Grand’Chambre?",
+        "a": "That estimate covers the exterior from the square. To see the rooms, book a tour and check the duration and meeting point on your ticket."
+      },
+      "zh": {
+        "q": "停留 10 至 20 分钟能看大审判厅吗？",
+        "a": "这段时间只够在广场看外观。想看室内需预约导览，并按票面核对时长和集合地点。"
+      },
+      "de": {
+        "q": "Reichen 10 bis 20 Minuten für die Grand’Chambre?",
+        "a": "Diese Zeit gilt für die Außenansicht vom Platz. Buche für die Innenräume eine Führung und prüfe Dauer und Treffpunkt auf dem Ticket."
+      },
+      "it": {
+        "q": "In 10–20 minuti riesco a vedere la Grand’Chambre?",
+        "a": "La stima riguarda la facciata dalla piazza. Per le sale prenota una visita e verifica durata e punto d’incontro sul biglietto."
+      },
+      "es": {
+        "q": "¿En 10–20 minutos se ve la Grand’Chambre?",
+        "a": "Ese tiempo corresponde al exterior desde la plaza. Para ver las salas reserva una visita y comprueba la duración y el punto de encuentro en la entrada."
+      }
+    }
+  },
+  "piscine-saint-georges": {
+    "next": [
+      "jardin-saint-georges",
+      "musee-beaux-arts"
+    ],
+    "faq": {
+      "fr": {
+        "q": "Quel horaire consulter pour faire des longueurs ?",
+        "a": "Cherchez la ligne du bassin Saint-Georges. Les bains-douches ont leur propre planning et ne donnent aucune indication sur les créneaux de nage."
+      },
+      "en": {
+        "q": "Which timetable should I use for swimming laps?",
+        "a": "Look for the Saint-Georges pool sessions marked « bassin ». The separate public shower timetable does not tell you when the lanes are open."
+      },
+      "zh": {
+        "q": "想游泳应该看哪张时刻表？",
+        "a": "在市政府泳池页面查 Saint-Georges 的“bassin”时段。“bains-douches”指公共淋浴，不能用来判断泳池何时可下水。"
+      },
+      "de": {
+        "q": "Welcher Zeitplan gilt fürs Bahnenschwimmen?",
+        "a": "Suche bei Saint-Georges nach „bassin“. Die Zeiten der öffentlichen Duschen unter „bains-douches“ sagen nichts über die Schwimmzeiten aus."
+      },
+      "it": {
+        "q": "Quale orario consulto per nuotare?",
+        "a": "Cerca la voce «bassin» di Saint-Georges. Gli orari dei «bains-douches» si riferiscono alle docce pubbliche e non indicano quando si può nuotare."
+      },
+      "es": {
+        "q": "¿Qué horario consulto para nadar?",
+        "a": "Busca el apartado «bassin» de Saint-Georges. El horario de «bains-douches» corresponde a las duchas públicas y no indica cuándo se puede nadar."
+      }
+    }
+  },
+  "place-hoche": {
+    "next": [
+      "saint-melaine",
+      "parlement-bretagne"
+    ],
+    "faq": {
+      "fr": {
+        "q": "Comment rejoindre le Thabor depuis la place sans repasser par Sainte-Anne ?",
+        "a": "Reprenez la rue Saint-Melaine en direction de l’église. Vous arriverez sur la place qui dessert la grille du jardin français."
+      },
+      "en": {
+        "q": "How do I reach Thabor without going back to Sainte-Anne?",
+        "a": "Take Rue Saint-Melaine towards the church. It leads to the square beside the gate for the formal garden."
+      },
+      "zh": {
+        "q": "不折回圣安娜广场，怎么走到塔波公园？",
+        "a": "沿 Rue Saint-Melaine 往教堂方向走。到了教堂前的广场，就能找到通往法式花园的园门。"
+      },
+      "de": {
+        "q": "Wie komme ich ohne Umweg über Sainte-Anne zum Thabor?",
+        "a": "Folge der Rue Saint-Melaine in Richtung Kirche. Am Platz vor der Kirche liegt das Tor zum französischen Garten."
+      },
+      "it": {
+        "q": "Come raggiungo il Thabor senza tornare a Sainte-Anne?",
+        "a": "Segui rue Saint-Melaine verso la chiesa. Sulla piazza davanti alla chiesa trovi il cancello del giardino francese."
+      },
+      "es": {
+        "q": "¿Cómo llego al Thabor sin volver a Sainte-Anne?",
+        "a": "Sigue la rue Saint-Melaine hacia la iglesia. En la plaza de la iglesia encontrarás la puerta del jardín francés."
+      }
+    }
+  },
+  "saint-germain": {
+    "next": [
+      "eglise-toussaints",
+      "place-republique"
+    ],
+    "faq": {
+      "fr": {
+        "q": "Que voir le dimanche après-midi si l’église est fermée ?",
+        "a": "Observez le clocher depuis la place, puis traversez la Vilaine vers Toussaints. Son ouverture dominicale est normalement prévue de 14 h à 18 h."
+      },
+      "en": {
+        "q": "What can I do on Sunday afternoon when the church is closed?",
+        "a": "Look at the tower from the square, then cross the Vilaine towards Toussaints. Its usual Sunday visiting hours are 2–6 pm."
+      },
+      "zh": {
+        "q": "周日下午教堂关门，还能去哪里？",
+        "a": "从广场看钟楼，再过维莱讷河去诸圣教堂。后者周日通常在 14:00 至 18:00 开放。"
+      },
+      "de": {
+        "q": "Was sehe ich am Sonntagnachmittag bei geschlossener Kirche?",
+        "a": "Betrachte den Turm vom Platz und überquere die Vilaine Richtung Toussaints. Dort ist sonntags üblicherweise von 14 bis 18 Uhr geöffnet."
+      },
+      "it": {
+        "q": "Cosa vedo la domenica pomeriggio a chiesa chiusa?",
+        "a": "Osserva il campanile dalla piazza e attraversa la Vilaine verso Toussaints. Di domenica la chiesa apre di solito dalle 14 alle 18."
+      },
+      "es": {
+        "q": "¿Qué puedo ver el domingo por la tarde si está cerrada?",
+        "a": "Mira la torre desde la plaza y cruza el río Vilaine hacia Toussaints. Los domingos suele abrir de 14:00 a 18:00."
+      }
+    }
+  },
+  "place-sainte-anne": {
+    "next": [
+      "couvent-jacobins",
+      "champ-jacquet"
+    ],
+    "faq": {
+      "fr": {
+        "q": "Où se retrouver quand la place est animée ?",
+        "a": "Donnez le numéro 20, devant le Couvent des Jacobins. Précisez que vous attendez dehors, plutôt qu’à une sortie de métro indéterminée."
+      },
+      "en": {
+        "q": "Where should we meet when the square is busy?",
+        "a": "Agree on number 20, outside the Couvent des Jacobins. That gives everyone a specific frontage to look for instead of an unspecified metro exit."
+      },
+      "zh": {
+        "q": "广场人多时，约在哪里见面好找？",
+        "a": "可约在广场 20 号雅各宾修道院门外。把门牌和“在外面等”都说清楚，比只约在地铁口容易找到人。"
+      },
+      "de": {
+        "q": "Wo treffen wir uns bei viel Betrieb auf dem Platz?",
+        "a": "Verabredet euch vor dem Couvent des Jacobins an der Hausnummer 20. Das ist eindeutiger als ein Treffpunkt an irgendeinem Metroausgang."
+      },
+      "it": {
+        "q": "Dove ci ritroviamo quando la piazza è affollata?",
+        "a": "Datevi appuntamento al numero 20, all’esterno del Couvent des Jacobins. L’indirizzo è più preciso di una generica uscita della metro."
+      },
+      "es": {
+        "q": "¿Dónde quedamos si hay mucha gente en la plaza?",
+        "a": "Quedad en el número 20, fuera del Couvent des Jacobins. Es una referencia más precisa que una salida de metro sin especificar."
+      }
+    }
+  },
+  "couvent-jacobins": {
+    "next": [
+      "place-sainte-anne",
+      "marche-des-lices"
+    ],
+    "faq": {
+      "fr": {
+        "q": "Une réservation au centre des congrès comprend-elle le cloître ?",
+        "a": "Vérifiez les espaces indiqués dans le programme de votre événement. Pour le cloître, choisissez une visite qui le mentionne expressément."
+      },
+      "en": {
+        "q": "Does a conference booking include the cloister?",
+        "a": "Check which spaces your event programme includes. If the cloister is your priority, look for a public tour that specifically lists it."
+      },
+      "zh": {
+        "q": "参加会议就能顺便看回廊吗？",
+        "a": "先看活动说明列出的开放区域。专程想看回廊，应选明确写有回廊参观环节的公众导览。"
+      },
+      "de": {
+        "q": "Ist der Kreuzgang bei einer Veranstaltung zugänglich?",
+        "a": "Prüfe die im Veranstaltungsprogramm genannten Räume. Wenn dir der Kreuzgang wichtig ist, wähle eine Führung, die ihn ausdrücklich einschließt."
+      },
+      "it": {
+        "q": "La prenotazione di un evento comprende il chiostro?",
+        "a": "Controlla gli spazi indicati nel programma. Se ti interessa il chiostro, scegli una visita pubblica che lo includa esplicitamente."
+      },
+      "es": {
+        "q": "¿La entrada a un congreso incluye el claustro?",
+        "a": "Consulta los espacios que figuran en el programa del acto. Si te interesa el claustro, busca una visita pública que lo mencione expresamente."
+      }
+    }
+  },
+  "opera": {
+    "next": [
+      "hotel-de-ville",
+      "parlement-bretagne"
+    ],
+    "faq": {
+      "fr": {
+        "q": "Que peut-on voir sans billet de spectacle ?",
+        "a": "Depuis la place de la Mairie, suivez du regard la courbe des arcades. Le soir, vérifiez l’heure de début sur votre billet avant de vous attarder sur la place."
+      },
+      "en": {
+        "q": "What can I see without a performance ticket?",
+        "a": "From Place de la Mairie, follow the curve of the arcades. For an evening performance, check the curtain time on your ticket before lingering in the square."
+      },
+      "zh": {
+        "q": "没有演出票也能看什么？",
+        "a": "从市政厅广场可以看到歌剧院弧形立面和连续拱廊。如果当晚有演出票，先核对开演时间再决定在广场停留多久。"
+      },
+      "de": {
+        "q": "Was sehe ich ohne Eintrittskarte?",
+        "a": "Von der Place de la Mairie siehst du den Bogen der Arkaden. Wenn du später eine Vorstellung besuchst, prüfe vor dem Spaziergang den Beginn auf deiner Karte."
+      },
+      "it": {
+        "q": "Cosa vedo senza un biglietto per lo spettacolo?",
+        "a": "Da place de la Mairie puoi seguire la curva dei portici. Se hai uno spettacolo serale, controlla l’ora di inizio prima di trattenerti in piazza."
+      },
+      "es": {
+        "q": "¿Qué veo sin entrada para una función?",
+        "a": "Desde la place de la Mairie puedes seguir la curva de los soportales. Si vas a una función nocturna, comprueba la hora de inicio antes de entretenerte en la plaza."
+      }
+    }
+  },
+  "hotel-de-ville": {
+    "next": [
+      "opera",
+      "parlement-bretagne"
+    ],
+    "faq": {
+      "fr": {
+        "q": "Les horaires de la mairie permettent-ils de visiter les salons ?",
+        "a": "Les horaires administratifs ne garantissent pas l’accès aux salons. Pour les voir, cherchez une visite programmée et vérifiez le rendez-vous avant de venir."
+      },
+      "en": {
+        "q": "Do office hours mean the reception rooms are open?",
+        "a": "Office hours cover municipal services. To see the reception rooms, look for a scheduled tour that includes them and check the meeting point."
+      },
+      "zh": {
+        "q": "市政厅上班时就能参观接待厅吗？",
+        "a": "办公时间适用于市政服务。想看接待厅，要找行程包含这些房间的导览，并提前核对集合地点。"
+      },
+      "de": {
+        "q": "Sind die Festsäle während der Bürozeiten geöffnet?",
+        "a": "Die Bürozeiten gelten für die Verwaltung. Suche für die Säle eine angekündigte Führung und prüfe vorab den Treffpunkt."
+      },
+      "it": {
+        "q": "Gli orari degli uffici valgono anche per i saloni?",
+        "a": "Gli orari riguardano i servizi comunali. Per vedere i saloni cerca una visita che li comprenda e verifica il punto di ritrovo."
+      },
+      "es": {
+        "q": "¿El horario de oficinas da acceso a los salones?",
+        "a": "Ese horario corresponde a los servicios municipales. Para ver los salones busca una visita que los incluya y comprueba el punto de encuentro."
+      }
+    }
+  },
+  "champ-jacquet": {
+    "next": [
+      "marche-des-lices",
+      "hotel-de-ville"
+    ],
+    "faq": {
+      "fr": {
+        "q": "Faut-il entrer dans les maisons pour voir le pan de bois ?",
+        "a": "Restez sur la place. Suivez une poutre d’un étage à l’autre, puis changez de côté pour comparer la profondeur des façades sans franchir les porches."
+      },
+      "en": {
+        "q": "Do I need to enter the houses to see the timber frames?",
+        "a": "Stay in the square. Trace a beam across the upper floors, then move to one side to see how far each storey projects without entering a doorway."
+      },
+      "zh": {
+        "q": "看木筋屋要走进居民楼吗？",
+        "a": "留在广场上就能观察。先挑一根木梁，顺着它看上层楼面，再移到侧面比较各层向外挑出的深度，无需进入门廊。"
+      },
+      "de": {
+        "q": "Muss ich für das Fachwerk in die Häuser gehen?",
+        "a": "Bleib auf dem Platz. Folge den Balken in den Obergeschossen und wechsle dann zur Seite, um die Vorsprünge zu erkennen, ohne die Eingänge zu betreten."
+      },
+      "it": {
+        "q": "Devo entrare nelle case per vedere il graticcio?",
+        "a": "Resta sulla piazza. Segui le travi dei piani alti e spostati di lato per capire quanto sporge ogni piano, senza entrare nei portoni."
+      },
+      "es": {
+        "q": "¿Hay que entrar en las casas para ver el entramado?",
+        "a": "Quédate en la plaza. Sigue las vigas de las plantas altas y muévete a un lado para ver cuánto sobresale cada piso sin entrar en los portales."
+      }
+    }
+  },
+  "place-republique": {
+    "next": [
+      "musee-beaux-arts",
+      "saint-germain"
+    ],
+    "faq": {
+      "fr": {
+        "q": "Comment retrouver quelqu’un à République entre deux correspondances ?",
+        "a": "Fixez le rendez-vous sous les arcades du Palais du Commerce et précisez le côté. Les arrêts de bus sont répartis autour de la place."
+      },
+      "en": {
+        "q": "Where should we meet between connections at République?",
+        "a": "Choose a particular end of the Palais du Commerce arcades. Bus stops are spread around the square, so a stop name alone can leave you waiting on different sides."
+      },
+      "zh": {
+        "q": "换车时在共和国广场哪里碰面？",
+        "a": "先约好在商业宫拱廊的哪一端等。公交站点分散在广场周围，只说“在 République 下车见”容易隔着广场等人。"
+      },
+      "de": {
+        "q": "Wo treffen wir uns beim Umsteigen an der République?",
+        "a": "Vereinbart ein bestimmtes Ende der Arkaden des Palais du Commerce. Die Bushaltestellen verteilen sich auf mehrere Seiten des Platzes."
+      },
+      "it": {
+        "q": "Dove ci troviamo tra due coincidenze a République?",
+        "a": "Scegliete una delle estremità dei portici del Palais du Commerce. Le fermate degli autobus sono distribuite sui diversi lati della piazza."
+      },
+      "es": {
+        "q": "¿Dónde quedamos al hacer transbordo en République?",
+        "a": "Acordad un extremo concreto de los soportales del Palais du Commerce. Las paradas de autobús se reparten por varios lados de la plaza."
+      }
+    }
+  },
+  "musee-beaux-arts": {
+    "next": [
+      "la-criee",
+      "champs-libres"
+    ],
+    "faq": {
+      "fr": {
+        "q": "Comment éviter de partir vers le mauvais musée ?",
+        "a": "Pour les collections du centre, cherchez le 20 quai Émile-Zola. Le site de Maurepas est au 2 allée Georges-de-la-Tour et ouvre selon son propre calendrier d’expositions."
+      },
+      "en": {
+        "q": "How do I avoid going to the wrong museum building?",
+        "a": "For the city-centre collection, use 20 Quai Émile-Zola. The Maurepas site is at 2 Allée Georges-de-la-Tour and follows a separate exhibition calendar."
+      },
+      "zh": {
+        "q": "怎么避免走错雷恩美术馆的馆址？",
+        "a": "看市中心的馆藏，请搜 20 Quai Émile-Zola。莫尔帕馆在 2 Allée Georges-de-la-Tour，按另一套展览日程开放。"
+      },
+      "de": {
+        "q": "Wie vermeide ich eine Verwechslung der Museumsstandorte?",
+        "a": "Für die Sammlung im Zentrum gib 20 Quai Émile-Zola ein. Der Standort Maurepas liegt in der 2 Allée Georges-de-la-Tour und hat einen eigenen Ausstellungskalender."
+      },
+      "it": {
+        "q": "Come evito di confondere le due sedi del museo?",
+        "a": "Per le collezioni del centro cerca 20 quai Émile-Zola. La sede di Maurepas è al 2 allée Georges-de-la-Tour e segue un calendario espositivo diverso."
+      },
+      "es": {
+        "q": "¿Cómo distingo las dos sedes del museo?",
+        "a": "Para la colección del centro busca 20 quai Émile-Zola. La sede de Maurepas está en 2 allée Georges-de-la-Tour y tiene su propio calendario de exposiciones."
+      }
+    }
+  },
+  "champs-libres": {
+    "next": [
+      "musee-beaux-arts",
+      "eglise-toussaints"
+    ],
+    "faq": {
+      "fr": {
+        "q": "Quelles périodes du Musée de Bretagne sont concernées par les travaux ?",
+        "a": "Le musée annonce la fermeture de la section allant de 1815 à nos jours jusqu’à fin 2028. Le parcours de la Préhistoire à la Révolution a rouvert. Vérifiez les salles accessibles avant la visite."
+      },
+      "en": {
+        "q": "Which part of the Musée de Bretagne is affected by renovation?",
+        "a": "The museum lists the section from 1815 to the present as closed until the end of 2028. The galleries from prehistory to the Revolution have reopened. Check the latest room notices before visiting."
+      },
+      "zh": {
+        "q": "布列塔尼博物馆施工影响哪些展厅？",
+        "a": "馆方公告显示，1815 年至今的展区计划关闭至 2028 年底。史前至法国大革命的展区已重开。出发前请再核对当天可参观的展厅。"
+      },
+      "de": {
+        "q": "Welche Teile des Musée de Bretagne sind vom Umbau betroffen?",
+        "a": "Laut Museum bleibt der Abschnitt von 1815 bis heute bis Ende 2028 geschlossen. Die Räume von der Vorgeschichte bis zur Revolution sind wieder offen. Prüfe vorab die aktuellen Hinweise."
+      },
+      "it": {
+        "q": "Quali sale del Musée de Bretagne sono interessate dai lavori?",
+        "a": "Il museo indica che la sezione dal 1815 a oggi resterà chiusa fino alla fine del 2028. Il percorso dalla preistoria alla Rivoluzione ha riaperto. Controlla gli avvisi prima di partire."
+      },
+      "es": {
+        "q": "¿Qué salas del Musée de Bretagne están en obras?",
+        "a": "El museo anuncia el cierre de la sección de 1815 a la actualidad hasta finales de 2028. El recorrido de la prehistoria a la Revolución ha reabierto. Revisa los avisos antes de ir."
+      }
+    }
+  },
+  "marche-des-lices": {
+    "next": [
+      "portes-mordelaises",
+      "place-sainte-anne"
+    ],
+    "faq": {
+      "fr": {
+        "q": "La place vaut-elle le détour en dehors du samedi ?",
+        "a": "Pour les étals alimentaires, venez le samedi matin. Un autre jour, faites une halte plus courte pour observer les halles Martenot et les maisons autour de la place."
+      },
+      "en": {
+        "q": "Is the square worth visiting on another day?",
+        "a": "Come on Saturday morning for the food stalls. On other days, plan a shorter stop to look at the Martenot market halls and the houses around the square."
+      },
+      "zh": {
+        "q": "不是周六还值得去利斯广场吗？",
+        "a": "想买早市食物就选周六上午。其他日子可以缩短停留，看看马特诺市场大厅的结构和广场周围的老房子。"
+      },
+      "de": {
+        "q": "Lohnt sich der Platz auch an anderen Tagen?",
+        "a": "Für die Lebensmittelstände komm am Samstagvormittag. Sonst genügt ein kürzerer Halt bei den Martenot-Hallen und den Häusern am Platz."
+      },
+      "it": {
+        "q": "Vale la pena passare dalla piazza in un altro giorno?",
+        "a": "Per i banchi alimentari vieni il sabato mattina. Negli altri giorni fai una sosta più breve per osservare i padiglioni Martenot e le case sulla piazza."
+      },
+      "es": {
+        "q": "¿Merece la pena ir otro día de la semana?",
+        "a": "Para los puestos de comida ve el sábado por la mañana. Los demás días haz una parada más corta para observar los pabellones Martenot y las casas de la plaza."
+      }
+    }
+  },
+  "portes-mordelaises": {
+    "next": [
+      "cathedrale-saint-pierre",
+      "marche-des-lices"
+    ],
+    "faq": {
+      "fr": {
+        "q": "Pourquoi les deux passages n’ont-ils pas la même largeur ?",
+        "a": "L’ouverture large servait aux charrettes et la plus étroite aux piétons. Regardez les deux de face avant de suivre la promenade des remparts."
+      },
+      "en": {
+        "q": "Why are the two openings different widths?",
+        "a": "The wider passage was for carts and the smaller one for pedestrians. Face the gate to compare both openings before following the rampart walk."
+      },
+      "zh": {
+        "q": "两道门洞为什么一宽一窄？",
+        "a": "宽门洞供车辆通行，窄门洞供行人通过。先在正面比较两道门的尺度，再沿城墙步道走。"
+      },
+      "de": {
+        "q": "Warum sind die Durchgänge unterschiedlich breit?",
+        "a": "Durch die breite Öffnung fuhren Wagen, die schmale war für Fußgänger gedacht. Vergleiche beide von vorn, bevor du dem Weg an der Stadtmauer folgst."
+      },
+      "it": {
+        "q": "Perché i due passaggi hanno larghezze diverse?",
+        "a": "Il varco grande serviva ai carri e quello stretto ai pedoni. Guardali di fronte prima di proseguire lungo il percorso delle mura."
+      },
+      "es": {
+        "q": "¿Por qué tienen anchuras distintas los dos pasos?",
+        "a": "El vano ancho daba paso a los carros y el estrecho a los peatones. Compáralos de frente antes de recorrer el paseo de las murallas."
+      }
+    }
+  },
+  "cathedrale-saint-pierre": {
+    "next": [
+      "portes-mordelaises",
+      "saint-sauveur"
+    ],
+    "faq": {
+      "fr": {
+        "q": "Que faire si j’arrive pendant la pause de midi ?",
+        "a": "Rejoignez les Portes mordelaises depuis la rue de la Monnaie. Les jours d’ouverture, revenez pour la reprise à 15 h après avoir vérifié les offices."
+      },
+      "en": {
+        "q": "What if I arrive during the midday break?",
+        "a": "Walk from Rue de la Monnaie to the Portes Mordelaises. On visiting days, plan to return for the 3 pm reopening after checking the service schedule."
+      },
+      "zh": {
+        "q": "中午闭门时到了怎么办？",
+        "a": "可从 Rue de la Monnaie 步行去莫尔德莱斯城门。若当天开放，查过礼拜安排后，下午三点再回来。"
+      },
+      "de": {
+        "q": "Was mache ich während der Mittagspause?",
+        "a": "Geh von der Rue de la Monnaie zu den Portes Mordelaises. An Öffnungstagen kannst du nach einem Blick auf die Gottesdienstzeiten um 15 Uhr zurückkommen."
+      },
+      "it": {
+        "q": "Cosa faccio se arrivo durante la pausa di mezzogiorno?",
+        "a": "Da rue de la Monnaie raggiungi le Portes Mordelaises. Nei giorni di apertura torna alle 15, dopo aver controllato gli orari delle funzioni."
+      },
+      "es": {
+        "q": "¿Qué hago si llego durante la pausa del mediodía?",
+        "a": "Ve desde la rue de la Monnaie hasta las Portes Mordelaises. Los días de apertura puedes volver a las 15:00 tras consultar los horarios de culto."
+      }
+    }
+  },
+  "saint-sauveur": {
+    "next": [
+      "cathedrale-saint-pierre",
+      "hotel-de-ville"
+    ],
+    "faq": {
+      "fr": {
+        "q": "Comment distinguer la basilique de la cathédrale sur la carte ?",
+        "a": "Pour la basilique, cherchez la rue Saint-Sauveur et sa petite place. Le repère de la cathédrale à deux tours est rue de la Monnaie."
+      },
+      "en": {
+        "q": "How do I distinguish the basilica from the cathedral on a map?",
+        "a": "For the basilica, look for Rue Saint-Sauveur and the small square. The twin-towered cathedral is on Rue de la Monnaie."
+      },
+      "zh": {
+        "q": "地图上怎么分清这座圣殿和主教座堂？",
+        "a": "找圣殿时认准 Rue Saint-Sauveur 和旁边的小广场。有双塔的主教座堂在 Rue de la Monnaie。"
+      },
+      "de": {
+        "q": "Wie unterscheide ich Basilika und Kathedrale auf der Karte?",
+        "a": "Suche für die Basilika die Rue Saint-Sauveur und den kleinen Platz. Die Kathedrale mit zwei Türmen liegt an der Rue de la Monnaie."
+      },
+      "it": {
+        "q": "Come distinguo la basilica dalla cattedrale sulla mappa?",
+        "a": "Per la basilica cerca rue Saint-Sauveur e la piazzetta. La cattedrale con due torri si trova in rue de la Monnaie."
+      },
+      "es": {
+        "q": "¿Cómo distingo la basílica de la catedral en el mapa?",
+        "a": "Para la basílica busca la rue Saint-Sauveur y su pequeña plaza. La catedral de dos torres está en la rue de la Monnaie."
+      }
+    }
+  },
+  "chapelle-saint-yves": {
+    "next": [
+      "cathedrale-saint-pierre",
+      "saint-sauveur"
+    ],
+    "faq": {
+      "fr": {
+        "q": "Est-ce encore ici que l’on retire un plan de la ville ?",
+        "a": "Pour l’accueil touristique, allez au 1 rue Saint-Malo, près du Couvent des Jacobins. Le 11 rue Saint-Yves correspond à la chapelle."
+      },
+      "en": {
+        "q": "Is this still where I pick up a city map?",
+        "a": "For the tourist office, go to 1 Rue Saint-Malo by the Couvent des Jacobins. The address at 11 Rue Saint-Yves is the chapel."
+      },
+      "zh": {
+        "q": "这里还是领取市区地图的地方吗？",
+        "a": "找旅游局请去雅各宾修道院旁的 1 Rue Saint-Malo。11 Rue Saint-Yves 是礼拜堂的地址，别把两处混淆。"
+      },
+      "de": {
+        "q": "Bekomme ich hier noch einen Stadtplan?",
+        "a": "Für die Touristeninformation geh zur 1 Rue Saint-Malo beim Couvent des Jacobins. An der 11 Rue Saint-Yves findest du die Kapelle."
+      },
+      "it": {
+        "q": "È ancora qui che si ritira la pianta della città?",
+        "a": "Per l’ufficio turistico vai al numero 1 di rue Saint-Malo, vicino al Couvent des Jacobins. L’11 di rue Saint-Yves è la cappella."
+      },
+      "es": {
+        "q": "¿Sigue siendo este el lugar para recoger un plano?",
+        "a": "Para la oficina de turismo ve al 1 de la rue Saint-Malo, junto al Couvent des Jacobins. El 11 de la rue Saint-Yves corresponde a la capilla."
+      }
+    }
+  },
+  "eglise-toussaints": {
+    "next": [
+      "saint-germain",
+      "musee-beaux-arts"
+    ],
+    "faq": {
+      "fr": {
+        "q": "Dans quel ordre voir Toussaints et Saint-Germain le dimanche ?",
+        "a": "Privilégiez Saint-Germain le matin, hors office, puis Toussaints à partir de 14 h. La traversée de la Vilaine fait le lien entre les deux."
+      },
+      "en": {
+        "q": "What order works for Toussaints and Saint-Germain on Sunday?",
+        "a": "Try Saint-Germain in the morning outside service times, then cross the Vilaine for Toussaints from 2 pm. Check worship notices at both doors."
+      },
+      "zh": {
+        "q": "周日怎么安排诸圣教堂和圣日耳曼教堂？",
+        "a": "上午避开礼拜时段先看圣日耳曼教堂，再过维莱讷河，下午两点起去诸圣教堂。两处都以门口礼拜公告为准。"
+      },
+      "de": {
+        "q": "In welcher Reihenfolge besuche ich sonntags beide Kirchen?",
+        "a": "Besuche morgens außerhalb der Gottesdienste Saint-Germain. Überquere dann die Vilaine und geh ab 14 Uhr zu Toussaints. Beachte die Aushänge."
+      },
+      "it": {
+        "q": "In che ordine visito Toussaints e Saint-Germain la domenica?",
+        "a": "La mattina visita Saint-Germain fuori dalle funzioni. Attraversa la Vilaine per Toussaints dalle 14, tenendo conto degli avvisi alle porte."
+      },
+      "es": {
+        "q": "¿En qué orden visito Toussaints y Saint-Germain el domingo?",
+        "a": "Ve por la mañana a Saint-Germain fuera de las misas. Cruza el río Vilaine para visitar Toussaints a partir de las 14:00 y consulta los avisos de culto."
+      }
+    }
+  },
+  "la-criee": {
+    "next": [
+      "musee-beaux-arts",
+      "parcheminerie"
+    ],
+    "faq": {
+      "fr": {
+        "q": "Les horaires des halles suffisent-ils pour prévoir la visite ?",
+        "a": "La Criée suit son calendrier d’expositions. Avant de venir, vérifiez que la date tombe entre le vernissage et la fin de l’exposition, même si le marché est ouvert."
+      },
+      "en": {
+        "q": "Can I plan my visit around the market hall hours?",
+        "a": "La Criée follows its exhibition calendar. Check that your date falls within an exhibition run even if the market hall is open that day."
+      },
+      "zh": {
+        "q": "照着市场大厅的开放时间去看展可以吗？",
+        "a": "艺术中心按展期开放。即使市场当天营业，也要核对参观日期是否在展览开始和结束日期之间。"
+      },
+      "de": {
+        "q": "Gelten die Öffnungszeiten der Markthalle für das Kunstzentrum?",
+        "a": "La Criée richtet sich nach dem Ausstellungsprogramm. Prüfe auch bei geöffneter Markthalle, ob an deinem Besuchstag eine Ausstellung läuft."
+      },
+      "it": {
+        "q": "Posso basarmi sugli orari del mercato coperto?",
+        "a": "La Criée segue il calendario delle mostre. Anche se il mercato è aperto, verifica che il giorno della visita rientri nel periodo di una mostra."
+      },
+      "es": {
+        "q": "¿Puedo guiarme por el horario del mercado cubierto?",
+        "a": "La Criée sigue su calendario de exposiciones. Aunque el mercado esté abierto, comprueba que haya una muestra en las fechas de tu visita."
+      }
+    }
+  },
+  "parcheminerie": {
+    "next": [
+      "la-criee",
+      "place-republique"
+    ],
+    "faq": {
+      "fr": {
+        "q": "Quel repère utiliser pour le théâtre plutôt que pour la place ?",
+        "a": "Cherchez le 23 rue de la Parcheminerie. Pour un spectacle, comparez cette adresse avec le lieu indiqué sur votre billet avant de rejoindre la file."
+      },
+      "en": {
+        "q": "Which address finds the theatre rather than just the square?",
+        "a": "Look for 23 Rue de la Parcheminerie. For a show, match the address to the venue on your ticket before joining a queue."
+      },
+      "zh": {
+        "q": "找剧院要搜广场还是门牌？",
+        "a": "请搜 23 Rue de la Parcheminerie。若来观看演出，排队前再对照票面上的演出地点，避免只走到同名广场。"
+      },
+      "de": {
+        "q": "Welche Adresse führt direkt zum Theater?",
+        "a": "Suche die 23 Rue de la Parcheminerie. Vergleiche die Adresse mit dem Spielort auf deiner Eintrittskarte, bevor du dich anstellst."
+      },
+      "it": {
+        "q": "Quale indirizzo porta al teatro e non solo alla piazza?",
+        "a": "Cerca il numero 23 di rue de la Parcheminerie. Prima di metterti in fila verifica la sede dello spettacolo sul biglietto."
+      },
+      "es": {
+        "q": "¿Qué dirección lleva al teatro y no solo a la plaza?",
+        "a": "Busca el número 23 de la rue de la Parcheminerie. Antes de hacer cola, compara la dirección con la sala indicada en la entrada."
+      }
+    }
+  },
+  "prairies-saint-martin": {
+    "next": [
+      "parc-tanneurs",
+      "place-sainte-anne"
+    ],
+    "faq": {
+      "fr": {
+        "q": "Comment raccourcir la promenade si le terrain est humide ?",
+        "a": "Choisissez un aller-retour sur le chemin du canal encore praticable. Si une portion est barrée, revenez sur vos pas sans traverser les prairies inondées."
+      },
+      "en": {
+        "q": "How can I shorten the walk in wet conditions?",
+        "a": "Make an out-and-back walk on the open stretch of the canal path. Turn back at any barrier rather than cutting across flooded meadows."
+      },
+      "zh": {
+        "q": "地面湿滑时怎么缩短路线？",
+        "a": "选运河边仍开放、可通行的一段原路往返。遇到围挡就折返，不穿过积水的草地抄近路。"
+      },
+      "de": {
+        "q": "Wie verkürze ich den Spaziergang bei Nässe?",
+        "a": "Wähle ein offenes Stück des Kanalwegs für Hin- und Rückweg. Kehre an Absperrungen um und meide überflutete Wiesen."
+      },
+      "it": {
+        "q": "Come accorcio il giro se il terreno è bagnato?",
+        "a": "Percorri avanti e indietro il tratto aperto lungo il canale. Torna indietro davanti alle barriere senza tagliare per i prati allagati."
+      },
+      "es": {
+        "q": "¿Cómo acorto la ruta si el terreno está mojado?",
+        "a": "Haz una ida y vuelta por el tramo abierto del camino del canal. Si hay barreras, regresa sin atravesar prados inundados."
+      }
+    }
+  },
+  "parc-tanneurs": {
+    "next": [
+      "prairies-saint-martin",
+      "place-sainte-anne"
+    ],
+    "faq": {
+      "fr": {
+        "q": "Comment organiser l’arrêt si je dois retrouver ma voiture rue Saint-Martin ?",
+        "a": "Réservez du temps pour remonter depuis la rivière. Si votre pause est courte, restez dans la partie boisée haute et gardez le canal pour une autre balade."
+      },
+      "en": {
+        "q": "What if I need to return to my car on Rue Saint-Martin?",
+        "a": "Allow time for the uphill walk back from the river. For a short stop, stay among the trees on the upper slope and save the canal for another walk."
+      },
+      "zh": {
+        "q": "车停在圣马丁街，怎么安排回程？",
+        "a": "从河边回到街上要上坡，记得留出爬坡时间。只想短暂停留，可以留在坡上方的树林，把运河散步安排到另一天。"
+      },
+      "de": {
+        "q": "Wie plane ich den Rückweg zum Auto an der Rue Saint-Martin?",
+        "a": "Plane den Anstieg vom Fluss ein. Für einen kurzen Halt bleib oben am bewaldeten Hang und heb dir den Kanal für einen anderen Spaziergang auf."
+      },
+      "it": {
+        "q": "Come torno all’auto in rue Saint-Martin?",
+        "a": "Lascia tempo per la risalita dal fiume. Per una sosta breve resta fra gli alberi nella parte alta e rimanda il canale a un altro giro."
+      },
+      "es": {
+        "q": "¿Cómo organizo la vuelta al coche en la rue Saint-Martin?",
+        "a": "Reserva tiempo para subir desde el río. Si la parada es breve, quédate entre los árboles de la parte alta y deja el canal para otro paseo."
+      }
+    }
+  },
+  "parc-maurepas": {
+    "next": [
+      "parc-gayeulles",
+      "parc-oberthur"
+    ],
+    "faq": {
+      "fr": {
+        "q": "Une arrivée à 17 h suffit-elle pour une heure de jeux en hiver ?",
+        "a": "D’octobre à février, la grille ferme à 17 h 45. Pour une heure de jeux et un quart d’heure de retour, arrivez vers 16 h 30."
+      },
+      "en": {
+        "q": "Is 5 pm early enough for an hour of play in winter?",
+        "a": "From October through February the gates close at 5:45 pm. Arrive around 4:30 pm for an hour of play and fifteen minutes to walk out."
+      },
+      "zh": {
+        "q": "冬天下午五点到，孩子还能玩一小时吗？",
+        "a": "10 月至次年 2 月闭园时间是 17:45。想玩满一小时，再留一刻钟走到出口，建议 16:30 左右到。"
+      },
+      "de": {
+        "q": "Reicht im Winter eine Ankunft um 17 Uhr für eine Stunde Spielzeit?",
+        "a": "Von Oktober bis Februar schließen die Tore um 17:45 Uhr. Komm gegen 16:30 Uhr für eine Stunde Spielzeit und 15 Minuten Rückweg."
+      },
+      "it": {
+        "q": "In inverno basta arrivare alle 17 per un’ora di giochi?",
+        "a": "Da ottobre a febbraio i cancelli chiudono alle 17:45. Arriva verso le 16:30 per un’ora di giochi e un quarto d’ora per uscire."
+      },
+      "es": {
+        "q": "¿Llegar a las 17:00 en invierno deja una hora para jugar?",
+        "a": "De octubre a febrero las puertas cierran a las 17:45. Llega sobre las 16:30 para jugar una hora y dejar quince minutos para salir."
+      }
+    }
+  },
+  "parc-gayeulles": {
+    "next": [
+      "parc-maurepas",
+      "prairies-saint-martin"
+    ],
+    "faq": {
+      "fr": {
+        "q": "Peut-on se baigner dans les étangs du parc ?",
+        "a": "La baignade y est interdite. Pour une pause au bord de l’eau, restez sur les chemins. Pour nager, consultez séparément les créneaux de la piscine des Gayeulles."
+      },
+      "en": {
+        "q": "Can I swim in the park ponds?",
+        "a": "Swimming in the ponds is prohibited. Stay on the waterside paths for a walk. For a swim, check the separate session times at the Gayeulles pool."
+      },
+      "zh": {
+        "q": "可以在公园的池塘里游泳吗？",
+        "a": "园内池塘禁止游泳。看水景请沿岸边步道走。若想下水游泳，应另查盖约勒游泳馆的开放场次。"
+      },
+      "de": {
+        "q": "Darf ich in den Teichen schwimmen?",
+        "a": "Baden in den Teichen ist verboten. Bleib zum Spazieren auf den Uferwegen. Zum Schwimmen prüfe die Zeiten des Schwimmbads Gayeulles."
+      },
+      "it": {
+        "q": "Posso nuotare negli stagni del parco?",
+        "a": "La balneazione negli stagni è vietata. Per passeggiare resta sui sentieri lungo la riva. Per nuotare verifica gli orari della piscina delle Gayeulles."
+      },
+      "es": {
+        "q": "¿Puedo bañarme en los estanques del parque?",
+        "a": "Está prohibido bañarse en los estanques. Pasea por los caminos de la orilla y consulta los horarios de la piscina de Gayeulles si quieres nadar."
+      }
+    }
+  },
+  "plages-de-baud": {
+    "next": [
+      "parc-oberthur",
+      "jardin-confluence"
+    ],
+    "faq": {
+      "fr": {
+        "q": "Faut-il prévoir des jeux de plage pour le sable ?",
+        "a": "Le site est aménagé avec des pelouses et des terrasses en bois, sans plage de sable. Prévoyez plutôt une couverture pour une pause au bord de la Vilaine."
+      },
+      "en": {
+        "q": "Should I bring buckets and spades for the beach?",
+        "a": "There is no sandy beach here. The riverbank has lawns and wooden decks, so a picnic blanket is more useful for a break by the Vilaine."
+      },
+      "zh": {
+        "q": "需要带挖沙工具吗？",
+        "a": "这里没有沙滩，河岸主要是草坪和木平台。想在维莱讷河畔坐一会儿，带张野餐垫更实用。"
+      },
+      "de": {
+        "q": "Brauchen wir Eimer und Schaufel am Strand?",
+        "a": "Hier gibt es keinen Sandstrand. Am Ufer der Vilaine liegen Wiesen und Holzterrassen. Für eine Pause ist eine Picknickdecke praktischer."
+      },
+      "it": {
+        "q": "Serve portare secchiello e paletta?",
+        "a": "Qui non c’è sabbia. Sulla riva della Vilaine trovi prati e pedane di legno. Per una pausa è più utile una coperta da picnic."
+      },
+      "es": {
+        "q": "¿Conviene llevar cubo y pala para la playa?",
+        "a": "Aquí no hay arena. La orilla del río Vilaine tiene césped y terrazas de madera. Para descansar te servirá más una manta de pícnic."
+      }
+    }
+  },
+  "jardin-confluence": {
+    "next": [
+      "mail-francois-mitterrand",
+      "portes-mordelaises"
+    ],
+    "faq": {
+      "fr": {
+        "q": "Quelles rivières se rejoignent et comment les repérer ?",
+        "a": "L’Ille rejoint la Vilaine au bout du Mail. Suivez des yeux chaque rive depuis le jardin avant de comparer les directions sur la carte."
+      },
+      "en": {
+        "q": "Which rivers meet here, and how can I tell them apart?",
+        "a": "The Ille joins the Vilaine at the end of the Mail. Trace each bank from the garden, then compare the two upstream directions on the map."
+      },
+      "zh": {
+        "q": "汇流花园里是哪两条河交会？怎么分辨？",
+        "a": "伊勒河在林荫道尽头汇入维莱讷河。站在园内沿两边河岸分别往上游看，再对照地图辨认水流方向。"
+      },
+      "de": {
+        "q": "Welche Flüsse treffen hier zusammen?",
+        "a": "Am Ende des Mail mündet die Ille in die Vilaine. Folge vom Garten aus beiden Uferlinien und vergleiche die Richtungen flussaufwärts auf der Karte."
+      },
+      "it": {
+        "q": "Quali fiumi si incontrano e come li distinguo?",
+        "a": "L’Ille confluisce nella Vilaine alla fine del Mail. Segui con lo sguardo le due sponde dal giardino e confronta sulla mappa le direzioni a monte."
+      },
+      "es": {
+        "q": "¿Qué ríos se unen aquí y cómo los distingo?",
+        "a": "El Ille desemboca en el Vilaine al final del Mail. Sigue con la vista ambas orillas desde el jardín y compara las direcciones aguas arriba en el mapa."
+      }
+    }
+  },
+  "mail-francois-mitterrand": {
+    "next": [
+      "jardin-confluence",
+      "portes-mordelaises"
+    ],
+    "faq": {
+      "fr": {
+        "q": "À quel bout du Mail donner rendez-vous pour marcher vers les rivières ?",
+        "a": "Retrouvez-vous côté place de Bretagne. En parcourant le Mail dans sa longueur, vous terminerez au jardin de la Confluence sans devoir refaire toute l’allée."
+      },
+      "en": {
+        "q": "Which end of the Mail is best for meeting before a riverside walk?",
+        "a": "Meet at the Place de Bretagne end. Walk the length of the promenade to finish at Jardin de la Confluence without retracing the entire avenue."
+      },
+      "zh": {
+        "q": "想一路走到河边，约在林荫道哪端会合？",
+        "a": "约在靠布列塔尼广场的一端。沿林荫道一直走到汇流花园收尾，就不用把整条路再折返一遍。"
+      },
+      "de": {
+        "q": "Wo treffen wir uns für einen Spaziergang zu den Flüssen?",
+        "a": "Trefft euch am Ende bei der Place de Bretagne. Geht den Mail der Länge nach bis zum Jardin de la Confluence, ohne die ganze Allee zurücklaufen zu müssen."
+      },
+      "it": {
+        "q": "A quale estremità del Mail conviene incontrarsi per andare ai fiumi?",
+        "a": "Datevi appuntamento dal lato di place de Bretagne. Percorrete il viale fino al Jardin de la Confluence senza dover tornare indietro per tutta la sua lunghezza."
+      },
+      "es": {
+        "q": "¿En qué extremo del Mail quedamos para ir hacia los ríos?",
+        "a": "Quedad en el lado de la place de Bretagne. Recorred el paseo hasta el Jardin de la Confluence sin tener que desandar toda la avenida."
+      }
+    }
+  }
+}
