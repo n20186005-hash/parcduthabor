@@ -1,3 +1,5 @@
+import { TopicLinks } from '@/components/TopicRelated';
+import indexFaq from '@/lib/nearby/index-faq.json';
 import JsonLd from '@/components/JsonLd';
 import { faqSchema } from '@/lib/site';
 import { visitPlan } from '@/lib/nearby/planning';
@@ -58,17 +60,29 @@ export function NearbyCards({ locale, home = false }: { locale: NearbyLocale; ho
         <h2 className="font-display mb-3 text-3xl font-semibold" style={ink}>{t.heading}</h2>
         <p className="max-w-2xl" style={subdued}>{t.intro}</p>
       </div>}
+      <nav aria-label={t.heading} className="mb-6 flex flex-wrap gap-x-5 gap-y-3 text-sm" style={accent}>
+        {categories.map(category => (
+          <a href={`#${category}`} key={category} className="underline">
+            {t[category]} ({nearbyPlaces.filter(p => p.category === category).length})
+          </a>
+        ))}
+      </nav>
       <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
         {categories.map((category) => (
           <div key={category} className="rounded-xl p-5" style={panel}>
             {home
-              ? <h3 className="font-display text-xl font-semibold" style={ink}>
+              ? <h3 id={category} className="font-display scroll-mt-24 text-xl font-semibold" style={ink}>
                   <Link href={`${nearbyPath(locale)}#${category}`} className="underline">{t[category]}</Link>
                 </h3>
               : <h2 id={category} className="font-display scroll-mt-5 text-xl font-semibold" style={ink}>{t[category]}</h2>}
             <ul className="mt-4 grid gap-3 text-sm">
-              {nearbyPlaces.filter((place) => place.category === category).slice(0, home ? 3 : undefined).map((place) => (
-                <li key={place.slug}><Link href={nearbyPath(locale, place.slug)} style={accent} className="hover:underline">{place.displayNames?.[locale] ?? place.name}</Link></li>
+              {nearbyPlaces.filter((place) => place.category === category).map((place) => (
+                <li key={place.slug}>
+                  <Link href={nearbyPath(locale, place.slug)} prefetch={false} style={accent} className="hover:underline">
+                    {place.displayNames?.[locale] ?? place.name}
+                  </Link>
+                  {!home && <p className="mt-1 leading-relaxed" style={subdued}>{fieldCopy[place.slug][locale][0]}</p>}
+                </li>
               ))}
             </ul>
           </div>
@@ -86,10 +100,23 @@ export function NearbyIndex({ locale }: { locale: NearbyLocale }) {
       <section className="section-padding">
         <div className="mx-auto max-w-6xl">
           <h1 className="font-display mb-4 text-4xl font-semibold sm:text-5xl" style={ink}>{t.heading}</h1>
-          <p className="max-w-2xl text-lg" style={subdued}>{t.intro}</p>
+          <p className="mb-5 max-w-2xl text-lg" style={subdued}>{t.intro}</p>
+          <TopicLinks locale={locale} />
         </div>
       </section>
       <NearbyCards locale={locale} />
+      <section id="faq" className="section-padding">
+        <div className="mx-auto max-w-4xl">
+          <JsonLd data={faqSchema(indexFaq[locale])} />
+          <h2 className="font-display mb-4 text-2xl font-semibold" style={ink}>{t.faq}</h2>
+          {indexFaq[locale].map(({ q, a }) => (
+            <details key={q} className="mb-2 rounded-xl p-4" style={panel}>
+              <summary className="cursor-pointer font-semibold" style={ink}>{q}</summary>
+              <p className="mt-2 leading-relaxed" style={subdued}>{a}</p>
+            </details>
+          ))}
+        </div>
+      </section>
     </main>
   </GuideFrame>;
 }

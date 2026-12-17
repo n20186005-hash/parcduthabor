@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "Parc du Thabor à Rennes | Horaires, accès et visite",
-    "description": "Parc du Thabor à Rennes : suivez la rue Saint-Melaine depuis le métro Sainte-Anne, évitez les escaliers et repérez les jardins et les horaires de fermeture."
+    "description": "Au parc du Thabor à Rennes, choisissez votre entrée, repérez la roseraie et vérifiez l’heure de fermeture. Prolongez la balade vers les places du centre."
   },
   "header": {
     "home": "Accueil",
@@ -20,7 +20,7 @@
   },
   "intro": {
     "title": "À propos du Parc du Thabor (Rennes)",
-    "lead": "Le Parc du Thabor est un jardin municipal et botanique au centre de Rennes. La place Saint-Melaine donne accès au jardin à la française et la rue de la Palestine dessert le côté est.",
+    "lead": "Depuis la place Saint-Melaine, les parterres du jardin à la française mènent au kiosque. Pour voir aussi la roseraie, gardez du temps pour le jardin botanique. Au retour, la rue Saint-Melaine rejoint les cafés de la place Sainte-Anne.",
     "description": "Ancien jardin de l’abbaye bénédictine Saint-Melaine, le parc a été aménagé au XIXe siècle par Denis Bühler. Sur une dizaine d’hectares, le jardin à la française, le parc à l’anglaise, la roseraie et la collection botanique offrent plusieurs parcours. Cherchez aussi la volière, la grotte, le kiosque à musique et l’orangerie.",
     "visitGuide": {
       "title": "Conseils de visite",
@@ -93,10 +93,22 @@
     "periodLabel": "Période",
     "hoursLabel": "Horaires du parc",
     "seasonal": [
-      { "period": "1er octobre – 28 février", "time": "07:30 – 18:30" },
-      { "period": "1er mars – 30 avril", "time": "07:30 – 20:00" },
-      { "period": "1er mai – 31 août", "time": "07:30 – 20:30" },
-      { "period": "1er septembre – 30 septembre", "time": "07:30 – 20:00" }
+      {
+        "period": "1er octobre – 28 février",
+        "time": "07:30 – 18:30"
+      },
+      {
+        "period": "1er mars – 30 avril",
+        "time": "07:30 – 20:00"
+      },
+      {
+        "period": "1er mai – 31 août",
+        "time": "07:30 – 20:30"
+      },
+      {
+        "period": "1er septembre – 30 septembre",
+        "time": "07:30 – 20:00"
+      }
     ],
     "greenhouseTitle": "Orangerie",
     "greenhouseTime": "Consultez la programmation si vous souhaitez voir une exposition ou assister à un événement dans l’orangerie.",
@@ -370,7 +382,7 @@
       },
       {
         "q": "L'entrée du Parc du Thabor est-elle gratuite ?",
-        "a": "Oui. L’accès au parc municipal est gratuit toute l’année."
+        "a": "L’entrée est libre, y compris pour la roseraie et le jardin botanique. Prévoyez de ressortir avant la fermeture saisonnière des grilles."
       },
       {
         "q": "Quels sont les horaires d'ouverture du Parc du Thabor ?",
@@ -382,7 +394,7 @@
       },
       {
         "q": "Comment se rendre au Parc du Thabor depuis le centre de Rennes ou la gare ?",
-        "a": "Depuis le métro Sainte-Anne (lignes a et b), suivez la rue Saint-Melaine. Depuis la gare, utilisez la carte piétonne à partir de la sortie nord ou consultez l’itinéraire STAR."
+        "a": "Depuis la gare de Rennes, prenez le métro a ou b jusqu’à Sainte-Anne. Suivez ensuite la rue Saint-Melaine pendant environ dix minutes jusqu’à la grille près de l’église. En bus, cherchez l’arrêt Thabor de la ligne C5."
       },
       {
         "q": "Que peut-on visiter à proximité du Parc du Thabor ?",
@@ -391,6 +403,10 @@
       {
         "q": "Quelle est la meilleure période pour voir la roseraie du Parc du Thabor ?",
         "a": "La roseraie est la plus belle de mai à octobre, avec une floraison maximale en mai et juin. Le printemps et le début de l'été offrent également le temps le plus agréable pour se promener dans les jardins."
+      },
+      {
+        "q": "Quelle sortie choisir pour rejoindre le centre ancien ?",
+        "a": "Revenez à la grille de la place Saint-Melaine, près de l’église. Descendez la rue Saint-Melaine vers la place Hoche, puis poursuivez jusqu’à Sainte-Anne pour retrouver le métro."
       }
     ]
   },

@@ -38,9 +38,9 @@ export const deContent: LandingContent = {
   htmlLang: 'de',
   title: 'Parc du Thabor Rennes | Top Sehenswürdigkeit in Rennes (Kostenlos)',
   description:
-    'Parc du Thabor in Rennes: Zu Fuß von Sainte-Anne zum Park, Eingänge ohne große Treppe, Spaziergang zum Rosengarten und Öffnungszeiten nach Saison.',
+    'Plane deinen Spaziergang im Parc du Thabor in Rennes. Finde den passenden Eingang, den Rosengarten, die Schließzeiten und den Rückweg in die Altstadt.',
   heading: 'Parc du Thabor in Rennes: Rennes\u2019 schönster Park & Top-Sehenswürdigkeit',
-  lede: 'Wer nach Rennes-Sehenswürdigkeiten sucht, kommt am Parc du Thabor nicht vorbei: 10 Hektar Gartenkunst, kostenlos mitten in der Innenstadt.',
+  lede: 'Von der Place Saint-Melaine führen die symmetrischen Beete zum Musikpavillon. Für die Rosen lohnt sich der Weg durch den botanischen Garten. Auf dem Rückweg kommst du über die Rue Saint-Melaine zu den Cafés an der Place Sainte-Anne.',
   facts: [
     { label: 'Eintritt', value: 'Kostenlos' },
     { label: 'Fläche', value: '10 Hektar' },
@@ -109,9 +109,9 @@ export const itContent: LandingContent = {
   htmlLang: 'it',
   title: 'Cosa vedere a Rennes: visita al Parc du Thabor (Ingresso Gratuito)',
   description:
-    'Parc du Thabor a Rennes: a piedi da Sainte-Anne, ingressi per evitare la scalinata, passeggiata fino al roseto e orari di chiusura per stagione.',
+    'Visita il Parc du Thabor a Rennes. Scegli l’ingresso, trova il roseto, controlla l’orario di chiusura e prosegui a piedi verso il centro storico.',
   heading: 'Cosa vedere a Rennes: il Parc du Thabor, il giardino da non perdere',
-  lede: 'Se cerchi cosa vedere a Rennes, il Parc du Thabor è la risposta: 10 ettari di giardini magnifici, gratis nel centro città.',
+  lede: 'Da place Saint-Melaine segui le aiuole simmetriche fino al chiosco della musica. Per vedere le rose, prosegui attraverso l’orto botanico. Al ritorno, rue Saint-Melaine porta ai caffè di place Sainte-Anne.',
   facts: [
     { label: 'Ingresso', value: 'Gratuito' },
     { label: 'Superficie', value: '10 ettari' },
@@ -180,9 +180,9 @@ export const esContent: LandingContent = {
   htmlLang: 'es',
   title: 'Qué ver en Rennes: Parc du Thabor, el jardín imprescindible',
   description:
-    'Parc du Thabor en Rennes: cómo llegar a pie desde Sainte-Anne, evitar la escalinata y recorrer la rosaleda. Consulta el horario de cierre según la temporada.',
+    'Prepara tu paseo por el Parc du Thabor de Rennes. Elige la entrada, localiza la rosaleda, consulta el cierre y vuelve a pie al casco antiguo.',
   heading: 'Qué ver en Rennes: el Parc du Thabor, el jardín imprescindible',
-  lede: 'Si buscas qué ver en Rennes, el Parc du Thabor es la parada obligada: 10 hectáreas de jardines magníficos y entrada gratuita en el centro.',
+  lede: 'Desde la plaza Saint-Melaine, sigue los parterres simétricos hasta el quiosco de música. Para ver las rosas, continúa por el jardín botánico. De vuelta, la rue Saint-Melaine lleva a los cafés de la plaza Sainte-Anne.',
   facts: [
     { label: 'Entrada', value: 'Gratuita' },
     { label: 'Superficie', value: '10 hectáreas' },

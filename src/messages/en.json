@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "Parc du Thabor, Rennes | Hours, Entrances & Garden Guide",
-    "description": "Walk to Parc du Thabor in Rennes from Sainte-Anne metro. Choose a gate to avoid stairs, find the rose garden and check seasonal closing times."
+    "description": "Plan a walk in Parc du Thabor, Rennes. Pick an entrance, find the rose garden, check closing times and continue to the squares of the old town."
   },
   "header": {
     "home": "Home",
@@ -20,7 +20,7 @@
   },
   "intro": {
     "title": "About Parc du Thabor (Rennes)",
-    "lead": "Parc du Thabor is a municipal park and botanical garden in central Rennes. Start at Place Saint-Melaine for the formal garden or approach from Rue de la Palestine for the eastern side.",
+    "lead": "From Place Saint-Melaine, follow the formal flowerbeds to the bandstand. For a longer visit, take the paths through the botanical garden to the roses. On the way back, Rue Saint-Melaine leads to the cafés on Place Sainte-Anne.",
     "description": "Once part of the Benedictine abbey grounds, the park was laid out by Denis Bühler in the nineteenth century. Its roughly ten hectares bring together a formal French garden, an English landscape garden, a rose garden, a botanical collection and an aviary. The music pavilion, grotto and orangery are other landmarks along the paths.",
     "visitGuide": {
       "title": "Visit Tips",
@@ -93,10 +93,22 @@
     "periodLabel": "Period",
     "hoursLabel": "Park hours",
     "seasonal": [
-      { "period": "October 1 – February 28", "time": "07:30 – 18:30" },
-      { "period": "March 1 – April 30", "time": "07:30 – 20:00" },
-      { "period": "May 1 – August 31", "time": "07:30 – 20:30" },
-      { "period": "September 1 – 30", "time": "07:30 – 20:00" }
+      {
+        "period": "October 1 – February 28",
+        "time": "07:30 – 18:30"
+      },
+      {
+        "period": "March 1 – April 30",
+        "time": "07:30 – 20:00"
+      },
+      {
+        "period": "May 1 – August 31",
+        "time": "07:30 – 20:30"
+      },
+      {
+        "period": "September 1 – 30",
+        "time": "07:30 – 20:00"
+      }
     ],
     "greenhouseTitle": "Orangery",
     "greenhouseTime": "Check the programme if you plan to attend an exhibition or event in the orangery.",
@@ -370,7 +382,7 @@
       },
       {
         "q": "Is Parc du Thabor free to visit?",
-        "a": "Yes. The municipal park is free to enter year-round."
+        "a": "The formal gardens, botanical collection and rose garden are all free to visit. Allow time to reach a gate before the seasonal closing time."
       },
       {
         "q": "What are the opening hours of Parc du Thabor?",
@@ -382,7 +394,7 @@
       },
       {
         "q": "How do I get from Rennes city centre or train station to Parc du Thabor?",
-        "a": "Use Rue Saint-Melaine from Sainte-Anne (metro lines a and b). From the train station, use the walking map from the north exit or check a current STAR route."
+        "a": "From Rennes station, take metro line a or b to Sainte-Anne. Walk along Rue Saint-Melaine for about ten minutes to the gate beside the church. By bus, look for the Thabor stop on route C5."
       },
       {
         "q": "What can I visit near Parc du Thabor?",
@@ -391,6 +403,10 @@
       {
         "q": "When is the best time to see the rose garden at Parc du Thabor?",
         "a": "The rose garden is at its most beautiful from May to October, peaking in May and June. Spring and early summer also offer the most pleasant weather for strolling in the gardens."
+      },
+      {
+        "q": "Which gate leads back to the old town?",
+        "a": "Use the Place Saint-Melaine gate beside the church. Walk down Rue Saint-Melaine to Place Hoche, then continue to Sainte-Anne for the metro."
       }
     ]
   },

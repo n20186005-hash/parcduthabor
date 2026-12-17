@@ -1,3 +1,5 @@
+import JsonLd from './JsonLd';
+import { faqSchema } from '@/lib/site';
 import { TopicLinks } from './TopicRelated';
 import { SITE } from '@/lib/site';
 import type { NearbyLocale } from '@/lib/nearby/types';
@@ -30,6 +32,7 @@ const walks = {
     route: 'Für einen kurzen Spaziergang folgst du den symmetrischen Beeten im französischen Garten bis zum Musikpavillon und gehst zurück zur Kirche. Mit mehr Zeit kannst du die beschilderten Beete im botanischen Garten und den Rosengarten erkunden. Zum Abschluss bieten sich die geschwungenen Wege im englischen Garten an.',
     links: ['Kirche Notre-Dame-en-Saint-Melaine', 'Place Sainte-Anne', 'Öffnungszeiten der Stadt', 'Eingänge und Anfahrt'],
     faq: [
+      ['Welcher Ausgang führt zurück in die Altstadt?', 'Nimm das Tor neben der Kirche an der Place Saint-Melaine. Folge der Rue Saint-Melaine bis zur Place Hoche und geh weiter nach Sainte-Anne, wenn du die Metro nehmen möchtest.'],
       ['Wo vermeide ich die große Treppe?', 'Der Zugang von der Rue de Paris führt ausschließlich über Treppen. Wähle mit Rollstuhl oder Kinderwagen die Place Saint-Melaine oder die Rue de la Palestine.'],
       ['Lohnt sich ein Besuch im Dezember um 18 Uhr?', 'Bis zur regulären Schließung um 18.30 Uhr bleibt nur eine halbe Stunde. Bleib in der Nähe deines Ausgangs.'],
       ['Wie prüfe ich, wo eine Lichtveranstaltung stattfindet?', 'Vergleiche Datum und genaue Adresse im Programm des Veranstalters. Eine Ankündigung für Rennes allein sagt nichts über den Zugang zum Park am Abend aus.'],
@@ -44,6 +47,7 @@ const walks = {
     route: 'Per una passeggiata breve segui le aiuole simmetriche del giardino alla francese fino al chiosco della musica e torna alla chiesa. Se hai più tempo, cerca le aiuole con i cartellini botanici e prosegui verso il roseto. Per allungare il giro, imbocca i sentieri sinuosi del giardino inglese.',
     links: ['Chiesa di Notre-Dame-en-Saint-Melaine', 'Place Sainte-Anne', 'Orari del Comune', 'Ingressi e accessibilità'],
     faq: [
+      ['Da quale uscita torno in centro storico?', 'Esci dal cancello accanto alla chiesa in place Saint-Melaine. Percorri rue Saint-Melaine fino a place Hoche, poi continua fino a Sainte-Anne per prendere la metro.'],
       ['Come evito la scalinata?', 'Da rue de Paris si entra soltanto tramite una grande scalinata. Con una sedia a rotelle o un passeggino scegli place Saint-Melaine o rue de la Palestine.'],
       ['Quanto tempo ho se arrivo alle 18 in dicembre?', 'La chiusura ordinaria è alle 18:30. Hai appena mezz’ora, compreso il ritorno al cancello.'],
       ['Dove si tengono le luminarie annunciate a Rennes?', 'Controlla data e indirizzo nel programma degli organizzatori. Un annuncio per la città non garantisce l’apertura serale del parco.'],
@@ -58,6 +62,7 @@ const walks = {
     route: 'Para dar un paseo corto, sigue los parterres simétricos del jardín francés hasta el quiosco de música y vuelve a la iglesia. Si tienes más tiempo, busca las plantas etiquetadas del jardín botánico y continúa hasta la rosaleda. Puedes alargar el paseo por los senderos sinuosos del jardín inglés.',
     links: ['Iglesia de Notre-Dame-en-Saint-Melaine', 'Place Sainte-Anne', 'Horarios municipales', 'Entradas y accesibilidad'],
     faq: [
+      ['¿Por qué puerta vuelvo al casco antiguo?', 'Sal por la verja junto a la iglesia en la plaza Saint-Melaine. Sigue la rue Saint-Melaine hasta la plaza Hoche y continúa hasta Sainte-Anne para tomar el metro.'],
       ['¿Cómo evito la escalinata?', 'Desde la rue de Paris solo se entra por una gran escalinata. Con silla de ruedas o carrito de bebé, elige la place Saint-Melaine o la rue de la Palestine.'],
       ['¿Cuánto tiempo queda si llego a las 18:00 en diciembre?', 'El cierre habitual es a las 18:30. Solo queda media hora, incluida la vuelta a la salida.'],
       ['¿Dónde se celebra un espectáculo de luces anunciado en Rennes?', 'Comprueba la fecha y la dirección en el programa del organizador. Un anuncio para la ciudad no garantiza que el parque abra de noche.'],
@@ -70,6 +75,7 @@ const walks = {
 
 export default function ParkWalk({ locale }: { locale: NearbyLocale }) {
   const walk = walks[locale];
+  const items = 'faq' in walk ? walk.faq.map(([q, a]) => ({ q, a })) : [];
   const urls = [
     `/${locale}/alentours/saint-melaine`,
     `/${locale}/alentours/place-sainte-anne`,
@@ -83,7 +89,8 @@ export default function ParkWalk({ locale }: { locale: NearbyLocale }) {
         <p>{walk.approach}</p>
         <p>{walk.route}</p>
         {'evening' in walk && <p>{walk.evening}</p>}
-        {'faq' in walk && walk.faq.map(([question, answer]) => (
+        {items.length > 0 && <JsonLd data={faqSchema(items)} />}
+        {items.map(({ q: question, a: answer }) => (
           <details key={question} className="rounded-xl p-5" style={{ background: 'var(--bg-tertiary)' }}>
             <summary className="cursor-pointer font-medium">{question}</summary>
             <p className="mt-3">{answer}</p>

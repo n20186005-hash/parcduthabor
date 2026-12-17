@@ -1,0 +1,158 @@
+{
+  "fr": [
+    {
+      "q": "Que voir si je dois bientôt reprendre le métro ?",
+      "a": "En quittant le parc côté église, suivez la rue Saint-Melaine. Sur la place Hoche, levez les yeux vers les façades des hôtels particuliers avant de rejoindre la station Sainte-Anne."
+    },
+    {
+      "q": "Où comparer deux façades sans réserver de visite ?",
+      "a": "Place de la Mairie, regardez la courbe en creux de l’hôtel de ville puis retournez-vous vers la rotonde de l’opéra. Les deux façades se voient depuis le même point sur la place."
+    },
+    {
+      "q": "Dans quel ordre visiter le marché et les portes de la ville ?",
+      "a": "Le samedi matin, commencez aux halles des Lices pendant que les étals sont ouverts. Continuez vers les Portes mordelaises pour voir les passages des piétons et des voitures à cheval. Les autres jours, partez directement des portes."
+    },
+    {
+      "q": "Où aller si la pluie interrompt la balade ?",
+      "a": "Pour les tableaux, cherchez le musée des beaux-arts au 20 quai Émile-Zola. Pour l’histoire de la Bretagne, visez les Champs Libres, cours des Alliés. Vérifiez les salles ouvertes avant de traverser la ville."
+    },
+    {
+      "q": "Quel jardin choisir pour une courte halte ou une longue marche ?",
+      "a": "À Saint-Georges, les parterres et la façade du palais se découvrent depuis la même allée. Pour marcher davantage, descendez par le parc des Tanneurs vers le canal et les prairies Saint-Martin."
+    },
+    {
+      "q": "Comment revenir du bord de l’eau sans refaire tout le chemin ?",
+      "a": "Partez de la place de Bretagne et suivez le mail François-Mitterrand jusqu’au jardin de la Confluence. Après la rencontre de l’Ille et de la Vilaine, repérez la station Mabilais pour rentrer en métro."
+    }
+  ],
+  "en": [
+    {
+      "q": "What can I see on the way back to the metro?",
+      "a": "Leave by the church and follow Rue Saint-Melaine. Pause at Place Hoche to look up at the decorated upper floors of the townhouses, then carry on to Sainte-Anne station."
+    },
+    {
+      "q": "Where can I compare two buildings without booking a tour?",
+      "a": "Stand in Place de la Mairie facing the recessed curve of City Hall. Turn around to see how the opera house projects into the square. Both façades are visible from the same spot."
+    },
+    {
+      "q": "Should I visit the market or the city gates first?",
+      "a": "On Saturday morning, start at the market halls on Place des Lices while the stalls are open. Continue to the Portes mordelaises and compare the pedestrian arch with the carriage entrance. On other days, start at the gates."
+    },
+    {
+      "q": "Where can I go if it starts raining?",
+      "a": "For paintings, use the fine arts museum at 20 Quai Émile-Zola. For Breton history, head to Les Champs Libres on Cours des Alliés. Check which galleries are open before you cross town."
+    },
+    {
+      "q": "Which garden suits a quick stop and which offers a longer walk?",
+      "a": "At Jardin Saint-Georges you can see the palace façade and flowerbeds from one path. For a longer walk, go downhill through Parc des Tanneurs to the canal and continue into the Saint-Martin meadows."
+    },
+    {
+      "q": "How can I walk along the river without doubling back?",
+      "a": "From Place de Bretagne follow Mail François-Mitterrand to Jardin de la Confluence, where the Ille meets the Vilaine. For the return trip, look for Mabilais metro station instead of retracing the promenade."
+    }
+  ],
+  "zh": [
+    {
+      "q": "赶着回地铁站，沿途还能看什么？",
+      "a": "从教堂一侧出园，沿圣梅兰街走。经过奥什广场时，抬头看老宅窗框和楼层之间的装饰，再沿街前往圣安娜地铁站。"
+    },
+    {
+      "q": "不预约导览，在哪里能同时欣赏两座地标？",
+      "a": "站在市政厅广场中央，先看市政厅向内凹的弧形立面，再转身看向广场凸出的歌剧院。站在同一个位置就能比较两栋建筑的轮廓。"
+    },
+    {
+      "q": "先逛里斯市集还是先看城门？",
+      "a": "周六上午先到里斯广场的市场大厅趁开市逛摊位，再步行去莫尔德莱城门，比较行人门洞和马车门洞的宽度。其他日子可直接从城门开始。"
+    },
+    {
+      "q": "下雨时去哪里看展，怎么避免走错馆址？",
+      "a": "想看绘画，导航到美术馆的 20 Quai Émile-Zola 馆址。想了解布列塔尼历史，去 Cours des Alliés 上的自由天地文化中心。出发前先核对当天开放的展厅。"
+    },
+    {
+      "q": "只想短暂停留或想多走一段，各选哪座花园？",
+      "a": "在圣乔治花园，沿一条园路就能看到花坛和宫殿立面。想走得更远，可从制革工公园下坡到运河，再沿水边前往圣马丁草甸。"
+    },
+    {
+      "q": "想沿河走又不想原路返回，怎么安排？",
+      "a": "从布列塔尼广场沿密特朗林荫道走到汇流花园，看伊勒河汇入维莱讷河。回程可查找 Mabilais 地铁站，不必沿林荫道折返。"
+    }
+  ],
+  "de": [
+    {
+      "q": "Was liegt auf dem Weg zur Metro, wenn die Zeit knapp ist?",
+      "a": "Geh an der Kirche vorbei in die Rue Saint-Melaine. An der Place Hoche lohnt ein Blick auf die verzierten Obergeschosse der Stadtpalais. Weiter geradeaus erreichst du die Station Sainte-Anne."
+    },
+    {
+      "q": "Wo kann ich zwei Bauwerke ohne Führung vergleichen?",
+      "a": "Stell dich auf die Place de la Mairie und betrachte die nach innen geschwungene Rathausfassade. Dreh dich dann um. Der Rundbau der Oper ragt auf der anderen Seite in den Platz hinein."
+    },
+    {
+      "q": "Erst zum Markt oder zum Stadttor?",
+      "a": "Am Samstagvormittag beginnst du bei den Markthallen an der Place des Lices, solange die Stände geöffnet sind. Geh dann zu den Portes mordelaises und vergleiche Fußgängertor und Kutschendurchfahrt. An anderen Tagen kannst du am Tor beginnen."
+    },
+    {
+      "q": "Wohin bei Regen?",
+      "a": "Für Gemälde ist das Kunstmuseum am 20 Quai Émile-Zola die richtige Adresse. Für die Geschichte der Bretagne gehst du zu Les Champs Libres am Cours des Alliés. Prüfe vorab, welche Säle geöffnet sind."
+    },
+    {
+      "q": "Welcher Garten passt für eine kurze Pause und welcher für einen längeren Weg?",
+      "a": "Im Jardin Saint-Georges siehst du vom selben Weg aus die Blumenbeete und die Palastfassade. Für eine längere Runde geh durch den Parc des Tanneurs bergab zum Kanal und weiter zu den Prairies Saint-Martin."
+    },
+    {
+      "q": "Wie komme ich vom Fluss zurück, ohne denselben Weg zu gehen?",
+      "a": "Folge ab der Place de Bretagne dem Mail François-Mitterrand bis zum Jardin de la Confluence. Wo die Ille in die Vilaine mündet, kannst du für die Rückfahrt die Metrostation Mabilais ansteuern."
+    }
+  ],
+  "it": [
+    {
+      "q": "Cosa posso vedere se devo riprendere la metro tra poco?",
+      "a": "Esci dal lato della chiesa e imbocca rue Saint-Melaine. In place Hoche alza lo sguardo verso le decorazioni dei piani superiori dei palazzi prima di proseguire per la stazione Sainte-Anne."
+    },
+    {
+      "q": "Dove posso confrontare due edifici senza prenotare una visita?",
+      "a": "Da place de la Mairie osserva la curva rientrante del municipio. Poi voltati verso la rotonda del teatro dell’opera, che sporge sulla piazza. Vedi entrambe le facciate dallo stesso punto."
+    },
+    {
+      "q": "Conviene iniziare dal mercato o dalle porte della città?",
+      "a": "Il sabato mattina parti dai padiglioni di place des Lices mentre i banchi sono aperti. Prosegui verso le Portes mordelaises per confrontare il passaggio pedonale con quello delle carrozze. Negli altri giorni puoi iniziare dalle porte."
+    },
+    {
+      "q": "Dove vado se comincia a piovere?",
+      "a": "Per i dipinti cerca il museo di belle arti al 20 quai Émile-Zola. Per la storia della Bretagna vai a Les Champs Libres, in cours des Alliés. Verifica prima quali sale sono aperte."
+    },
+    {
+      "q": "Quale giardino scelgo per una sosta breve o per una passeggiata più lunga?",
+      "a": "Al Jardin Saint-Georges vedi le aiuole e la facciata del palazzo dallo stesso vialetto. Per camminare di più scendi dal Parc des Tanneurs verso il canale e continua fino alle Prairies Saint-Martin."
+    },
+    {
+      "q": "Come torno dal fiume senza rifare la stessa strada?",
+      "a": "Da place de Bretagne segui il mail François-Mitterrand fino al Jardin de la Confluence, dove l’Ille confluisce nella Vilaine. Per il ritorno dirigiti verso la stazione della metro Mabilais."
+    }
+  ],
+  "es": [
+    {
+      "q": "¿Qué puedo ver de camino al metro si tengo poco tiempo?",
+      "a": "Sal por el lado de la iglesia y sigue la rue Saint-Melaine. Al pasar por la plaza Hoche, fíjate en la decoración de las plantas altas de las mansiones antes de seguir hasta la estación Sainte-Anne."
+    },
+    {
+      "q": "¿Dónde puedo comparar dos edificios sin reservar una visita?",
+      "a": "Desde la plaza del Ayuntamiento observa la curva hacia dentro de la fachada municipal. Date la vuelta para ver cómo la rotonda de la ópera sobresale hacia la plaza. Puedes comparar ambas fachadas sin moverte."
+    },
+    {
+      "q": "¿Visito primero el mercado o las puertas de la ciudad?",
+      "a": "El sábado por la mañana empieza por los pabellones de la plaza des Lices mientras estén abiertos los puestos. Continúa hasta las Portes mordelaises y compara el arco peatonal con el de los carruajes. Los demás días puedes empezar por las puertas."
+    },
+    {
+      "q": "¿Dónde me refugio si empieza a llover?",
+      "a": "Para ver pintura, busca el Museo de Bellas Artes en el 20 quai Émile-Zola. Para conocer la historia de Bretaña, ve a Les Champs Libres en cours des Alliés. Comprueba antes qué salas están abiertas."
+    },
+    {
+      "q": "¿Qué jardín elijo para una parada breve o para un paseo largo?",
+      "a": "En el Jardin Saint-Georges se ven los parterres y la fachada del palacio desde el mismo sendero. Para caminar más, baja por el Parc des Tanneurs hasta el canal y sigue hacia las Prairies Saint-Martin."
+    },
+    {
+      "q": "¿Cómo vuelvo del río sin repetir el recorrido?",
+      "a": "Desde la plaza de Bretagne sigue el paseo François-Mitterrand hasta el Jardin de la Confluence, donde el Ille desemboca en el Vilaine. Para volver en metro, busca la estación Mabilais."
+    }
+  ]
+}
