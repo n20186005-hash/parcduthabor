@@ -126,11 +126,11 @@ export default function HoursSection() {
         {locale === 'fr' && (
           <p className="mt-6">
             <a
-              href="/fr/horaires"
+              href="https://environnement-sante.metropole.rennes.fr/parcs-et-jardins-de-la-metropole/"
               className="text-sm font-medium hover:underline"
               style={{ color: 'var(--accent)' }}
             >
-              Voir le détail des horaires et périodes →
+              Consulter les horaires de la Ville de Rennes →
             </a>
           </p>
         )}

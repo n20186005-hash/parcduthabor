@@ -90,7 +90,7 @@ export default function ParkWalk({ locale }: { locale: NearbyLocale }) {
         ))}
         <div className="flex flex-wrap gap-4 text-sm">
           {walk.links.map((label, i) => <a key={label} className="underline" href={urls[i]}>{label}</a>)}
-          {locale === 'fr' && <a className="underline" href="/fr/plan">Plan du Thabor</a>}
+          {locale === 'fr' && <a className="underline" href="#map">Carte du Thabor</a>}
         </div>
       </div>
     </section>
