@@ -1,5 +1,5 @@
-import { legalAlternates } from '@/components/legal/LocalizedLegalPage';
-import { setRequestLocale } from 'next-intl/server';
+import { legalMetadata } from '@/components/legal/LocalizedLegalPage';
+import { getTranslations, setRequestLocale } from 'next-intl/server';
 import type { Metadata } from 'next';
 import CookieSettingsClient from './CookieSettingsClient';
 
@@ -9,7 +9,9 @@ export async function generateMetadata({
   params: Promise<{ locale: string }>;
 }): Promise<Metadata> {
   const { locale } = await params;
-  return { alternates: legalAlternates(locale, 'cookie-settings') };
+  const t = await getTranslations({ locale, namespace: 'cookieSettings' });
+  const description = t('description');
+  return legalMetadata(locale, 'cookie-settings', t('title'), description);
 }
 
 export default async function CookiePage({

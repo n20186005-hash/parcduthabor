@@ -1,3 +1,4 @@
+import { heroImageUrl, SITE } from '@/lib/site';
 import { pageAlternates } from '@/lib/alternates';
 import { NextIntlClientProvider } from 'next-intl';
 import de from '@/messages/de.json';
@@ -16,12 +17,22 @@ const sections = {
 } as const;
 type Page = keyof typeof sections;
 
-export function legalAlternates(locale: string, page: Page) {
-  return pageAlternates(locale, `/${page}`);
+export function legalMetadata(locale: string, page: Page, title: string, description: string) {
+  const alternates = pageAlternates(locale, `/${page}`);
+  const images = [heroImageUrl()];
+  return {
+    title, description, alternates,
+    openGraph: { title, description, url: alternates.canonical, siteName: SITE.fullName, images },
+    twitter: { card: 'summary_large_image' as const, title, description, images },
+  };
 }
 
 export function localizedLegalMetadata(locale: Locale, page: Page) {
-  return { title: messages[locale][sections[page].namespace].title, alternates: legalAlternates(locale, page) };
+  const copy = messages[locale][sections[page].namespace];
+  const description = 'sections' in copy
+    ? copy.sections.map(section => section.heading).join(' · ')
+    : copy.description;
+  return legalMetadata(locale, page, copy.title, description);
 }
 
 export function LocalizedLegalPage({ locale, page }: { locale: Locale; page: Page }) {

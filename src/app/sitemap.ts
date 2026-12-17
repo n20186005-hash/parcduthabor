@@ -10,19 +10,22 @@ const legalPages = ['privacy-policy', 'terms-of-service', 'cookie-settings'];
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const entries: MetadataRoute.Sitemap = [];
+  function localized(locale: string, suffix = '') {
+    const { canonical, languages } = pageAlternates(locale, suffix);
+    return { url: canonical, alternates: { languages } };
+  }
 
   // Main locale homepages
   for (const locale of locales) {
-    const url = `${base}/${locale}`;
     entries.push({
-      url,
+      ...localized(locale),
       changeFrequency: 'weekly',
       priority: locale === 'fr' ? 1.0 : 0.9,
     });
     // Legal / secondary pages per locale
     for (const page of legalPages) {
       entries.push({
-        url: `${url}/${page}`,
+        ...localized(locale, `/${page}`),
         changeFrequency: 'monthly',
         priority: 0.2,
       });
@@ -31,8 +34,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   for (const locale of nearbyLocales) {
     for (const slug of topicSlugs) {
-      const { canonical, languages } = pageAlternates(locale, `/${slug}`);
-      entries.push({ url: canonical, alternates: { languages }, changeFrequency: 'monthly', priority: 0.7 });
+      entries.push({ ...localized(locale, `/${slug}`), changeFrequency: 'monthly', priority: 0.7 });
     }
   }
 
@@ -43,12 +45,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ['es', 0.8],
   ] as const) {
     entries.push({
-      url: `${base}/${locale}`,
+      ...localized(locale),
       changeFrequency: 'monthly',
       priority,
     });
     for (const page of legalPages) {
-      entries.push({ url: `${base}/${locale}/${page}`, changeFrequency: 'monthly', priority: 0.2 });
+      entries.push({ ...localized(locale, `/${page}`), changeFrequency: 'monthly', priority: 0.2 });
     }
   }
 

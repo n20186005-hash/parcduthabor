@@ -94,10 +94,10 @@ export const deContent: LandingContent = {
   mapBody: 'Interaktive Karte des Parks und seiner Umgebung im Zentrum von Rennes.',
   guideTitle: 'Plane deinen Rennes-Besuch',
   guideBody:
-    'Im vollständigen Guide findest du die Öffnungszeiten nach Saison, ausführliche Wegbeschreibungen, Rundwege durch den Park, Tipps für Regentage sowie viele Fotos.',
+    'Wähle auf dem Lageplan einen Eingang und einen Weg durch die Gärten. Der Tagesplan verbindet den Thabor mit der Altstadt.',
   guideLinks: [
-    { href: '/fr', label: 'Zum vollständigen Guide (Französisch)' },
-    { href: '/en', label: 'Englischer Reiseführer' },
+    { href: '/de/plan', label: 'Lageplan des Thabor' },
+    { href: '/de/visiter-rennes-1-jour', label: 'Rennes an einem Tag' },
   ],
   topLinkLabel: 'Zum vollständigen Guide',
   footerNote:
@@ -165,10 +165,10 @@ export const itContent: LandingContent = {
   mapBody: 'Mappa interattiva del parco e dei dintorni nel centro di Rennes.',
   guideTitle: 'Organizza la tua visita a Rennes',
   guideBody:
-    'Nella guida completa trovi orari per stagione, indicazioni dettagliate, itinerari a piedi dentro il parco, consigli per i giorni di pioggia e molte foto.',
+    'Scegli sulla mappa un ingresso e un percorso tra i giardini. Per proseguire in città, segui l’itinerario di un giorno tra il Thabor e il centro storico.',
   guideLinks: [
-    { href: '/fr', label: 'Vai alla guida completa (in francese)' },
-    { href: '/en', label: 'Guida in inglese' },
+    { href: '/it/plan', label: 'Mappa del Thabor' },
+    { href: '/it/visiter-rennes-1-jour', label: 'Rennes in un giorno' },
   ],
   topLinkLabel: 'Vai alla guida completa',
   footerNote:
@@ -236,10 +236,10 @@ export const esContent: LandingContent = {
   mapBody: 'Mapa interactivo del parque y sus alrededores en el centro de Rennes.',
   guideTitle: 'Planifica tu visita a Rennes',
   guideBody:
-    'En la guía completa encontrarás horarios por temporada, indicaciones detalladas, recorridos a pie por el parque, ideas para días de lluvia y muchas fotos.',
+    'Elige una entrada y un recorrido por los jardines en el plano. Para seguir por la ciudad, consulta el itinerario de un día por el Thabor y el casco antiguo.',
   guideLinks: [
-    { href: '/fr', label: 'Ir a la guía completa (en francés)' },
-    { href: '/en', label: 'Guía en inglés' },
+    { href: '/es/plan', label: 'Plano del Thabor' },
+    { href: '/es/visiter-rennes-1-jour', label: 'Rennes en un día' },
   ],
   topLinkLabel: 'Ir a la guía completa',
   footerNote:

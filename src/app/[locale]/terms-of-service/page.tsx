@@ -1,5 +1,5 @@
-import { legalAlternates } from '@/components/legal/LocalizedLegalPage';
-import { setRequestLocale } from 'next-intl/server';
+import { legalMetadata } from '@/components/legal/LocalizedLegalPage';
+import { getTranslations, setRequestLocale } from 'next-intl/server';
 import TermsContent from '@/components/legal/TermsContent';
 import type { Metadata } from 'next';
 
@@ -9,7 +9,9 @@ export async function generateMetadata({
   params: Promise<{ locale: string }>;
 }): Promise<Metadata> {
   const { locale } = await params;
-  return { alternates: legalAlternates(locale, 'terms-of-service') };
+  const t = await getTranslations({ locale, namespace: 'terms' });
+  const description = (t.raw('sections') as { heading: string }[]).map(section => section.heading).join(' · ');
+  return legalMetadata(locale, 'terms-of-service', t('title'), description);
 }
 
 export default async function TermsPage({

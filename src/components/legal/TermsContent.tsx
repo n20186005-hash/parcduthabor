@@ -11,7 +11,7 @@ export default function TermsContent() {
   const sections = (messages?.terms?.sections || []) as Array<{ heading: string; content: string }>;
 
   return (
-    <div className="min-h-screen" style={{ background: 'var(--bg-primary)' }}>
+    <div className="min-h-screen [overflow-wrap:anywhere] hyphens-auto" style={{ background: 'var(--bg-primary)' }}>
       <div className="max-w-3xl mx-auto px-4 sm:px-6 py-16 sm:py-24">
         <a
           href={homeHref}
