@@ -202,7 +202,6 @@ export function NearbyArticle({ locale, place }: { locale: NearbyLocale; place: 
             <img src={place.image.url} alt={photo.alt} className="mx-auto max-h-[30rem] max-w-full rounded-2xl object-contain" />
             <figcaption className="mt-2 text-sm">
               <span className="block">{photo.caption}</span>
-              {photo.note && <span>{photo.note}{locale === 'zh' ? '：' : ': '}</span>}
               <a className="underline" href={place.image.source}>{place.image.credit}</a>
               {' · '}<a className="underline" href={place.image.licenseUrl}>{place.image.license}</a>
             </figcaption>
