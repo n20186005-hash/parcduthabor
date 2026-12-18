@@ -1,3 +1,5 @@
+import mobilePhotos from '@/lib/nearby/mobile-photos.json';
+import { mobilePhotoMedia, widePhotoMedia } from '@/lib/photo-media';
 import ResponsivePhoto from '@/components/ResponsivePhoto';
 import photoSizes from '@/lib/photo-sizes.json';
 import { photoText } from '@/lib/nearby/photo-text';
@@ -25,8 +27,8 @@ function GuideFrame({ locale, slug, children }: { locale: NearbyLocale; slug?: s
     <header className="border-b px-4 py-4" style={panel}>
       <div className="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-3">
         <nav className="flex flex-wrap items-center gap-x-5 gap-y-2 text-sm">
-          <Link href={`/${locale}`} className="font-display text-xl font-semibold" style={ink}>{t.home}</Link>
-          {slug && <Link href={nearbyPath(locale)} className="underline" style={accent}>{t.all}</Link>}
+          <Link href={`/${locale}`} prefetch={slug ? false : undefined} className="font-display text-xl font-semibold" style={ink}>{t.home}</Link>
+          {slug && <Link href={nearbyPath(locale)} prefetch={false} className="underline" style={accent}>{t.all}</Link>}
         </nav>
         <ThemeToggle />
       </div>
@@ -161,6 +163,8 @@ export function NearbyArticle({ locale, place }: { locale: NearbyLocale; place: 
   const imageSize = photoSizes.nearby[place.slug as keyof typeof photoSizes.nearby];
   // Use the original display width, capped by the existing 30rem height limit.
   const displayWidth = Math.min(imageSize.width, Math.floor(480 * imageSize.width / imageSize.height));
+  const sizes = `(min-width: 1024px) min(calc(50vw - 48px), ${displayWidth}px), (min-width: 768px) min(calc(100vw - 64px), ${displayWidth}px), min(calc(100vw - 48px), ${displayWidth}px)`;
+  const mobileSrcSet = mobilePhotos[place.slug as keyof typeof mobilePhotos];
   const localName = place.displayNames?.[locale] ?? place.name;
   const map = mapsUrl(destination);
   const route = [
@@ -204,10 +208,15 @@ export function NearbyArticle({ locale, place }: { locale: NearbyLocale; place: 
             </div>
           </div>
           {place.image ? <figure>
+            {mobileSrcSet && <>
+              <link rel="preload" as="image" media={mobilePhotoMedia} imageSrcSet={mobileSrcSet} imageSizes={sizes} fetchPriority="high" />
+              <link rel="preload" as="image" media={widePhotoMedia} imageSrcSet={imageSize.srcSet} imageSizes={sizes} fetchPriority="high" />
+            </>}
             <ResponsivePhoto
               src={place.image.url}
               srcSet={imageSize.srcSet}
-              sizes={`(min-width: 1024px) min(calc(50vw - 48px), ${displayWidth}px), (min-width: 768px) min(calc(100vw - 64px), ${displayWidth}px), min(calc(100vw - 48px), ${displayWidth}px)`}
+              mobileSrcSet={mobileSrcSet}
+              sizes={sizes}
               width={imageSize.width}
               height={imageSize.height}
               style={{ width: displayWidth }}
