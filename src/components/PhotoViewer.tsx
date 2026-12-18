@@ -1,5 +1,6 @@
 'use client';
 
+import ResponsivePhoto from '@/components/ResponsivePhoto';
 import photoSizes from '@/lib/photo-sizes.json';
 import { useEffect, useRef, useState } from 'react';
 import type { NearbyLocale } from '@/lib/nearby/types';
@@ -58,7 +59,8 @@ export function PhotoViewer({ copy, start, closeLightbox }: {
         </svg>
       </button>
 
-      <img
+      <ResponsivePhoto
+        key={currentIndex}
         src={photos[currentIndex]}
         srcSet={photoSizes.gallery[String(currentIndex + 1) as keyof typeof photoSizes.gallery].srcSet}
         sizes="90vw"

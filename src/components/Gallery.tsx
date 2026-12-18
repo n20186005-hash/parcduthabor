@@ -1,5 +1,6 @@
 'use client';
 
+import ResponsivePhoto from '@/components/ResponsivePhoto';
 import photoSizes from '@/lib/photo-sizes.json';
 import GalleryCredit from './GalleryCredit';
 import type { NearbyLocale } from '@/lib/nearby/types';
@@ -54,7 +55,7 @@ export default function Gallery() {
                       openLightbox();
                     }}
                   >
-                    <img
+                    <ResponsivePhoto
                       src={src}
                       srcSet={image.srcSet}
                       sizes={featured

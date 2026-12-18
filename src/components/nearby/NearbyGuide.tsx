@@ -1,3 +1,4 @@
+import ResponsivePhoto from '@/components/ResponsivePhoto';
 import photoSizes from '@/lib/photo-sizes.json';
 import { photoText } from '@/lib/nearby/photo-text';
 import { TopicLinks } from '@/components/TopicRelated';
@@ -203,7 +204,7 @@ export function NearbyArticle({ locale, place }: { locale: NearbyLocale; place: 
             </div>
           </div>
           {place.image ? <figure>
-            <img
+            <ResponsivePhoto
               src={place.image.url}
               srcSet={imageSize.srcSet}
               sizes={`(min-width: 1024px) min(calc(50vw - 48px), ${displayWidth}px), (min-width: 768px) min(calc(100vw - 64px), ${displayWidth}px), min(calc(100vw - 48px), ${displayWidth}px)`}

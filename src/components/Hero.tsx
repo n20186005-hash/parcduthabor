@@ -1,3 +1,4 @@
+import ResponsivePhoto from '@/components/ResponsivePhoto';
 import photoSizes from '@/lib/photo-sizes.json';
 import { useTranslations } from 'next-intl';
 
@@ -9,7 +10,7 @@ export default function Hero() {
     <section className="relative min-h-screen flex items-end pb-16 sm:pb-24 overflow-hidden">
       {/* Background image */}
       <div className="absolute inset-0">
-        <img
+        <ResponsivePhoto
           src="/gallery/parc-du-thabor-6.jpg"
           alt={gallery.raw('altTexts')[5]}
           srcSet={photoSizes.gallery['6'].srcSet}
