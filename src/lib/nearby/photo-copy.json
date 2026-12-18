@@ -1,0 +1,782 @@
+{
+  "saint-melaine": {
+    "fr": {
+      "caption": "Le clocher au-dessus du portail",
+      "alt": "Une tour de pierre à plusieurs étages s’élève au-dessus du portail sculpté."
+    },
+    "en": {
+      "caption": "Bell tower above the entrance",
+      "alt": "A tiered stone tower rises above the carved doorway."
+    },
+    "zh": {
+      "caption": "入口上方的钟楼",
+      "alt": "多层石砌钟楼耸立在雕花门廊上方。"
+    },
+    "de": {
+      "caption": "Glockenturm über dem Portal",
+      "alt": "Über dem verzierten Eingang erhebt sich ein mehrgeschossiger Steinturm."
+    },
+    "it": {
+      "caption": "Il campanile sopra il portale",
+      "alt": "Una torre in pietra a più piani si alza sopra il portale scolpito."
+    },
+    "es": {
+      "caption": "Campanario sobre la portada",
+      "alt": "Una torre de piedra de varios pisos se alza sobre la entrada tallada."
+    }
+  },
+  "jardin-saint-georges": {
+    "fr": {
+      "caption": "Vue depuis les marches du jardin",
+      "alt": "Deux palmiers en pot encadrent l’allée centrale entre les parterres symétriques."
+    },
+    "en": {
+      "caption": "View from the garden steps",
+      "alt": "Two potted palms frame the central path between symmetrical flower beds."
+    },
+    "zh": {
+      "caption": "从花园台阶望向中央步道",
+      "alt": "两盆棕榈树分列两侧，笔直的步道穿过对称花坛。"
+    },
+    "de": {
+      "caption": "Blick von der Gartentreppe",
+      "alt": "Zwei Palmen in Kübeln rahmen den Mittelweg zwischen symmetrischen Beeten."
+    },
+    "it": {
+      "caption": "Vista dalla scalinata del giardino",
+      "alt": "Due palme in vaso incorniciano il viale centrale tra le aiuole simmetriche."
+    },
+    "es": {
+      "caption": "Vista desde la escalinata del jardín",
+      "alt": "Dos palmeras en macetas enmarcan el paseo central entre parterres simétricos."
+    }
+  },
+  "parc-oberthur": {
+    "fr": {
+      "caption": "Le plan d’eau en avril 2007",
+      "alt": "Des arbres se reflètent dans l’eau au bord d’une pelouse en pente."
+    },
+    "en": {
+      "caption": "The pond in April 2007",
+      "alt": "Trees reflect in the water beside a sloping lawn."
+    },
+    "zh": {
+      "caption": "2007 年 4 月的池塘",
+      "alt": "树木倒映在水面上，岸边是缓缓倾斜的草坪。"
+    },
+    "de": {
+      "caption": "Der Teich im April 2007",
+      "alt": "Am Rand einer abfallenden Rasenfläche spiegeln sich Bäume im Wasser."
+    },
+    "it": {
+      "caption": "Il laghetto nell’aprile 2007",
+      "alt": "Gli alberi si specchiano nell’acqua accanto a un prato in pendenza."
+    },
+    "es": {
+      "caption": "El estanque en abril de 2007",
+      "alt": "Los árboles se reflejan en el agua junto a una suave pendiente de césped."
+    }
+  },
+  "parlement-bretagne": {
+    "fr": {
+      "caption": "Le palais vu de la place",
+      "alt": "Un large escalier mène à la façade symétrique sous un haut toit d’ardoise."
+    },
+    "en": {
+      "caption": "The palace from the square",
+      "alt": "Broad steps lead up to a symmetrical façade beneath a steep slate roof."
+    },
+    "zh": {
+      "caption": "从广场看议会宫正面",
+      "alt": "宽阔的台阶通向对称的立面，上方是高耸的深色斜屋顶。"
+    },
+    "de": {
+      "caption": "Blick vom Platz auf den Palast",
+      "alt": "Eine breite Treppe führt zur symmetrischen Fassade unter einem hohen Schieferdach."
+    },
+    "it": {
+      "caption": "Il palazzo visto dalla piazza",
+      "alt": "Una larga scalinata sale alla facciata simmetrica sotto un alto tetto in ardesia."
+    },
+    "es": {
+      "caption": "El palacio visto desde la plaza",
+      "alt": "Una amplia escalinata sube hasta la fachada simétrica bajo un alto tejado de pizarra."
+    }
+  },
+  "piscine-saint-georges": {
+    "fr": {
+      "caption": "Détail de l’entrée de la piscine",
+      "alt": "Un visage sculpté surmonte un arc orné de motifs rouges et dorés."
+    },
+    "en": {
+      "caption": "Pool entrance detail",
+      "alt": "A carved face crowns an arch decorated with red and gold patterns."
+    },
+    "zh": {
+      "caption": "泳池入口装饰局部",
+      "alt": "石雕人面下方的拱门饰有红色和金色图案。"
+    },
+    "de": {
+      "caption": "Detail am Eingang des Schwimmbads",
+      "alt": "Ein steinernes Gesicht krönt den Bogen mit roten und goldenen Mustern."
+    },
+    "it": {
+      "caption": "Particolare dell’ingresso della piscina",
+      "alt": "Un volto scolpito sovrasta un arco con motivi rossi e dorati."
+    },
+    "es": {
+      "caption": "Detalle de la entrada de la piscina",
+      "alt": "Un rostro tallado corona un arco decorado con motivos rojos y dorados."
+    }
+  },
+  "place-hoche": {
+    "fr": {
+      "caption": "Les façades qui bordent la place",
+      "alt": "Une rangée de maisons aux murs clairs et aux balcons en fer longe la place pavée."
+    },
+    "en": {
+      "caption": "Buildings along the square",
+      "alt": "A row of pale façades with iron balconies lines the paved square."
+    },
+    "zh": {
+      "caption": "广场一侧的建筑立面",
+      "alt": "浅色建筑沿铺石广场排开，部分窗前带有铁栏阳台。"
+    },
+    "de": {
+      "caption": "Häuser am Platzrand",
+      "alt": "Helle Fassaden mit eisernen Balkonen säumen den gepflasterten Platz."
+    },
+    "it": {
+      "caption": "Le facciate lungo la piazza",
+      "alt": "Una fila di edifici chiari con balconi in ferro costeggia la piazza lastricata."
+    },
+    "es": {
+      "caption": "Fachadas al borde de la plaza",
+      "alt": "Una hilera de edificios claros con balcones de hierro bordea la plaza pavimentada."
+    }
+  },
+  "saint-germain": {
+    "fr": {
+      "caption": "La façade occidentale",
+      "alt": "Une grande verrière occupe le mur entre les contreforts au-dessus des deux portes."
+    },
+    "en": {
+      "caption": "West front of the church",
+      "alt": "A tall window fills the space between stone buttresses above two doorways."
+    },
+    "zh": {
+      "caption": "教堂西立面",
+      "alt": "两扇门上方的高窗嵌在两侧的石砌扶壁之间。"
+    },
+    "de": {
+      "caption": "Westfassade der Kirche",
+      "alt": "Ein hohes Fenster füllt den Raum zwischen den Strebepfeilern über zwei Türen."
+    },
+    "it": {
+      "caption": "La facciata occidentale",
+      "alt": "Un’alta vetrata si apre tra i contrafforti in pietra sopra due porte."
+    },
+    "es": {
+      "caption": "Fachada occidental de la iglesia",
+      "alt": "Un gran ventanal ocupa el espacio entre los contrafuertes sobre dos puertas."
+    }
+  },
+  "place-sainte-anne": {
+    "fr": {
+      "caption": "Panorama de la place en mars 2022",
+      "alt": "Les étals des bouquinistes s’alignent devant l’église Saint-Aubin, avec le carrousel à gauche."
+    },
+    "en": {
+      "caption": "Panorama of the square in March 2022",
+      "alt": "Second-hand book stalls stand in front of Saint-Aubin church, with a carousel on the left."
+    },
+    "zh": {
+      "caption": "2022 年 3 月的广场全景",
+      "alt": "旧书摊摆在圣奥班教堂前，左侧可见旋转木马。"
+    },
+    "de": {
+      "caption": "Panorama des Platzes im März 2022",
+      "alt": "Vor der Kirche Saint-Aubin stehen Bücherstände, links ist ein Karussell zu sehen."
+    },
+    "it": {
+      "caption": "Panorama della piazza nel marzo 2022",
+      "alt": "Le bancarelle di libri usati si trovano davanti alla chiesa di Saint-Aubin, con la giostra a sinistra."
+    },
+    "es": {
+      "caption": "Panorámica de la plaza en marzo de 2022",
+      "alt": "Puestos de libros usados frente a la iglesia de Saint-Aubin y un carrusel a la izquierda."
+    }
+  },
+  "couvent-jacobins": {
+    "fr": {
+      "caption": "Le cloître de l’ancien couvent",
+      "alt": "Une galerie d’arcades longe la cour sous les toits d’ardoise."
+    },
+    "en": {
+      "caption": "Cloister of the former convent",
+      "alt": "A row of stone arches runs along the courtyard beneath slate roofs."
+    },
+    "zh": {
+      "caption": "修道院旧址的回廊",
+      "alt": "深色斜屋顶下，连续的石拱沿庭院一侧延伸。"
+    },
+    "de": {
+      "caption": "Kreuzgang des ehemaligen Klosters",
+      "alt": "Unter Schieferdächern verläuft eine Reihe von Steinbögen am Innenhof."
+    },
+    "it": {
+      "caption": "Il chiostro dell’antico convento",
+      "alt": "Una fila di archi in pietra costeggia il cortile sotto i tetti in ardesia."
+    },
+    "es": {
+      "caption": "Claustro del antiguo convento",
+      "alt": "Una galería de arcos de piedra recorre el patio bajo los tejados de pizarra."
+    }
+  },
+  "opera": {
+    "fr": {
+      "caption": "Illuminations de Noël de décembre 2018",
+      "alt": "Des guirlandes dorées descendent entre les fenêtres de la façade arrondie de l’opéra."
+    },
+    "en": {
+      "caption": "Christmas lights in December 2018",
+      "alt": "Golden lights hang between the windows on the curved front of the opera house."
+    },
+    "zh": {
+      "caption": "2018 年 12 月的圣诞灯饰",
+      "alt": "金色灯串垂挂在歌剧院弧形立面的窗户之间。"
+    },
+    "de": {
+      "caption": "Weihnachtsbeleuchtung im Dezember 2018",
+      "alt": "Goldene Lichterketten hängen zwischen den Fenstern der geschwungenen Opernfassade."
+    },
+    "it": {
+      "caption": "Luci natalizie del dicembre 2018",
+      "alt": "Fili di luci dorate scendono tra le finestre della facciata curva del teatro."
+    },
+    "es": {
+      "caption": "Iluminación navideña de diciembre de 2018",
+      "alt": "Guirnaldas doradas cuelgan entre las ventanas de la fachada curva de la ópera."
+    }
+  },
+  "hotel-de-ville": {
+    "fr": {
+      "caption": "La tour de l’horloge vue de la place",
+      "alt": "Les deux ailes incurvées de l’hôtel de ville se rejoignent au pied de la tour centrale."
+    },
+    "en": {
+      "caption": "Clock tower seen from the square",
+      "alt": "The two curved wings of City Hall meet at the foot of the central tower."
+    },
+    "zh": {
+      "caption": "从广场仰望市政厅钟楼",
+      "alt": "市政厅两侧的弧形楼翼在中央钟楼下方相接。"
+    },
+    "de": {
+      "caption": "Uhrturm vom Platz aus gesehen",
+      "alt": "Die beiden geschwungenen Rathausflügel treffen am Fuß des mittleren Turms aufeinander."
+    },
+    "it": {
+      "caption": "La torre dell’orologio vista dalla piazza",
+      "alt": "Le due ali curve del municipio si uniscono ai piedi della torre centrale."
+    },
+    "es": {
+      "caption": "Torre del reloj vista desde la plaza",
+      "alt": "Las dos alas curvas del ayuntamiento se unen al pie de la torre central."
+    }
+  },
+  "champ-jacquet": {
+    "fr": {
+      "caption": "Les maisons à pans de bois",
+      "alt": "Des poutres sombres dessinent des losanges et des croix sur les façades derrière la statue."
+    },
+    "en": {
+      "caption": "Timber-framed houses",
+      "alt": "Dark beams form diamonds and crosses on the façades behind the statue."
+    },
+    "zh": {
+      "caption": "雕像后方的木筋屋",
+      "alt": "深色木梁在一排房屋的外墙上交织成菱形和十字图案。"
+    },
+    "de": {
+      "caption": "Fachwerkhäuser am Platz",
+      "alt": "Dunkle Balken bilden Rauten und Kreuze an den Fassaden hinter der Statue."
+    },
+    "it": {
+      "caption": "Case a graticcio",
+      "alt": "Travi scure formano rombi e croci sulle facciate dietro la statua."
+    },
+    "es": {
+      "caption": "Casas con entramado de madera",
+      "alt": "Las vigas oscuras forman rombos y cruces en las fachadas detrás de la estatua."
+    }
+  },
+  "place-republique": {
+    "fr": {
+      "caption": "Terrasse et arbres en bacs",
+      "alt": "Une allée pavée sépare les parasols d’une terrasse et une rangée d’arbres taillés en boule."
+    },
+    "en": {
+      "caption": "Café terrace and trees in planters",
+      "alt": "A paved walkway separates café umbrellas from a row of trees trimmed into spheres."
+    },
+    "zh": {
+      "caption": "广场上的露天座位与盆栽树",
+      "alt": "步道一边是遮阳伞下的桌椅，另一边是一排树冠修成球形的树木。"
+    },
+    "de": {
+      "caption": "Terrasse und Bäume in Kübeln",
+      "alt": "Ein gepflasterter Weg trennt die Sonnenschirme einer Terrasse von kugelförmig geschnittenen Bäumen."
+    },
+    "it": {
+      "caption": "Terrazza e alberi in vaso",
+      "alt": "Un passaggio lastricato separa gli ombrelloni di un locale da una fila di alberi potati a sfera."
+    },
+    "es": {
+      "caption": "Terraza y árboles en maceteros",
+      "alt": "Un paseo pavimentado separa las sombrillas de una terraza de una hilera de árboles con copas redondeadas."
+    }
+  },
+  "musee-beaux-arts": {
+    "fr": {
+      "caption": "Le musée du quai Émile-Zola",
+      "alt": "La longue façade de l’ancien palais universitaire donne sur la Vilaine."
+    },
+    "en": {
+      "caption": "Museum on Quai Émile-Zola",
+      "alt": "The long façade of the former university building faces the Vilaine."
+    },
+    "zh": {
+      "caption": "埃米尔·左拉河岸馆",
+      "alt": "原大学大楼的长排窗户面向维莱讷河。"
+    },
+    "de": {
+      "caption": "Museum am Quai Émile-Zola",
+      "alt": "Die lange Fensterfront des ehemaligen Universitätsgebäudes zeigt zur Vilaine."
+    },
+    "it": {
+      "caption": "Il museo sul quai Émile-Zola",
+      "alt": "La lunga facciata dell’ex edificio universitario si affaccia sulla Vilaine."
+    },
+    "es": {
+      "caption": "El museo del quai Émile-Zola",
+      "alt": "La larga fachada del antiguo edificio universitario da al río Vilaine."
+    }
+  },
+  "champs-libres": {
+    "fr": {
+      "caption": "Panneau « Wikipédia dans Rennes » en 2011",
+      "alt": "Une personne lit un panneau devant la façade de pierre et la coupole des Champs Libres."
+    },
+    "en": {
+      "caption": "Wikipédia dans Rennes display in 2011",
+      "alt": "A visitor reads a panel in front of the stone façade and dome of Les Champs Libres."
+    },
+    "zh": {
+      "caption": "2011 年的“维基百科在雷恩”展板",
+      "alt": "一位访客在自由天地文化中心的石墙与穹顶前阅读展板。"
+    },
+    "de": {
+      "caption": "Infotafel zu „Wikipédia dans Rennes“ im Jahr 2011",
+      "alt": "Eine Person liest eine Tafel vor der Steinfassade und der Kuppel von Les Champs Libres."
+    },
+    "it": {
+      "caption": "Pannello di «Wikipédia dans Rennes» nel 2011",
+      "alt": "Una persona legge un pannello davanti alla facciata in pietra e alla cupola di Les Champs Libres."
+    },
+    "es": {
+      "caption": "Panel de «Wikipédia dans Rennes» en 2011",
+      "alt": "Una persona lee un panel frente a la fachada de piedra y la cúpula de Les Champs Libres."
+    }
+  },
+  "marche-des-lices": {
+    "fr": {
+      "caption": "Une halle de la place des Lices en 2008",
+      "alt": "Des motifs de brique en losange couvrent les murs de la halle sous une charpente métallique."
+    },
+    "en": {
+      "caption": "Market hall on Place des Lices in 2008",
+      "alt": "Diamond patterns in brick line the walls beneath the metal roof structure."
+    },
+    "zh": {
+      "caption": "2008 年的里斯广场市场大厅",
+      "alt": "金属屋架下，大厅外墙的砖块拼成连续的菱形图案。"
+    },
+    "de": {
+      "caption": "Markthalle an der Place des Lices im Jahr 2008",
+      "alt": "Unter der stählernen Dachkonstruktion bilden Ziegel ein Rautenmuster an den Wänden."
+    },
+    "it": {
+      "caption": "Una delle halles di place des Lices nel 2008",
+      "alt": "Sotto la struttura metallica del tetto, i mattoni formano motivi a rombi sui muri del mercato."
+    },
+    "es": {
+      "caption": "Pabellón del mercado de la plaza des Lices en 2008",
+      "alt": "Bajo la estructura metálica de la cubierta, los ladrillos dibujan rombos en los muros."
+    }
+  },
+  "portes-mordelaises": {
+    "fr": {
+      "caption": "Les tours de la porte en 2012",
+      "alt": "Deux grosses tours rondes encadrent un passage voûté dans la muraille."
+    },
+    "en": {
+      "caption": "Gate towers in 2012",
+      "alt": "Two massive round towers flank an arched passage through the stone wall."
+    },
+    "zh": {
+      "caption": "2012 年的城门双塔",
+      "alt": "两座粗壮的圆塔分列石墙拱门两侧。"
+    },
+    "de": {
+      "caption": "Die Tortürme im Jahr 2012",
+      "alt": "Zwei mächtige Rundtürme flankieren den gewölbten Durchgang in der Stadtmauer."
+    },
+    "it": {
+      "caption": "Le torri della porta nel 2012",
+      "alt": "Due massicce torri circolari affiancano un passaggio ad arco nelle mura."
+    },
+    "es": {
+      "caption": "Las torres de la puerta en 2012",
+      "alt": "Dos grandes torres redondas flanquean un paso abovedado en la muralla."
+    }
+  },
+  "cathedrale-saint-pierre": {
+    "fr": {
+      "caption": "Détail de la façade occidentale",
+      "alt": "Des colonnes et de petites fenêtres entourent la grande baie cintrée de la cathédrale."
+    },
+    "en": {
+      "caption": "Detail of the west front",
+      "alt": "Columns and smaller windows frame the cathedral’s large arched window."
+    },
+    "zh": {
+      "caption": "主教座堂西立面局部",
+      "alt": "高大的拱窗两侧排列着石柱和较小的窗户。"
+    },
+    "de": {
+      "caption": "Detail der Westfassade",
+      "alt": "Säulen und kleinere Fenster rahmen das große Rundbogenfenster der Kathedrale."
+    },
+    "it": {
+      "caption": "Particolare della facciata occidentale",
+      "alt": "Colonne e finestre più piccole incorniciano il grande finestrone ad arco della cattedrale."
+    },
+    "es": {
+      "caption": "Detalle de la fachada occidental",
+      "alt": "Columnas y ventanas menores enmarcan el gran ventanal de arco de la catedral."
+    }
+  },
+  "saint-sauveur": {
+    "fr": {
+      "caption": "Le fronton et le clocher",
+      "alt": "Une fenêtre cintrée s’ouvre sous le fronton triangulaire, à gauche du clocher."
+    },
+    "en": {
+      "caption": "Pediment and bell tower",
+      "alt": "An arched window sits below the triangular pediment to the left of the bell tower."
+    },
+    "zh": {
+      "caption": "圣殿山花与钟楼",
+      "alt": "钟楼左侧的三角形山花下方开有一扇拱窗。"
+    },
+    "de": {
+      "caption": "Giebel und Glockenturm",
+      "alt": "Links vom Glockenturm liegt ein Rundbogenfenster unter dem Dreiecksgiebel."
+    },
+    "it": {
+      "caption": "Frontone e campanile",
+      "alt": "Una finestra ad arco si apre sotto il frontone triangolare a sinistra del campanile."
+    },
+    "es": {
+      "caption": "Frontón y campanario",
+      "alt": "Una ventana de arco se abre bajo el frontón triangular a la izquierda del campanario."
+    }
+  },
+  "chapelle-saint-yves": {
+    "fr": {
+      "caption": "Dais sculpté du contrefort nord-est",
+      "alt": "Vue en contre-plongée des petits arcs et des reliefs de pierre au-dessus d’une niche de la chapelle."
+    },
+    "en": {
+      "caption": "Carved canopy on the northeast buttress",
+      "alt": "Looking up at small arches and stone carvings above a niche in the chapel wall."
+    },
+    "zh": {
+      "caption": "礼拜堂东北角扶壁上的石雕华盖",
+      "alt": "从下方仰看壁龛上方的小拱和凸起的石雕纹饰。"
+    },
+    "de": {
+      "caption": "Steinbaldachin am nordöstlichen Strebepfeiler",
+      "alt": "Blick von unten auf kleine Bögen und Steinreliefs über einer Nische der Kapelle."
+    },
+    "it": {
+      "caption": "Baldacchino scolpito sul contrafforte nord-est",
+      "alt": "Vista dal basso degli archetti e dei rilievi in pietra sopra una nicchia della cappella."
+    },
+    "es": {
+      "caption": "Dosel tallado del contrafuerte noreste",
+      "alt": "Vista desde abajo de los arcos y relieves de piedra sobre una hornacina de la capilla."
+    }
+  },
+  "eglise-toussaints": {
+    "fr": {
+      "caption": "La façade à deux clochetons",
+      "alt": "Deux petites tours coiffées de dômes dominent la façade de pierre et le portail central."
+    },
+    "en": {
+      "caption": "Church front with twin turrets",
+      "alt": "Two small domed towers rise above the stone façade and central doorway."
+    },
+    "zh": {
+      "caption": "教堂正面的两座小塔",
+      "alt": "两座穹顶小塔立在石砌立面上方，下方中央是高大的门洞。"
+    },
+    "de": {
+      "caption": "Kirchenfront mit zwei Türmchen",
+      "alt": "Zwei kleine Kuppeltürme erheben sich über der Steinfassade und dem mittleren Portal."
+    },
+    "it": {
+      "caption": "La facciata con due torrette",
+      "alt": "Due torrette sormontate da cupole si alzano sopra la facciata in pietra e il portale centrale."
+    },
+    "es": {
+      "caption": "Fachada con dos torrecillas",
+      "alt": "Dos pequeñas torres con cúpulas se alzan sobre la fachada de piedra y la entrada central."
+    }
+  },
+  "la-criee": {
+    "fr": {
+      "caption": "Le bâtiment de La Criée vu de la rue",
+      "alt": "Deux grandes ouvertures cintrées marquent l’angle du bâtiment en brique qui abrite le centre d’art."
+    },
+    "en": {
+      "caption": "La Criée seen from the street",
+      "alt": "Two tall arches mark the corner of the brick building that houses the art centre."
+    },
+    "zh": {
+      "caption": "从街边看拉克里耶艺术中心所在建筑",
+      "alt": "砖砌建筑的转角两侧各有一个高大的拱形开口。"
+    },
+    "de": {
+      "caption": "La Criée von der Straße aus",
+      "alt": "Zwei hohe Rundbögen prägen die Ecke des Backsteingebäudes, in dem das Kunstzentrum liegt."
+    },
+    "it": {
+      "caption": "La Criée vista dalla strada",
+      "alt": "Due grandi archi segnano l’angolo dell’edificio in mattoni che ospita il centro d’arte."
+    },
+    "es": {
+      "caption": "La Criée vista desde la calle",
+      "alt": "Dos grandes arcos destacan en la esquina del edificio de ladrillo que alberga el centro de arte."
+    }
+  },
+  "parcheminerie": {
+    "fr": {
+      "caption": "Le théâtre qui borde la place",
+      "alt": "L’entrée du théâtre de la Parcheminerie se trouve à gauche de la façade en pierre et brique."
+    },
+    "en": {
+      "caption": "The theatre on the square",
+      "alt": "The entrance to Théâtre de la Parcheminerie sits on the left side of a stone and brick façade."
+    },
+    "zh": {
+      "caption": "羊皮纸广场旁的剧院",
+      "alt": "剧院入口位于砖石立面左侧，上方可见一排窄窗。"
+    },
+    "de": {
+      "caption": "Theater am Platz",
+      "alt": "Der Eingang des Théâtre de la Parcheminerie liegt links in der Fassade aus Naturstein und Ziegeln."
+    },
+    "it": {
+      "caption": "Il teatro sulla piazza",
+      "alt": "L’ingresso del Théâtre de la Parcheminerie si apre a sinistra sulla facciata in pietra e mattoni."
+    },
+    "es": {
+      "caption": "El teatro de la plaza",
+      "alt": "La entrada del Théâtre de la Parcheminerie está a la izquierda de la fachada de piedra y ladrillo."
+    }
+  },
+  "prairies-saint-martin": {
+    "fr": {
+      "caption": "Crue de l’Ille du 26 janvier 2025",
+      "alt": "L’eau recouvre une partie de la promenade près du canal Saint-Martin, laissant dépasser des blocs rectangulaires."
+    },
+    "en": {
+      "caption": "Flooding along the Ille on 26 January 2025",
+      "alt": "Water covers part of the promenade beside Canal Saint-Martin, with rectangular blocks projecting above the surface."
+    },
+    "zh": {
+      "caption": "2025 年 1 月 26 日伊勒河涨水时的景象",
+      "alt": "圣马丁运河旁的部分步道被水淹没，水面上露出几块长方形物体。"
+    },
+    "de": {
+      "caption": "Hochwasser der Ille am 26. Januar 2025",
+      "alt": "Wasser bedeckt einen Teil der Promenade am Canal Saint-Martin, aus dem längliche Blöcke herausragen."
+    },
+    "it": {
+      "caption": "Piena dell’Ille del 26 gennaio 2025",
+      "alt": "L’acqua copre parte della passeggiata lungo il Canal Saint-Martin e lascia emergere alcuni blocchi rettangolari."
+    },
+    "es": {
+      "caption": "Crecida del Ille del 26 de enero de 2025",
+      "alt": "El agua cubre parte del paseo junto al canal Saint-Martin y sobresalen varios bloques rectangulares."
+    }
+  },
+  "parc-tanneurs": {
+    "fr": {
+      "caption": "La villa sur la pente boisée",
+      "alt": "Une façade claire aux fenêtres cintrées apparaît entre les arbres au-dessus de la pelouse."
+    },
+    "en": {
+      "caption": "Villa on the wooded slope",
+      "alt": "A pale building with arched windows stands among trees above a sloping lawn."
+    },
+    "zh": {
+      "caption": "林间坡地上的别墅",
+      "alt": "树木之间露出浅色建筑和拱窗，前方是一片倾斜的草坪。"
+    },
+    "de": {
+      "caption": "Villa am bewaldeten Hang",
+      "alt": "Zwischen den Bäumen über dem Rasen ist eine helle Fassade mit Bogenfenstern zu sehen."
+    },
+    "it": {
+      "caption": "Villa sul pendio alberato",
+      "alt": "Una facciata chiara con finestre ad arco si intravede tra gli alberi sopra il prato."
+    },
+    "es": {
+      "caption": "Villa en la ladera arbolada",
+      "alt": "Una fachada clara con ventanas de arco asoma entre los árboles por encima del césped."
+    }
+  },
+  "parc-maurepas": {
+    "fr": {
+      "caption": "Le panneau du parc",
+      "alt": "Un panneau gris fixé à un poteau porte les mots « Parc de Maurepas » et « Lieu-dit »."
+    },
+    "en": {
+      "caption": "Park name sign",
+      "alt": "A grey sign on a post reads “Parc de Maurepas” and “Lieu-dit”."
+    },
+    "zh": {
+      "caption": "公园名称标牌",
+      "alt": "灰色标牌上写着“Parc de Maurepas”和“Lieu-dit”。"
+    },
+    "de": {
+      "caption": "Namensschild des Parks",
+      "alt": "Auf einem grauen Schild am Pfosten stehen „Parc de Maurepas“ und „Lieu-dit“."
+    },
+    "it": {
+      "caption": "Cartello con il nome del parco",
+      "alt": "Su un cartello grigio fissato a un palo si leggono «Parc de Maurepas» e «Lieu-dit»."
+    },
+    "es": {
+      "caption": "Rótulo del parque",
+      "alt": "Un cartel gris sujeto a un poste lleva las palabras «Parc de Maurepas» y «Lieu-dit»."
+    }
+  },
+  "parc-gayeulles": {
+    "fr": {
+      "caption": "Les roseaux au bord de l’étang",
+      "alt": "Des roseaux dorés bordent l’eau devant une rangée d’arbres sans feuilles."
+    },
+    "en": {
+      "caption": "Reeds along the pond",
+      "alt": "Golden reeds fringe the water with a line of leafless trees on the opposite bank."
+    },
+    "zh": {
+      "caption": "池塘边的芦苇",
+      "alt": "金黄色的芦苇沿水边生长，对岸是一排落叶后的树木。"
+    },
+    "de": {
+      "caption": "Schilf am Teich",
+      "alt": "Goldgelbes Schilf säumt das Wasser, am anderen Ufer stehen kahle Bäume."
+    },
+    "it": {
+      "caption": "Canne lungo lo stagno",
+      "alt": "Canne dorate costeggiano l’acqua e sulla riva opposta si vedono alberi spogli."
+    },
+    "es": {
+      "caption": "Cañas junto al estanque",
+      "alt": "Cañas doradas bordean el agua y al otro lado se alinean árboles sin hojas."
+    }
+  },
+  "plages-de-baud": {
+    "fr": {
+      "caption": "La rive de la Vilaine à Baud",
+      "alt": "La berge gazonnée suit la courbe de l’eau devant des arbres et des immeubles."
+    },
+    "en": {
+      "caption": "Vilaine riverbank at Baud",
+      "alt": "A grassy bank curves along the water in front of trees and apartment buildings."
+    },
+    "zh": {
+      "caption": "博德片区的维莱讷河岸",
+      "alt": "草地沿弯曲的水岸延伸，后方可见树木和住宅楼。"
+    },
+    "de": {
+      "caption": "Ufer der Vilaine in Baud",
+      "alt": "Ein grasbewachsenes Ufer folgt der Biegung des Wassers vor Bäumen und Wohnhäusern."
+    },
+    "it": {
+      "caption": "La riva della Vilaine a Baud",
+      "alt": "La sponda erbosa segue la curva dell’acqua davanti ad alberi e palazzi."
+    },
+    "es": {
+      "caption": "Orilla del Vilaine en Baud",
+      "alt": "La orilla cubierta de hierba sigue la curva del agua frente a árboles y edificios de viviendas."
+    }
+  },
+  "jardin-confluence": {
+    "fr": {
+      "caption": "Festival Big Love en juin 2017",
+      "alt": "Une foule se rassemble au bord de l’eau près d’un bateau amarré au jardin de la Confluence."
+    },
+    "en": {
+      "caption": "Big Love festival in June 2017",
+      "alt": "A crowd gathers beside the water near a boat moored at Jardin de la Confluence."
+    },
+    "zh": {
+      "caption": "2017 年 6 月的 Big Love 活动",
+      "alt": "人群聚集在汇流花园的水岸边，旁边停着一艘船。"
+    },
+    "de": {
+      "caption": "Big Love Festival im Juni 2017",
+      "alt": "Am Ufer des Jardin de la Confluence versammeln sich Menschen neben einem festgemachten Boot."
+    },
+    "it": {
+      "caption": "Festival Big Love nel giugno 2017",
+      "alt": "Una folla si raduna in riva all’acqua accanto a una barca ormeggiata al Jardin de la Confluence."
+    },
+    "es": {
+      "caption": "Festival Big Love en junio de 2017",
+      "alt": "Una multitud se reúne junto al agua cerca de un barco amarrado en el Jardin de la Confluence."
+    }
+  },
+  "mail-francois-mitterrand": {
+    "fr": {
+      "caption": "La plaque du mail",
+      "alt": "La plaque grise indique « Mail François Mitterrand » et les dates 1916–1996."
+    },
+    "en": {
+      "caption": "Street name plaque",
+      "alt": "A grey plaque reads “Mail François Mitterrand” with the dates 1916–1996."
+    },
+    "zh": {
+      "caption": "林荫道名称牌",
+      "alt": "灰色路牌上写着“Mail François Mitterrand”和“1916–1996”。"
+    },
+    "de": {
+      "caption": "Straßenschild der Promenade",
+      "alt": "Auf der grauen Tafel stehen „Mail François Mitterrand“ und die Jahreszahlen 1916–1996."
+    },
+    "it": {
+      "caption": "Targa del viale",
+      "alt": "La targa grigia riporta «Mail François Mitterrand» e le date 1916–1996."
+    },
+    "es": {
+      "caption": "Placa del paseo",
+      "alt": "En la placa gris se lee «Mail François Mitterrand» y las fechas 1916–1996."
+    }
+  }
+}

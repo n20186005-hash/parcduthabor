@@ -1,3 +1,4 @@
+import { photoText } from './photo-text';
 import { pageAlternates } from '@/lib/alternates';
 import { chineseNames } from './names';
 import { nearbyLocales, type NearbyLocale, type Place, type PlaceCopy } from './types';
@@ -40,15 +41,16 @@ export function nearbyMetadata(locale: NearbyLocale, place?: Place) {
   const copy = nearbyUI[locale];
   const title = place ? `${place.displayNames?.[locale] ?? place.name} · ${copy.summary}` : `${copy.heading} · Rennes`;
   const description = place ? place.copy[locale].history.split(/(?<=[。.!?])\s+/)[0] : copy.intro;
+  const images = place?.image ? [{ url: place.image.url, alt: photoText(place, locale).alt }] : undefined;
   const canonical = `${SITE.baseUrl}${nearbyPath(locale, place?.slug)}`;
   return {
     title, description,
     alternates: { canonical, languages: nearbyAlternates(place?.slug) },
     openGraph: { title, description, url: canonical, type: 'website' as const,
-      ...(place?.image ? { images: [{ url: place.image.url, alt: place.name }] } : {}),
+      ...(images && { images }),
     },
     twitter: { card: place?.image ? 'summary_large_image' as const : 'summary' as const, title, description,
-      ...(place?.image ? { images: [place.image.url] } : {}),
+      ...(images && { images }),
     },
   };
 }

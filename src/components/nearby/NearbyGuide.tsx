@@ -1,3 +1,4 @@
+import { photoText } from '@/lib/nearby/photo-text';
 import { TopicLinks } from '@/components/TopicRelated';
 import indexFaq from '@/lib/nearby/index-faq.json';
 import JsonLd from '@/components/JsonLd';
@@ -154,6 +155,7 @@ export function NearbyArticle({ locale, place }: { locale: NearbyLocale; place: 
   const labels = (key: keyof typeof guideLabels) => guideLabels[key][locale];
   const info = visitorDetails(place, locale, t[place.access]);
   const related = getRelatedPlaces(place);
+  const photo = photoText(place, locale);
   const localName = place.displayNames?.[locale] ?? place.name;
   const map = mapsUrl(destination);
   const route = [
@@ -197,8 +199,10 @@ export function NearbyArticle({ locale, place }: { locale: NearbyLocale; place: 
             </div>
           </div>
           {place.image ? <figure>
-            <img src={place.image.url} alt={localName} className="mx-auto max-h-[30rem] max-w-full rounded-2xl object-contain" />
+            <img src={place.image.url} alt={photo.alt} className="mx-auto max-h-[30rem] max-w-full rounded-2xl object-contain" />
             <figcaption className="mt-2 text-sm">
+              <span className="block">{photo.caption}</span>
+              {photo.note && <span>{photo.note}{locale === 'zh' ? '：' : ': '}</span>}
               <a className="underline" href={place.image.source}>{place.image.credit}</a>
               {' · '}<a className="underline" href={place.image.licenseUrl}>{place.image.license}</a>
             </figcaption>
