@@ -213,6 +213,7 @@ export function NearbyArticle({ locale, place }: { locale: NearbyLocale; place: 
               style={{ width: displayWidth }}
               alt={photo.alt}
               decoding="async"
+              fetchPriority="high"
               className="mx-auto h-auto max-h-[30rem] max-w-full rounded-2xl object-contain"
             />
             <figcaption className="mt-2 text-sm">

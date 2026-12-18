@@ -95,27 +95,27 @@
     "jardin-saint-georges": {
       "width": 960,
       "height": 640,
-      "srcSet": "/photo-size/nearby/jardin-saint-georges-384.webp 384w, /photo-size/nearby/jardin-saint-georges-768.webp 768w"
+      "srcSet": "/photo-size/nearby/jardin-saint-georges-384.webp 384w, /photo-size/nearby/jardin-saint-georges-704.webp 704w, /photo-size/nearby/jardin-saint-georges-768.webp 768w"
     },
     "parc-oberthur": {
       "width": 960,
       "height": 720,
-      "srcSet": "/photo-size/nearby/parc-oberthur-384.webp 384w, /photo-size/nearby/parc-oberthur-768.webp 768w"
+      "srcSet": "/photo-size/nearby/parc-oberthur-384.webp 384w, /photo-size/nearby/parc-oberthur-704.webp 704w, /photo-size/nearby/parc-oberthur-768.webp 768w"
     },
     "parlement-bretagne": {
       "width": 960,
       "height": 540,
-      "srcSet": "/photo-size/nearby/parlement-bretagne-384.webp 384w, /photo-size/nearby/parlement-bretagne-768.webp 768w"
+      "srcSet": "/photo-size/nearby/parlement-bretagne-384.webp 384w, /photo-size/nearby/parlement-bretagne-704.webp 704w, /photo-size/nearby/parlement-bretagne-768.webp 768w"
     },
     "piscine-saint-georges": {
       "width": 960,
       "height": 641,
-      "srcSet": "/photo-size/nearby/piscine-saint-georges-384.webp 384w, /photo-size/nearby/piscine-saint-georges-768.webp 768w"
+      "srcSet": "/photo-size/nearby/piscine-saint-georges-384.webp 384w, /photo-size/nearby/piscine-saint-georges-704.webp 704w, /photo-size/nearby/piscine-saint-georges-768.webp 768w"
     },
     "place-hoche": {
       "width": 960,
       "height": 640,
-      "srcSet": "/photo-size/nearby/place-hoche-384.webp 384w, /photo-size/nearby/place-hoche-768.webp 768w"
+      "srcSet": "/photo-size/nearby/place-hoche-384.webp 384w, /photo-size/nearby/place-hoche-704.webp 704w, /photo-size/nearby/place-hoche-768.webp 768w"
     },
     "saint-germain": {
       "width": 447,
@@ -125,117 +125,117 @@
     "place-sainte-anne": {
       "width": 960,
       "height": 160,
-      "srcSet": "/photo-size/nearby/place-sainte-anne-384.webp 384w, /photo-size/nearby/place-sainte-anne-768.webp 768w"
+      "srcSet": "/photo-size/nearby/place-sainte-anne-384.webp 384w, /photo-size/nearby/place-sainte-anne-704.webp 704w, /photo-size/nearby/place-sainte-anne-768.webp 768w"
     },
     "couvent-jacobins": {
       "width": 960,
       "height": 720,
-      "srcSet": "/photo-size/nearby/couvent-jacobins-384.webp 384w, /photo-size/nearby/couvent-jacobins-768.webp 768w"
+      "srcSet": "/photo-size/nearby/couvent-jacobins-384.webp 384w, /photo-size/nearby/couvent-jacobins-704.webp 704w, /photo-size/nearby/couvent-jacobins-768.webp 768w"
     },
     "opera": {
       "width": 960,
       "height": 640,
-      "srcSet": "/photo-size/nearby/opera-384.webp 384w, /photo-size/nearby/opera-768.webp 768w"
+      "srcSet": "/photo-size/nearby/opera-384.webp 384w, /photo-size/nearby/opera-704.webp 704w, /photo-size/nearby/opera-768.webp 768w"
     },
     "hotel-de-ville": {
       "width": 960,
       "height": 665,
-      "srcSet": "/photo-size/nearby/hotel-de-ville-384.webp 384w, /photo-size/nearby/hotel-de-ville-768.webp 768w"
+      "srcSet": "/photo-size/nearby/hotel-de-ville-384.webp 384w, /photo-size/nearby/hotel-de-ville-704.webp 704w, /photo-size/nearby/hotel-de-ville-768.webp 768w"
     },
     "champ-jacquet": {
       "width": 960,
       "height": 709,
-      "srcSet": "/photo-size/nearby/champ-jacquet-384.webp 384w, /photo-size/nearby/champ-jacquet-768.webp 768w"
+      "srcSet": "/photo-size/nearby/champ-jacquet-384.webp 384w, /photo-size/nearby/champ-jacquet-704.webp 704w, /photo-size/nearby/champ-jacquet-768.webp 768w"
     },
     "place-republique": {
       "width": 960,
       "height": 720,
-      "srcSet": "/photo-size/nearby/place-republique-384.webp 384w, /photo-size/nearby/place-republique-768.webp 768w"
+      "srcSet": "/photo-size/nearby/place-republique-384.webp 384w, /photo-size/nearby/place-republique-704.webp 704w, /photo-size/nearby/place-republique-768.webp 768w"
     },
     "musee-beaux-arts": {
       "width": 960,
       "height": 520,
-      "srcSet": "/photo-size/nearby/musee-beaux-arts-384.webp 384w, /photo-size/nearby/musee-beaux-arts-768.webp 768w"
+      "srcSet": "/photo-size/nearby/musee-beaux-arts-384.webp 384w, /photo-size/nearby/musee-beaux-arts-704.webp 704w, /photo-size/nearby/musee-beaux-arts-768.webp 768w"
     },
     "champs-libres": {
       "width": 960,
       "height": 1280,
-      "srcSet": "/photo-size/nearby/champs-libres-384.webp 384w, /photo-size/nearby/champs-libres-768.webp 768w"
+      "srcSet": "/photo-size/nearby/champs-libres-384.webp 384w, /photo-size/nearby/champs-libres-704.webp 704w, /photo-size/nearby/champs-libres-768.webp 768w"
     },
     "marche-des-lices": {
       "width": 960,
       "height": 720,
-      "srcSet": "/photo-size/nearby/marche-des-lices-384.webp 384w, /photo-size/nearby/marche-des-lices-768.webp 768w"
+      "srcSet": "/photo-size/nearby/marche-des-lices-384.webp 384w, /photo-size/nearby/marche-des-lices-704.webp 704w, /photo-size/nearby/marche-des-lices-768.webp 768w"
     },
     "portes-mordelaises": {
       "width": 960,
       "height": 641,
-      "srcSet": "/photo-size/nearby/portes-mordelaises-384.webp 384w, /photo-size/nearby/portes-mordelaises-768.webp 768w"
+      "srcSet": "/photo-size/nearby/portes-mordelaises-384.webp 384w, /photo-size/nearby/portes-mordelaises-704.webp 704w, /photo-size/nearby/portes-mordelaises-768.webp 768w"
     },
     "cathedrale-saint-pierre": {
       "width": 960,
       "height": 720,
-      "srcSet": "/photo-size/nearby/cathedrale-saint-pierre-384.webp 384w, /photo-size/nearby/cathedrale-saint-pierre-768.webp 768w"
+      "srcSet": "/photo-size/nearby/cathedrale-saint-pierre-384.webp 384w, /photo-size/nearby/cathedrale-saint-pierre-704.webp 704w, /photo-size/nearby/cathedrale-saint-pierre-768.webp 768w"
     },
     "saint-sauveur": {
       "width": 960,
       "height": 720,
-      "srcSet": "/photo-size/nearby/saint-sauveur-384.webp 384w, /photo-size/nearby/saint-sauveur-768.webp 768w"
+      "srcSet": "/photo-size/nearby/saint-sauveur-384.webp 384w, /photo-size/nearby/saint-sauveur-704.webp 704w, /photo-size/nearby/saint-sauveur-768.webp 768w"
     },
     "chapelle-saint-yves": {
       "width": 960,
       "height": 720,
-      "srcSet": "/photo-size/nearby/chapelle-saint-yves-384.webp 384w, /photo-size/nearby/chapelle-saint-yves-768.webp 768w"
+      "srcSet": "/photo-size/nearby/chapelle-saint-yves-384.webp 384w, /photo-size/nearby/chapelle-saint-yves-704.webp 704w, /photo-size/nearby/chapelle-saint-yves-768.webp 768w"
     },
     "eglise-toussaints": {
       "width": 960,
       "height": 1258,
-      "srcSet": "/photo-size/nearby/eglise-toussaints-384.webp 384w, /photo-size/nearby/eglise-toussaints-768.webp 768w"
+      "srcSet": "/photo-size/nearby/eglise-toussaints-384.webp 384w, /photo-size/nearby/eglise-toussaints-704.webp 704w, /photo-size/nearby/eglise-toussaints-768.webp 768w"
     },
     "la-criee": {
       "width": 960,
       "height": 640,
-      "srcSet": "/photo-size/nearby/la-criee-384.webp 384w, /photo-size/nearby/la-criee-768.webp 768w"
+      "srcSet": "/photo-size/nearby/la-criee-384.webp 384w, /photo-size/nearby/la-criee-704.webp 704w, /photo-size/nearby/la-criee-768.webp 768w"
     },
     "parcheminerie": {
       "width": 960,
       "height": 1440,
-      "srcSet": "/photo-size/nearby/parcheminerie-384.webp 384w, /photo-size/nearby/parcheminerie-768.webp 768w"
+      "srcSet": "/photo-size/nearby/parcheminerie-384.webp 384w, /photo-size/nearby/parcheminerie-704.webp 704w, /photo-size/nearby/parcheminerie-768.webp 768w"
     },
     "prairies-saint-martin": {
       "width": 960,
       "height": 644,
-      "srcSet": "/photo-size/nearby/prairies-saint-martin-384.webp 384w, /photo-size/nearby/prairies-saint-martin-768.webp 768w"
+      "srcSet": "/photo-size/nearby/prairies-saint-martin-384.webp 384w, /photo-size/nearby/prairies-saint-martin-704.webp 704w, /photo-size/nearby/prairies-saint-martin-768.webp 768w"
     },
     "parc-tanneurs": {
       "width": 960,
       "height": 720,
-      "srcSet": "/photo-size/nearby/parc-tanneurs-384.webp 384w, /photo-size/nearby/parc-tanneurs-768.webp 768w"
+      "srcSet": "/photo-size/nearby/parc-tanneurs-384.webp 384w, /photo-size/nearby/parc-tanneurs-704.webp 704w, /photo-size/nearby/parc-tanneurs-768.webp 768w"
     },
     "parc-maurepas": {
       "width": 960,
       "height": 960,
-      "srcSet": "/photo-size/nearby/parc-maurepas-384.webp 384w, /photo-size/nearby/parc-maurepas-768.webp 768w"
+      "srcSet": "/photo-size/nearby/parc-maurepas-384.webp 384w, /photo-size/nearby/parc-maurepas-704.webp 704w, /photo-size/nearby/parc-maurepas-768.webp 768w"
     },
     "parc-gayeulles": {
       "width": 960,
       "height": 603,
-      "srcSet": "/photo-size/nearby/parc-gayeulles-384.webp 384w, /photo-size/nearby/parc-gayeulles-768.webp 768w"
+      "srcSet": "/photo-size/nearby/parc-gayeulles-384.webp 384w, /photo-size/nearby/parc-gayeulles-704.webp 704w, /photo-size/nearby/parc-gayeulles-768.webp 768w"
     },
     "plages-de-baud": {
       "width": 960,
       "height": 720,
-      "srcSet": "/photo-size/nearby/plages-de-baud-384.webp 384w, /photo-size/nearby/plages-de-baud-768.webp 768w"
+      "srcSet": "/photo-size/nearby/plages-de-baud-384.webp 384w, /photo-size/nearby/plages-de-baud-704.webp 704w, /photo-size/nearby/plages-de-baud-768.webp 768w"
     },
     "jardin-confluence": {
       "width": 960,
       "height": 720,
-      "srcSet": "/photo-size/nearby/jardin-confluence-384.webp 384w, /photo-size/nearby/jardin-confluence-768.webp 768w"
+      "srcSet": "/photo-size/nearby/jardin-confluence-384.webp 384w, /photo-size/nearby/jardin-confluence-704.webp 704w, /photo-size/nearby/jardin-confluence-768.webp 768w"
     },
     "mail-francois-mitterrand": {
       "width": 960,
       "height": 640,
-      "srcSet": "/photo-size/nearby/mail-francois-mitterrand-384.webp 384w, /photo-size/nearby/mail-francois-mitterrand-768.webp 768w"
+      "srcSet": "/photo-size/nearby/mail-francois-mitterrand-384.webp 384w, /photo-size/nearby/mail-francois-mitterrand-704.webp 704w, /photo-size/nearby/mail-francois-mitterrand-768.webp 768w"
     }
   }
 }
