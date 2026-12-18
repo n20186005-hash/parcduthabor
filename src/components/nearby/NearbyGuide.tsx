@@ -1,3 +1,4 @@
+import photoSizes from '@/lib/photo-sizes.json';
 import { photoText } from '@/lib/nearby/photo-text';
 import { TopicLinks } from '@/components/TopicRelated';
 import indexFaq from '@/lib/nearby/index-faq.json';
@@ -156,6 +157,9 @@ export function NearbyArticle({ locale, place }: { locale: NearbyLocale; place: 
   const info = visitorDetails(place, locale, t[place.access]);
   const related = getRelatedPlaces(place);
   const photo = photoText(place, locale);
+  const imageSize = photoSizes.nearby[place.slug as keyof typeof photoSizes.nearby];
+  // Use the original display width, capped by the existing 30rem height limit.
+  const displayWidth = Math.min(imageSize.width, Math.floor(480 * imageSize.width / imageSize.height));
   const localName = place.displayNames?.[locale] ?? place.name;
   const map = mapsUrl(destination);
   const route = [
@@ -199,7 +203,17 @@ export function NearbyArticle({ locale, place }: { locale: NearbyLocale; place: 
             </div>
           </div>
           {place.image ? <figure>
-            <img src={place.image.url} alt={photo.alt} className="mx-auto max-h-[30rem] max-w-full rounded-2xl object-contain" />
+            <img
+              src={place.image.url}
+              srcSet={imageSize.srcSet}
+              sizes={`(min-width: 1024px) min(calc(50vw - 48px), ${displayWidth}px), (min-width: 768px) min(calc(100vw - 64px), ${displayWidth}px), min(calc(100vw - 48px), ${displayWidth}px)`}
+              width={imageSize.width}
+              height={imageSize.height}
+              style={{ width: displayWidth }}
+              alt={photo.alt}
+              decoding="async"
+              className="mx-auto h-auto max-h-[30rem] max-w-full rounded-2xl object-contain"
+            />
             <figcaption className="mt-2 text-sm">
               <span className="block">{photo.caption}</span>
               <a className="underline" href={place.image.source}>{place.image.credit}</a>

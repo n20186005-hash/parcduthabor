@@ -1,5 +1,6 @@
 'use client';
 
+import photoSizes from '@/lib/photo-sizes.json';
 import GalleryCredit from './GalleryCredit';
 import type { NearbyLocale } from '@/lib/nearby/types';
 import { useTranslations, useMessages, useLocale } from 'next-intl';
@@ -41,29 +42,40 @@ export default function Gallery() {
 
           <div className="relative">
             <div className="grid grid-cols-2 md:grid-cols-4 gap-3 sm:gap-4">
-              {(showAll ? photos : photos.slice(0, 8)).map((src, i) => (
-                <div
-                  key={i}
-                  className={`gallery-item relative group cursor-pointer ${i === 0 && !showAll ? 'col-span-2 row-span-2' : ''}`}
-                  onClick={() => {
-                    setCurrentIndex(i);
-                    openLightbox();
-                  }}
-                >
-                  <img
-                    src={src}
-                    alt={copy.altTexts[i]}
-                    className="w-full h-full object-cover rounded-lg"
-                    style={{ minHeight: i === 0 ? '400px' : '180px' }}
-                    loading="lazy"
-                  />
-                  <div className="absolute inset-0 bg-black/0 group-hover:bg-black/30 transition-colors rounded-lg flex items-end">
-                    <p className="text-white text-sm p-3 opacity-0 group-hover:opacity-100 transition-opacity">
-                      {copy.captions[i]}
-                    </p>
+              {(showAll ? photos : photos.slice(0, 8)).map((src, i) => {
+                const image = photoSizes.gallery[String(i + 1) as keyof typeof photoSizes.gallery];
+                const featured = i === 0 && !showAll;
+                return (
+                  <div
+                    key={i}
+                    className={`gallery-item relative group cursor-pointer ${featured ? 'col-span-2 row-span-2' : ''}`}
+                    onClick={() => {
+                      setCurrentIndex(i);
+                      openLightbox();
+                    }}
+                  >
+                    <img
+                      src={src}
+                      srcSet={image.srcSet}
+                      sizes={featured
+                        ? '(min-width: 1216px) 568px, (min-width: 768px) calc(50vw - 40px), calc(100vw - 48px)'
+                        : '(min-width: 1216px) 276px, (min-width: 768px) calc(25vw - 28px), calc(50vw - 30px)'}
+                      width={image.width}
+                      height={image.height}
+                      decoding="async"
+                      alt={copy.altTexts[i]}
+                      className="w-full h-full object-cover rounded-lg"
+                      style={{ minHeight: i === 0 ? '400px' : '180px' }}
+                      loading="lazy"
+                    />
+                    <div className="absolute inset-0 bg-black/0 group-hover:bg-black/30 transition-colors rounded-lg flex items-end">
+                      <p className="text-white text-sm p-3 opacity-0 group-hover:opacity-100 transition-opacity">
+                        {copy.captions[i]}
+                      </p>
+                    </div>
                   </div>
-                </div>
-              ))}
+                );
+              })}
             </div>
 
             <button

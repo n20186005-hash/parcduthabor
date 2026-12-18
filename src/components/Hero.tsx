@@ -1,3 +1,4 @@
+import photoSizes from '@/lib/photo-sizes.json';
 import { useTranslations } from 'next-intl';
 
 export default function Hero() {
@@ -11,6 +12,9 @@ export default function Hero() {
         <img
           src="/gallery/parc-du-thabor-6.jpg"
           alt={gallery.raw('altTexts')[5]}
+          srcSet={photoSizes.gallery['6'].srcSet}
+          sizes="(max-width: 639px) 440px, 100vw"
+          fetchPriority="high"
           loading="eager"
           className="w-full h-full object-cover"
         />

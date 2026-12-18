@@ -1,0 +1,241 @@
+{
+  "gallery": {
+    "1": {
+      "width": 2000,
+      "height": 1500,
+      "srcSet": "/photo-size/gallery/1-384.webp 384w, /photo-size/gallery/1-768.webp 768w, /photo-size/gallery/1-1440.webp 1440w"
+    },
+    "2": {
+      "width": 2000,
+      "height": 1500,
+      "srcSet": "/photo-size/gallery/2-384.webp 384w, /photo-size/gallery/2-768.webp 768w, /photo-size/gallery/2-1440.webp 1440w"
+    },
+    "3": {
+      "width": 2000,
+      "height": 2000,
+      "srcSet": "/photo-size/gallery/3-384.webp 384w, /photo-size/gallery/3-768.webp 768w, /photo-size/gallery/3-1440.webp 1440w"
+    },
+    "4": {
+      "width": 2000,
+      "height": 1500,
+      "srcSet": "/photo-size/gallery/4-384.webp 384w, /photo-size/gallery/4-768.webp 768w, /photo-size/gallery/4-1440.webp 1440w"
+    },
+    "5": {
+      "width": 2000,
+      "height": 1339,
+      "srcSet": "/photo-size/gallery/5-384.webp 384w, /photo-size/gallery/5-768.webp 768w, /photo-size/gallery/5-1440.webp 1440w"
+    },
+    "6": {
+      "width": 2000,
+      "height": 1500,
+      "srcSet": "/photo-size/gallery/6-384.webp 384w, /photo-size/gallery/6-768.webp 768w, /photo-size/gallery/6-960.webp 960w, /photo-size/gallery/6-1440.webp 1440w"
+    },
+    "7": {
+      "width": 2000,
+      "height": 1500,
+      "srcSet": "/photo-size/gallery/7-384.webp 384w, /photo-size/gallery/7-768.webp 768w, /photo-size/gallery/7-1440.webp 1440w"
+    },
+    "8": {
+      "width": 2000,
+      "height": 1500,
+      "srcSet": "/photo-size/gallery/8-384.webp 384w, /photo-size/gallery/8-768.webp 768w, /photo-size/gallery/8-1440.webp 1440w"
+    },
+    "9": {
+      "width": 2000,
+      "height": 1331,
+      "srcSet": "/photo-size/gallery/9-384.webp 384w, /photo-size/gallery/9-768.webp 768w, /photo-size/gallery/9-1440.webp 1440w"
+    },
+    "10": {
+      "width": 2000,
+      "height": 1500,
+      "srcSet": "/photo-size/gallery/10-384.webp 384w, /photo-size/gallery/10-768.webp 768w, /photo-size/gallery/10-1440.webp 1440w"
+    },
+    "11": {
+      "width": 2000,
+      "height": 1500,
+      "srcSet": "/photo-size/gallery/11-384.webp 384w, /photo-size/gallery/11-768.webp 768w, /photo-size/gallery/11-1440.webp 1440w"
+    },
+    "12": {
+      "width": 2000,
+      "height": 1500,
+      "srcSet": "/photo-size/gallery/12-384.webp 384w, /photo-size/gallery/12-768.webp 768w, /photo-size/gallery/12-1440.webp 1440w"
+    },
+    "13": {
+      "width": 2000,
+      "height": 1500,
+      "srcSet": "/photo-size/gallery/13-384.webp 384w, /photo-size/gallery/13-768.webp 768w, /photo-size/gallery/13-1440.webp 1440w"
+    },
+    "14": {
+      "width": 2000,
+      "height": 1498,
+      "srcSet": "/photo-size/gallery/14-384.webp 384w, /photo-size/gallery/14-768.webp 768w, /photo-size/gallery/14-1440.webp 1440w"
+    },
+    "15": {
+      "width": 2000,
+      "height": 1506,
+      "srcSet": "/photo-size/gallery/15-384.webp 384w, /photo-size/gallery/15-768.webp 768w, /photo-size/gallery/15-1440.webp 1440w"
+    },
+    "16": {
+      "width": 2000,
+      "height": 1500,
+      "srcSet": "/photo-size/gallery/16-384.webp 384w, /photo-size/gallery/16-768.webp 768w, /photo-size/gallery/16-1440.webp 1440w"
+    },
+    "17": {
+      "width": 1209,
+      "height": 2000,
+      "srcSet": "/photo-size/gallery/17-384.webp 384w, /photo-size/gallery/17-768.webp 768w, /photo-size/gallery/17-1209.webp 1209w"
+    }
+  },
+  "nearby": {
+    "saint-melaine": {
+      "width": 500,
+      "height": 667,
+      "srcSet": "/photo-size/nearby/saint-melaine-384.webp 384w, /photo-size/nearby/saint-melaine-500.webp 500w"
+    },
+    "jardin-saint-georges": {
+      "width": 960,
+      "height": 640,
+      "srcSet": "/photo-size/nearby/jardin-saint-georges-384.webp 384w, /photo-size/nearby/jardin-saint-georges-768.webp 768w"
+    },
+    "parc-oberthur": {
+      "width": 960,
+      "height": 720,
+      "srcSet": "/photo-size/nearby/parc-oberthur-384.webp 384w, /photo-size/nearby/parc-oberthur-768.webp 768w"
+    },
+    "parlement-bretagne": {
+      "width": 960,
+      "height": 540,
+      "srcSet": "/photo-size/nearby/parlement-bretagne-384.webp 384w, /photo-size/nearby/parlement-bretagne-768.webp 768w"
+    },
+    "piscine-saint-georges": {
+      "width": 960,
+      "height": 641,
+      "srcSet": "/photo-size/nearby/piscine-saint-georges-384.webp 384w, /photo-size/nearby/piscine-saint-georges-768.webp 768w"
+    },
+    "place-hoche": {
+      "width": 960,
+      "height": 640,
+      "srcSet": "/photo-size/nearby/place-hoche-384.webp 384w, /photo-size/nearby/place-hoche-768.webp 768w"
+    },
+    "saint-germain": {
+      "width": 447,
+      "height": 596,
+      "srcSet": "/photo-size/nearby/saint-germain-384.webp 384w, /photo-size/nearby/saint-germain-447.webp 447w"
+    },
+    "place-sainte-anne": {
+      "width": 960,
+      "height": 160,
+      "srcSet": "/photo-size/nearby/place-sainte-anne-384.webp 384w, /photo-size/nearby/place-sainte-anne-768.webp 768w"
+    },
+    "couvent-jacobins": {
+      "width": 960,
+      "height": 720,
+      "srcSet": "/photo-size/nearby/couvent-jacobins-384.webp 384w, /photo-size/nearby/couvent-jacobins-768.webp 768w"
+    },
+    "opera": {
+      "width": 960,
+      "height": 640,
+      "srcSet": "/photo-size/nearby/opera-384.webp 384w, /photo-size/nearby/opera-768.webp 768w"
+    },
+    "hotel-de-ville": {
+      "width": 960,
+      "height": 665,
+      "srcSet": "/photo-size/nearby/hotel-de-ville-384.webp 384w, /photo-size/nearby/hotel-de-ville-768.webp 768w"
+    },
+    "champ-jacquet": {
+      "width": 960,
+      "height": 709,
+      "srcSet": "/photo-size/nearby/champ-jacquet-384.webp 384w, /photo-size/nearby/champ-jacquet-768.webp 768w"
+    },
+    "place-republique": {
+      "width": 960,
+      "height": 720,
+      "srcSet": "/photo-size/nearby/place-republique-384.webp 384w, /photo-size/nearby/place-republique-768.webp 768w"
+    },
+    "musee-beaux-arts": {
+      "width": 960,
+      "height": 520,
+      "srcSet": "/photo-size/nearby/musee-beaux-arts-384.webp 384w, /photo-size/nearby/musee-beaux-arts-768.webp 768w"
+    },
+    "champs-libres": {
+      "width": 960,
+      "height": 1280,
+      "srcSet": "/photo-size/nearby/champs-libres-384.webp 384w, /photo-size/nearby/champs-libres-768.webp 768w"
+    },
+    "marche-des-lices": {
+      "width": 960,
+      "height": 720,
+      "srcSet": "/photo-size/nearby/marche-des-lices-384.webp 384w, /photo-size/nearby/marche-des-lices-768.webp 768w"
+    },
+    "portes-mordelaises": {
+      "width": 960,
+      "height": 641,
+      "srcSet": "/photo-size/nearby/portes-mordelaises-384.webp 384w, /photo-size/nearby/portes-mordelaises-768.webp 768w"
+    },
+    "cathedrale-saint-pierre": {
+      "width": 960,
+      "height": 720,
+      "srcSet": "/photo-size/nearby/cathedrale-saint-pierre-384.webp 384w, /photo-size/nearby/cathedrale-saint-pierre-768.webp 768w"
+    },
+    "saint-sauveur": {
+      "width": 960,
+      "height": 720,
+      "srcSet": "/photo-size/nearby/saint-sauveur-384.webp 384w, /photo-size/nearby/saint-sauveur-768.webp 768w"
+    },
+    "chapelle-saint-yves": {
+      "width": 960,
+      "height": 720,
+      "srcSet": "/photo-size/nearby/chapelle-saint-yves-384.webp 384w, /photo-size/nearby/chapelle-saint-yves-768.webp 768w"
+    },
+    "eglise-toussaints": {
+      "width": 960,
+      "height": 1258,
+      "srcSet": "/photo-size/nearby/eglise-toussaints-384.webp 384w, /photo-size/nearby/eglise-toussaints-768.webp 768w"
+    },
+    "la-criee": {
+      "width": 960,
+      "height": 640,
+      "srcSet": "/photo-size/nearby/la-criee-384.webp 384w, /photo-size/nearby/la-criee-768.webp 768w"
+    },
+    "parcheminerie": {
+      "width": 960,
+      "height": 1440,
+      "srcSet": "/photo-size/nearby/parcheminerie-384.webp 384w, /photo-size/nearby/parcheminerie-768.webp 768w"
+    },
+    "prairies-saint-martin": {
+      "width": 960,
+      "height": 644,
+      "srcSet": "/photo-size/nearby/prairies-saint-martin-384.webp 384w, /photo-size/nearby/prairies-saint-martin-768.webp 768w"
+    },
+    "parc-tanneurs": {
+      "width": 960,
+      "height": 720,
+      "srcSet": "/photo-size/nearby/parc-tanneurs-384.webp 384w, /photo-size/nearby/parc-tanneurs-768.webp 768w"
+    },
+    "parc-maurepas": {
+      "width": 960,
+      "height": 960,
+      "srcSet": "/photo-size/nearby/parc-maurepas-384.webp 384w, /photo-size/nearby/parc-maurepas-768.webp 768w"
+    },
+    "parc-gayeulles": {
+      "width": 960,
+      "height": 603,
+      "srcSet": "/photo-size/nearby/parc-gayeulles-384.webp 384w, /photo-size/nearby/parc-gayeulles-768.webp 768w"
+    },
+    "plages-de-baud": {
+      "width": 960,
+      "height": 720,
+      "srcSet": "/photo-size/nearby/plages-de-baud-384.webp 384w, /photo-size/nearby/plages-de-baud-768.webp 768w"
+    },
+    "jardin-confluence": {
+      "width": 960,
+      "height": 720,
+      "srcSet": "/photo-size/nearby/jardin-confluence-384.webp 384w, /photo-size/nearby/jardin-confluence-768.webp 768w"
+    },
+    "mail-francois-mitterrand": {
+      "width": 960,
+      "height": 640,
+      "srcSet": "/photo-size/nearby/mail-francois-mitterrand-384.webp 384w, /photo-size/nearby/mail-francois-mitterrand-768.webp 768w"
+    }
+  }
+}

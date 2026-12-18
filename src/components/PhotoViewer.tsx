@@ -1,5 +1,6 @@
 'use client';
 
+import photoSizes from '@/lib/photo-sizes.json';
 import { useEffect, useRef, useState } from 'react';
 import type { NearbyLocale } from '@/lib/nearby/types';
 import GalleryCredit from './GalleryCredit';
@@ -59,6 +60,8 @@ export function PhotoViewer({ copy, start, closeLightbox }: {
 
       <img
         src={photos[currentIndex]}
+        srcSet={photoSizes.gallery[String(currentIndex + 1) as keyof typeof photoSizes.gallery].srcSet}
+        sizes="90vw"
         alt={copy.altTexts[currentIndex]}
         className="max-w-[90vw] max-h-[min(85dvh,calc(100dvh-9rem))] object-contain rounded-lg"
         onClick={(e) => e.stopPropagation()}
