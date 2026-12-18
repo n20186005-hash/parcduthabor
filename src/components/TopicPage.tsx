@@ -20,7 +20,9 @@ export function topicMetadata(locale: Language, slug: Topic): Metadata {
   const page = content[locale].pages[slug];
   const alternates = pageAlternates(locale, '/' + slug);
   const title = page.title + (slug.includes('rennes') ? ' | Parc du Thabor' : locale === 'zh' ? ' | 雷恩' : ' | Rennes');
-  const images = [SITE.baseUrl + (slug === 'roseraie' ? '/gallery/parc-du-thabor-3.jpg' : SITE.heroImagePath)];
+  const images = slug === 'roseraie'
+    ? [{ url: SITE.baseUrl + '/gallery/parc-du-thabor-3.jpg', alt: content[locale].rose.alt }]
+    : [SITE.baseUrl + SITE.heroImagePath];
   return {
     title, description: page.body, alternates,
     openGraph: { title, description: page.body, url: alternates.canonical, images },

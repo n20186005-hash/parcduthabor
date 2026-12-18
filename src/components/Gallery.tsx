@@ -5,22 +5,15 @@ import type { NearbyLocale } from '@/lib/nearby/types';
 import { useTranslations, useMessages, useLocale } from 'next-intl';
 import { useState, useCallback } from 'react';
 
-const photoCount = 17;
-const photos = Array.from(
-  { length: photoCount },
-  (_, i) => `/gallery/parc-du-thabor-${i + 1}.jpg`
-);
+import { PhotoViewer, photos, type GalleryCopy } from './PhotoViewer';
 
 export default function Gallery() {
   const t = useTranslations('gallery');
   const locale = useLocale() as NearbyLocale;
-  const messages = useMessages() as any;
-  const alts: string[] = messages?.gallery?.altTexts || [];
+  const copy = useMessages().gallery as unknown as GalleryCopy;
   const [currentIndex, setCurrentIndex] = useState(0);
   const [isLightboxOpen, setIsLightboxOpen] = useState(false);
   const [showAll, setShowAll] = useState(false);
-
-  const getAlt = (i: number) => alts[i] || 'Parc du Thabor, Rennes';
 
   const goToPrevious = useCallback(() => {
     setCurrentIndex((prev) => (prev === 0 ? photos.length - 1 : prev - 1));
@@ -59,14 +52,14 @@ export default function Gallery() {
                 >
                   <img
                     src={src}
-                    alt={getAlt(i)}
+                    alt={copy.altTexts[i]}
                     className="w-full h-full object-cover rounded-lg"
                     style={{ minHeight: i === 0 ? '400px' : '180px' }}
                     loading="lazy"
                   />
                   <div className="absolute inset-0 bg-black/0 group-hover:bg-black/30 transition-colors rounded-lg flex items-end">
                     <p className="text-white text-sm p-3 opacity-0 group-hover:opacity-100 transition-opacity">
-                      {getAlt(i)}
+                      {copy.captions[i]}
                     </p>
                   </div>
                 </div>
@@ -74,18 +67,18 @@ export default function Gallery() {
             </div>
 
             <button
-              onClick={goToPrevious}
+              onClick={() => { goToPrevious(); openLightbox(); }}
               className="absolute left-2 top-1/2 -translate-y-1/2 w-10 h-10 bg-white/80 hover:bg-white rounded-full shadow-lg flex items-center justify-center transition-colors"
-              aria-label="Previous photo"
+              aria-label={copy.previous}
             >
               <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
                 <polyline points="15 18 9 12 15 6" />
               </svg>
             </button>
             <button
-              onClick={goToNext}
+              onClick={() => { goToNext(); openLightbox(); }}
               className="absolute right-2 top-1/2 -translate-y-1/2 w-10 h-10 bg-white/80 hover:bg-white rounded-full shadow-lg flex items-center justify-center transition-colors"
-              aria-label="Next photo"
+              aria-label={copy.next}
             >
               <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
                 <polyline points="9 18 15 12 9 6" />
@@ -134,54 +127,7 @@ export default function Gallery() {
         </div>
       </section>
 
-      {isLightboxOpen && (
-        <div
-          className="fixed inset-0 z-50 bg-black/95 flex items-center justify-center"
-          onClick={closeLightbox}
-        >
-          <button
-            onClick={closeLightbox}
-            className="absolute top-4 right-4 w-10 h-10 bg-white/20 hover:bg-white/30 rounded-full flex items-center justify-center transition-colors"
-            aria-label="Close lightbox"
-          >
-            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="white" strokeWidth="2">
-              <line x1="18" y1="6" x2="6" y2="18" />
-              <line x1="6" y1="6" x2="18" y2="18" />
-            </svg>
-          </button>
-
-          <button
-            onClick={(e) => { e.stopPropagation(); goToPrevious(); }}
-            className="absolute left-4 w-12 h-12 bg-white/20 hover:bg-white/30 rounded-full flex items-center justify-center transition-colors"
-            aria-label="Previous photo"
-          >
-            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="white" strokeWidth="2">
-              <polyline points="15 18 9 12 15 6" />
-            </svg>
-          </button>
-
-          <img
-            src={photos[currentIndex]}
-            alt={getAlt(currentIndex)}
-            className="max-w-[90vw] max-h-[85vh] object-contain rounded-lg"
-            onClick={(e) => e.stopPropagation()}
-          />
-
-          <button
-            onClick={(e) => { e.stopPropagation(); goToNext(); }}
-            className="absolute right-4 w-12 h-12 bg-white/20 hover:bg-white/30 rounded-full flex items-center justify-center transition-colors"
-            aria-label="Next photo"
-          >
-            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="white" strokeWidth="2">
-              <polyline points="9 18 15 12 9 6" />
-            </svg>
-          </button>
-
-          <div className="absolute bottom-4 left-1/2 -translate-x-1/2 text-white text-sm">
-            {currentIndex + 1} / {photos.length}
-          </div>
-        </div>
-      )}
+      {isLightboxOpen && <PhotoViewer copy={copy} start={currentIndex} closeLightbox={closeLightbox} />}
     </>
   );
 }

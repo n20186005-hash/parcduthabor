@@ -1,3 +1,4 @@
+import { gallery } from '@/messages/es.json';
 import { pageAlternates } from '@/lib/alternates';
 import type { Metadata } from 'next';
 import JsonLd from '@/components/JsonLd';
@@ -19,13 +20,13 @@ export const metadata: Metadata = {
     siteName: 'Parc du Thabor',
     locale: 'es_ES',
     type: 'website',
-    images: [{ url: heroImageUrl() }],
+    images: [{ url: heroImageUrl(), alt: gallery.altTexts[5] }],
   },
   twitter: {
     card: 'summary_large_image',
     title: esContent.title,
     description: esContent.description,
-    images: [heroImageUrl()],
+    images: [{ url: heroImageUrl(), alt: gallery.altTexts[5] }],
   },
   robots: { index: true, follow: true },
 };
@@ -34,7 +35,7 @@ export default function EsLandingPage() {
   return (
     <>
       <JsonLd data={touristAttractionSchema(esContent.description)} />
-      <LandingPageView content={esContent} />
+      <LandingPageView gallery={gallery} content={esContent} />
     </>
   );
 }

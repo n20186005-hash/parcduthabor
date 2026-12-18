@@ -1,4 +1,4 @@
-import GalleryCredit from '@/components/GalleryCredit';
+import { CreditViewer, type GalleryCopy } from '@/components/PhotoViewer';
 import ParkWalk from '@/components/ParkWalk';
 import { guideLabels } from '@/lib/nearby/visit';
 import { NearbyCards } from '@/components/nearby/NearbyGuide';
@@ -14,7 +14,7 @@ function currentPeriodIndex(date: Date): number {
   return 0;
 }
 
-export default function LandingPageView({ content }: { content: LandingContent }) {
+export default function LandingPageView({ content, gallery }: { content: LandingContent; gallery: GalleryCopy }) {
   const active = currentPeriodIndex(new Date());
   return (
     <div className="min-h-screen" style={{ background: 'var(--bg-primary)' }}>
@@ -306,7 +306,7 @@ export default function LandingPageView({ content }: { content: LandingContent }
             </a>)}
           </p>
           <p className="mt-3">{content.footerNote}</p>
-          <GalleryCredit locale={content.locale} />
+          <CreditViewer copy={gallery} locale={content.locale} />
         </div>
       </footer>
     </div>

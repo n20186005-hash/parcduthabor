@@ -64,5 +64,49 @@
     },
     "save": "Einstellungen speichern",
     "saved": "Einstellungen gespeichert"
+  },
+  "gallery": {
+    "captions": [
+      "Kreisförmige Beete von oben",
+      "Festung am Meer",
+      "Grüne Bögen über dem Kiesweg",
+      "Weiße Blüten vor rosa Baumkrone",
+      "Abgerundete Baumkrone",
+      "Sonne zwischen den Ästen",
+      "Äste in mehreren Etagen",
+      "Strohdach am Teich",
+      "Blumen vor dem Bogengang",
+      "Rosen und rote Dächer",
+      "Palme und Blumenrabatten",
+      "Plan des Parc du Thabor",
+      "Weg zwischen Blumenbeeten",
+      "Bach und Fußgängerbrücke",
+      "Säule am Rasen",
+      "Pavillon im Nebel",
+      "Wasserfall zwischen zwei Brücken"
+    ],
+    "altTexts": [
+      "Aus der Vogelperspektive sind Wege zu sehen, die konzentrische Beete um ein kleines Wasserbecken durchqueren.",
+      "Ein Weg führt an einer Steinmauer entlang zu einer Festung mit runden Türmen am Meer.",
+      "Ein Kiesweg führt zwischen metallenen Rankhilfen hindurch und unter begrünten Bögen entlang.",
+      "Hinter hohen weißen Blumen steht ein Baum voller rosa Blüten.",
+      "Auf der Wiese trägt ein kurzer Stamm eine dichte Krone aus rundlichen grünen Polstern.",
+      "Die Sonne scheint durch die Zweige und wirft lange Schatten auf den Rasen neben dem Weg.",
+      "Die weit ausladenden Äste eines hohen Nadelbaums reichen fast bis zum Boden.",
+      "Ein runder Bau mit Strohdach und ein niedriger Zaun stehen an einem kleinen Teich.",
+      "Violette und gelbe Blumenbeete säumen einen Bogengang vor einem weißen Gebäude.",
+      "Wege schlängeln sich durch blühende Rosenbeete, dahinter sind rote Dächer zu sehen.",
+      "Eine Palme steht am Rasen mit gelben und orangefarbenen Blumen, im Hintergrund ein Musikpavillon.",
+      "An einer Steinmauer hängt ein Parkplan mit der Aufschrift Parc du Thabor in einem grünen Metallrahmen.",
+      "Ein heller Weg führt durch bunte Blumen zu einem großen Haus mit steilen Dächern.",
+      "Unter einer kleinen Brücke mit Metallgeländer fließt Wasser über Felsen.",
+      "Eine Statue krönt eine hohe Steinsäule am Rand einer rechteckigen Rasenfläche.",
+      "Vor nebligen Bäumen steht ein rot und cremefarben gestrichener Pavillon mit einer Einfassung aus Drahtgeflecht.",
+      "Zwischen zwei Stegen fällt Wasser in mehreren Stufen über dicht bewachsene Felsen."
+    ],
+    "previous": "Vorheriges Foto",
+    "next": "Nächstes Foto",
+    "close": "Foto schließen",
+    "subtitle": "Gärten und Landschaften in 17 Bildern"
   }
 }

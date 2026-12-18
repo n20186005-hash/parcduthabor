@@ -3,13 +3,14 @@ import { useTranslations } from 'next-intl';
 export default function Hero() {
   const t = useTranslations('hero');
 
+  const gallery = useTranslations('gallery');
   return (
     <section className="relative min-h-screen flex items-end pb-16 sm:pb-24 overflow-hidden">
       {/* Background image */}
       <div className="absolute inset-0">
         <img
           src="/gallery/parc-du-thabor-6.jpg"
-          alt="Parc du Thabor - Main view in Rennes, France"
+          alt={gallery.raw('altTexts')[5]}
           loading="eager"
           className="w-full h-full object-cover"
         />

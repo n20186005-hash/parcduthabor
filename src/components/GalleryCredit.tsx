@@ -13,11 +13,15 @@ const labels = {
 // resizing. The photographer’s site is a portfolio, not a reuse licence.
 const archive = 'https://github.com/n20186005-hash/parcduthabor/blob/a127f0d1bfba4558c1de4a2a3e0503eff9afde32/public/gallery/parcduthabor%20%281%29.jpg';
 
-export default function GalleryCredit({ locale }: { locale: NearbyLocale }) {
+export default function GalleryCredit({ locale, onOpen }: { locale: NearbyLocale; onOpen?: () => void }) {
   const [photo, file] = labels[locale];
   return (
     <p data-gallery-credit="1" className="mt-3 text-balance text-center text-xs leading-relaxed" style={{ color: 'var(--text-muted)' }}>
-      <a className="inline-block underline" href="/gallery/parc-du-thabor-1.jpg">{photo}</a>
+      <a className="inline-block underline" href="/gallery/parc-du-thabor-1.jpg" onClick={event => {
+        if (!onOpen || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey || event.button !== 0) return;
+        event.preventDefault();
+        onOpen();
+      }}>{photo}</a>
       {' · © 2022 '}
       <a className="inline-block underline" href="https://photomontix.de/">Frank Schulz (Photomontix)</a>
       {' · '}

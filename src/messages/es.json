@@ -64,5 +64,49 @@
     },
     "save": "Guardar preferencias",
     "saved": "Preferencias guardadas"
+  },
+  "gallery": {
+    "captions": [
+      "Parterres circulares desde el aire",
+      "Fortaleza junto al mar",
+      "Arcos verdes sobre el sendero",
+      "Flores blancas y copa rosa",
+      "Copa redondeada",
+      "Sol entre las ramas",
+      "Ramas escalonadas",
+      "Tejado de paja junto al estanque",
+      "Flores junto a la galería",
+      "Rosas y tejados rojos",
+      "Palmera y bordes floridos",
+      "Plano del Parc du Thabor",
+      "Camino entre flores",
+      "Arroyo y pasarela",
+      "Columna junto al césped",
+      "Pabellón entre la niebla",
+      "Cascada entre dos puentes"
+    ],
+    "altTexts": [
+      "Desde arriba se ven caminos que cruzan parterres concéntricos alrededor de un pequeño estanque.",
+      "Un camino bordea un muro de piedra hasta una fortaleza con torres redondas frente al mar.",
+      "Un camino de grava pasa entre hileras de soportes metálicos y bajo arcos cubiertos de hojas.",
+      "Delante de un árbol cubierto de flores rosas se alzan varias flores blancas de tallo largo.",
+      "En el césped, un tronco corto sostiene una copa densa con grupos redondeados de hojas verdes.",
+      "El sol se filtra entre las ramas y proyecta largas sombras sobre el césped junto al camino.",
+      "Las ramas de una gran conífera se extienden en varios niveles hasta casi tocar el suelo.",
+      "Una construcción circular con tejado de paja y una valla baja bordean un pequeño estanque.",
+      "Parterres violetas y amarillos bordean una galería de arcos frente a un edificio blanco.",
+      "Los caminos serpentean entre rosales en flor con tejados rojos al fondo.",
+      "Una palmera se alza sobre el césped bordeado de flores amarillas y naranjas, con un quiosco de música al fondo.",
+      "En un muro de piedra, un marco de metal verde contiene un plano con el nombre Parc du Thabor.",
+      "Un sendero claro entre macizos de flores de colores conduce a una gran casa de tejados inclinados.",
+      "El agua corre entre rocas bajo una pasarela con barandilla metálica.",
+      "Una estatua corona una alta columna de piedra al borde de una explanada rectangular de césped.",
+      "Un pabellón rojo y crema rodeado de malla metálica destaca ante los árboles envueltos en niebla.",
+      "El agua cae por las rocas en varios saltos entre dos pasarelas rodeadas de vegetación."
+    ],
+    "previous": "Foto anterior",
+    "next": "Foto siguiente",
+    "close": "Cerrar foto",
+    "subtitle": "Jardines y paisajes en 17 fotos"
   }
 }

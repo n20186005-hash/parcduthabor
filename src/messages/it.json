@@ -64,5 +64,49 @@
     },
     "save": "Salva preferenze",
     "saved": "Preferenze salvate"
+  },
+  "gallery": {
+    "captions": [
+      "Aiuole circolari dall’alto",
+      "Forte sul mare",
+      "Archi verdi sul vialetto",
+      "Fiori bianchi e chioma rosa",
+      "Chioma arrotondata",
+      "Sole tra i rami",
+      "Rami a più livelli",
+      "Tetto di paglia sullo stagno",
+      "Aiuole davanti al porticato",
+      "Rose e tetti rossi",
+      "Palma e bordure fiorite",
+      "Mappa del Parc du Thabor",
+      "Vialetto tra i fiori",
+      "Ruscello e passerella",
+      "Colonna accanto al prato",
+      "Padiglione nella nebbia",
+      "Cascata tra due ponti"
+    ],
+    "altTexts": [
+      "Dall’alto si vedono vialetti che attraversano aiuole concentriche intorno a una piccola vasca.",
+      "Un sentiero costeggia un muro di pietra e conduce a un forte con torri rotonde sul mare.",
+      "Un vialetto di ghiaia passa tra due file di sostegni metallici e sotto archi coperti di foglie.",
+      "Alti fiori bianchi si stagliano davanti a un albero ricoperto di fiori rosa.",
+      "Sul prato, un tronco corto sostiene una fitta chioma formata da ciuffi verdi tondeggianti.",
+      "Il sole filtra tra i rami e proietta lunghe ombre sul prato accanto al vialetto.",
+      "I lunghi rami di un’alta conifera si allargano su più livelli fin quasi a terra.",
+      "Un edificio circolare con il tetto di paglia e una bassa recinzione si affacciano su un piccolo stagno.",
+      "Aiuole viola e gialle costeggiano un porticato davanti a un edificio bianco.",
+      "I vialetti si snodano tra le rose in fiore con tetti rossi sullo sfondo.",
+      "Una palma si alza sul prato bordato di fiori gialli e arancioni, con un chiosco della musica in fondo.",
+      "Su un muro di pietra, una cornice di metallo verde racchiude la mappa con la scritta Parc du Thabor.",
+      "Un sentiero chiaro tra aiuole colorate conduce a una grande casa dai tetti spioventi.",
+      "L’acqua scorre fra le rocce sotto una passerella con ringhiera metallica.",
+      "Una statua sormonta un’alta colonna di pietra sul bordo di un prato rettangolare.",
+      "Un padiglione rosso e color crema circondato da una rete metallica si staglia davanti agli alberi nella nebbia.",
+      "Tra due passerelle immerse nel verde, l’acqua scende a balzi sulle rocce."
+    ],
+    "previous": "Foto precedente",
+    "next": "Foto successiva",
+    "close": "Chiudi foto",
+    "subtitle": "Giardini e paesaggi in 17 foto"
   }
 }

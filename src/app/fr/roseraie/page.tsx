@@ -1,3 +1,4 @@
+import { gallery } from '@/messages/fr.json';
 import { pageAlternates } from '@/lib/alternates';
 import type { Metadata } from 'next';
 import Header from '@/components/Header';
@@ -11,6 +12,16 @@ export const metadata: Metadata = {
   title: 'La roseraie du Parc du Thabor à Rennes | Floraison et visite',
   description:
     "Découvrez la roseraie du Parc du Thabor à Rennes : la collection, les périodes de floraison et les accès pour préparer votre promenade.",
+  openGraph: {
+    url: pageAlternates('fr', '/roseraie').canonical,
+    title: 'La roseraie du Parc du Thabor à Rennes',
+    images: [{ url: baseUrl + '/gallery/parc-du-thabor-3.jpg', alt: gallery.altTexts[2] }],
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: 'La roseraie du Parc du Thabor à Rennes',
+    images: [{ url: baseUrl + '/gallery/parc-du-thabor-3.jpg', alt: gallery.altTexts[2] }],
+  },
   alternates: pageAlternates('fr', '/roseraie'),
   robots: { index: true, follow: true },
 };
@@ -38,7 +49,7 @@ export default function RoseraiePage() {
             <div className="rounded-xl overflow-hidden mb-10 border" style={{ borderColor: 'var(--border-color)' }}>
               <img
                 src="/gallery/parc-du-thabor-3.jpg"
-                alt="Allée de gravier entre les massifs et les arches végétales de la roseraie du Thabor"
+                alt={gallery.altTexts[2]}
                 className="w-full h-72 object-cover"
                 loading="lazy"
               />

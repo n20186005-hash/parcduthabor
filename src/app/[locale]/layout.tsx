@@ -30,7 +30,7 @@ export async function generateMetadata({
 
   const selfUrl = pageAlternates(locale).canonical;
   const ogImage = heroImageUrl();
-  const ogImageAlt = `${SITE.fullName} in ${SITE.city}, ${SITE.country}`;
+  const ogImageAlt = messages.gallery.altTexts[5];
 
   return {
     metadataBase: new URL(baseUrl),
@@ -55,7 +55,7 @@ export async function generateMetadata({
       card: 'summary_large_image',
       title: messages.meta.title,
       description: messages.meta.description,
-      images: [ogImage],
+      images: [{ url: ogImage, alt: ogImageAlt }],
     },
     robots: {
       index: true,
