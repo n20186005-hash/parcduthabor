@@ -1,3 +1,4 @@
+import mobileAvifPhotos from '@/lib/nearby/mobile-avif.json';
 import mobilePhotos from '@/lib/nearby/mobile-photos.json';
 import { mobilePhotoMedia, widePhotoMedia } from '@/lib/photo-media';
 import ResponsivePhoto from '@/components/ResponsivePhoto';
@@ -165,6 +166,7 @@ export function NearbyArticle({ locale, place }: { locale: NearbyLocale; place: 
   const displayWidth = Math.min(imageSize.width, Math.floor(480 * imageSize.width / imageSize.height));
   const sizes = `(min-width: 1024px) min(calc(50vw - 48px), ${displayWidth}px), (min-width: 768px) min(calc(100vw - 64px), ${displayWidth}px), min(calc(100vw - 48px), ${displayWidth}px)`;
   const mobileSrcSet = mobilePhotos[place.slug as keyof typeof mobilePhotos];
+  const mobileAvifSrcSet = mobileAvifPhotos[place.slug as keyof typeof mobileAvifPhotos];
   const localName = place.displayNames?.[locale] ?? place.name;
   const map = mapsUrl(destination);
   const route = [
@@ -208,14 +210,15 @@ export function NearbyArticle({ locale, place }: { locale: NearbyLocale; place: 
             </div>
           </div>
           {place.image ? <figure>
-            {mobileSrcSet && <>
-              <link rel="preload" as="image" media={mobilePhotoMedia} imageSrcSet={mobileSrcSet} imageSizes={sizes} fetchPriority="high" />
+            {(mobileSrcSet || mobileAvifSrcSet) && <>
+              <link rel="preload" as="image" media={mobilePhotoMedia} type={mobileAvifSrcSet ? "image/avif" : undefined} imageSrcSet={mobileAvifSrcSet || mobileSrcSet} imageSizes={sizes} fetchPriority="high" />
               <link rel="preload" as="image" media={widePhotoMedia} imageSrcSet={imageSize.srcSet} imageSizes={sizes} fetchPriority="high" />
             </>}
             <ResponsivePhoto
               src={place.image.url}
               srcSet={imageSize.srcSet}
               mobileSrcSet={mobileSrcSet}
+              mobileAvifSrcSet={mobileAvifSrcSet}
               sizes={sizes}
               width={imageSize.width}
               height={imageSize.height}
