@@ -1,13 +1,12 @@
 'use client';
 
-import { useEffect, useRef, useState } from 'react';
+import { useEffect, useState } from 'react';
 import { usePathname } from 'next/navigation';
 import {
   readStoredPrefs,
   storePrefs,
-  applyConsent,
-  sendPageView,
-  loadMarketingTagsIfConfigured,
+  syncAnalytics,
+  watchConsent,
   type ConsentPrefs,
 } from '@/lib/analytics';
 
@@ -18,62 +17,69 @@ type Copy = {
   reject: string;
   manage: string;
   settingsPath: string;
+  saveError: string;
 };
 
 const COPY: Record<string, Copy> = {
   fr: {
     title: 'Respect de votre vie privée',
     message:
-      "Nous utilisons des cookies pour mesurer l'audience du site (Google Analytics) et, si vous l'acceptez, afficher des annonces personnalisées. Vous pouvez accepter ou refuser.",
+      "Nous utilisons des cookies pour mesurer l’audience du site avec Google Analytics, si vous l’acceptez.",
     accept: 'Tout accepter',
     reject: 'Tout refuser',
     manage: 'Personnaliser',
     settingsPath: '/fr/cookie-settings',
+    saveError: 'Le choix n’a pas pu être enregistré. La mesure d’audience est désactivée sur cette page.',
   },
   en: {
     title: 'Your privacy matters',
     message:
-      'We use cookies to measure site traffic (Google Analytics) and, if you accept, to show personalised ads. You can accept or refuse before continuing.',
+      'We use Google Analytics cookies to measure site traffic if you consent.',
     accept: 'Accept all',
     reject: 'Reject all',
     manage: 'Customise',
     settingsPath: '/en/cookie-settings',
+    saveError: 'Your choice could not be saved. Analytics is off on this page.',
   },
   zh: {
     title: '我们尊重您的隐私',
     message:
-      '本站使用 Cookie 统计访问数据（Google Analytics），经您同意后才会用于个性化广告投放。您可以接受或拒绝后再继续浏览。',
+      '经你同意后，本站使用 Google Analytics Cookie 统计访问数据。',
     accept: '全部接受',
     reject: '全部拒绝',
     manage: '自定义设置',
     settingsPath: '/zh/cookie-settings',
+    saveError: '无法保存你的选择。此页面的访问统计已关闭。',
   },
   de: {
     title: 'Ihre Privatsphäre ist uns wichtig',
     message:
-      'Wir verwenden Cookies zur Messung der Besuche (Google Analytics) und – nach Ihrer Zustimmung – für personalisierte Werbung. Sie können zustimmen oder ablehnen.',
+      'Mit Ihrer Zustimmung verwenden wir Google-Analytics-Cookies zur Messung der Besuche.',
     accept: 'Alle akzeptieren',
     reject: 'Alle ablehnen',
     manage: 'Einstellungen',
     settingsPath: '/de/cookie-settings',
+    saveError: 'Ihre Auswahl konnte nicht gespeichert werden. Die Reichweitenmessung ist auf dieser Seite deaktiviert.',
   },
   it: {
     title: 'La tua privacy conta',
     message:
-      'Usiamo cookie per misurare il traffico (Google Analytics) e, se accetti, per mostrare annunci personalizzati. Puoi accettare o rifiutare.',
+      'Con il tuo consenso usiamo i cookie di Google Analytics per misurare il traffico del sito.',
     accept: 'Accetta tutto',
     reject: 'Rifiuta tutto',
     manage: 'Personalizza',
     settingsPath: '/it/cookie-settings',
+    saveError: 'Non è stato possibile salvare la scelta. L’analisi del traffico è disattivata su questa pagina.',
   },
   es: {
     title: 'Tu privacidad importa',
     message:
-      'Usamos cookies para medir el tráfico (Google Analytics) y, si aceptas, para mostrar anuncios personalizados. Puedes aceptar o rechazar.',
+      'Con tu consentimiento, usamos cookies de Google Analytics para medir el tráfico del sitio.',
     accept: 'Aceptar todo',
     reject: 'Rechazar todo',
     manage: 'Personalizar',
     settingsPath: '/es/cookie-settings',
+    saveError: 'No se ha podido guardar tu elección. La medición de visitas está desactivada en esta página.',
   },
 };
 
@@ -94,35 +100,28 @@ export default function ConsentManager() {
   const lang = resolveLang(pathname);
   const copy = COPY[lang] ?? COPY.fr;
   const [visible, setVisible] = useState(false);
-  const lastPath = useRef(pathname);
+  const [saveError, setSaveError] = useState(false);
 
   useEffect(() => {
-    const stored = readStoredPrefs();
-    if (stored) {
-      applyConsent(stored);
-      loadMarketingTagsIfConfigured(stored);
-      return;
-    }
-    const isSettingsPage = pathname.endsWith('/cookie-settings');
-    setVisible(!isSettingsPage);
-  }, [pathname]);
-
-  // Fire page_view on client-side route transitions (GA4 does not send it
-  // automatically for App Router navigations).
-  useEffect(() => {
-    if (pathname !== lastPath.current) {
+    if (window.parent !== window) return;
+    const refresh = () => {
       const stored = readStoredPrefs();
-      if (stored?.analytics) sendPageView();
-      lastPath.current = pathname;
-    }
+      setVisible(!stored && !window.location.pathname.endsWith('/cookie-settings'));
+      syncAnalytics();
+    };
+    const unwatch = watchConsent(refresh);
+    refresh();
+    return unwatch;
+  }, []);
+
+  useEffect(() => {
+    if (window.parent === window) syncAnalytics();
   }, [pathname]);
 
   function choose(prefs: ConsentPrefs) {
-    storePrefs(prefs);
-    const reopened = applyConsent(prefs);
-    if (reopened) sendPageView(); // tag was already booted: fire manually
-    loadMarketingTagsIfConfigured(prefs);
-    setVisible(false);
+    const saved = storePrefs(prefs);
+    setSaveError(!saved);
+    if (saved) setVisible(false);
   }
 
   if (!visible) return null;
@@ -150,6 +149,7 @@ export default function ConsentManager() {
             <p className="text-sm leading-relaxed" style={{ color: 'var(--text-muted)' }}>
               {copy.message}
             </p>
+            {saveError && <p role="status" className="mt-2 text-sm" style={{ color: 'var(--text-primary)' }}>{copy.saveError}</p>}
           </div>
           <div className="flex flex-wrap items-center gap-2 shrink-0">
             <button
@@ -175,7 +175,7 @@ export default function ConsentManager() {
             </a>
             <button
               type="button"
-              onClick={() => choose({ analytics: true, marketing: true })}
+              onClick={() => choose({ analytics: true, marketing: false })}
               className="px-4 py-2 rounded-full text-sm font-medium text-white transition-colors"
               style={{ background: 'var(--accent)' }}
             >

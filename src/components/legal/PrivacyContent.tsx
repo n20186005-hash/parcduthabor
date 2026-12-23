@@ -8,7 +8,11 @@ export default function PrivacyContent() {
   const locale = useLocale();
   const messages = useMessages() as any;
   const homeHref = `/${locale}`;
-  const sections = (messages?.privacy?.sections || []) as Array<{ heading: string; content: string }>;
+  const sections = (messages?.privacy?.sections || []) as Array<{
+    heading: string;
+    content: string;
+    link?: { href: string; label: string };
+  }>;
 
   return (
     <div className="min-h-screen [overflow-wrap:anywhere] hyphens-auto" style={{ background: 'var(--bg-primary)' }}>
@@ -40,6 +44,13 @@ export default function PrivacyContent() {
               <p className="leading-relaxed" style={{ color: 'var(--text-secondary)' }}>
                 {section.content}
               </p>
+              {section.link && (
+                <p className="mt-2">
+                  <a href={section.link.href} className="underline" style={{ color: 'var(--text-primary)' }}>
+                    {section.link.label}
+                  </a>
+                </p>
+              )}
             </div>
           ))}
         </div>

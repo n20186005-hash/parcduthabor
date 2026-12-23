@@ -5,8 +5,7 @@ import { useState, useEffect } from 'react';
 import {
   readStoredPrefs,
   storePrefs,
-  applyConsent,
-  sendPageView,
+  type ConsentPrefs,
 } from '@/lib/analytics';
 
 function CookieToggle({
@@ -63,24 +62,19 @@ export default function CookieSettingsClient() {
   const homeHref = `/${locale}`;
 
   const [analytics, setAnalytics] = useState(false);
-  const [marketing, setMarketing] = useState(false);
-  const [saved, setSaved] = useState(false);
+  const [status, setStatus] = useState<'saved' | 'saveError' | null>(null);
 
   useEffect(() => {
     const stored = readStoredPrefs();
     if (stored) {
       setAnalytics(stored.analytics);
-      setMarketing(stored.marketing);
     }
   }, []);
 
-  function handleSave() {
-    const prefs = { analytics, marketing };
-    storePrefs(prefs);
-    const reopened = applyConsent(prefs);
-    if (reopened) sendPageView();
-    setSaved(true);
-    setTimeout(() => setSaved(false), 2000);
+  function savePreferences(prefs: ConsentPrefs) {
+    const saved = storePrefs(prefs);
+    setAnalytics(saved && prefs.analytics);
+    setStatus(saved ? 'saved' : 'saveError');
   }
 
   return (
@@ -119,21 +113,29 @@ export default function CookieSettingsClient() {
             enabled={analytics}
             onToggle={() => setAnalytics(!analytics)}
           />
-          <CookieToggle
-            label={t('marketing.title')}
-            description={t('marketing.description')}
-            enabled={marketing}
-            onToggle={() => setMarketing(!marketing)}
-          />
         </div>
 
-        <button
-          onClick={handleSave}
-          className="px-6 py-2.5 rounded-full text-sm font-medium text-white transition-colors"
-          style={{ background: 'var(--accent)' }}
-        >
-          {saved ? t('saved') : t('save')}
-        </button>
+        <div className="flex flex-wrap gap-3">
+          <button
+            type="button"
+            onClick={() => savePreferences({ analytics: false, marketing: false })}
+            className="rounded-full border px-6 py-2.5 text-sm font-medium"
+            style={{ color: 'var(--text-primary)', borderColor: 'var(--border-color)' }}
+          >
+            {t('reject')}
+          </button>
+          <button
+            type="button"
+            onClick={() => savePreferences({ analytics, marketing: false })}
+            className="rounded-full px-6 py-2.5 text-sm font-medium"
+            style={{ background: 'var(--accent)', color: 'var(--accent-contrast)' }}
+          >
+            {t('save')}
+          </button>
+        </div>
+        <p role="status" className="mt-3 text-sm" style={{ color: 'var(--text-secondary)' }}>
+          {status ? t(status) : ''}
+        </p>
       </div>
     </div>
   );

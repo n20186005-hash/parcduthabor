@@ -1,5 +1,5 @@
 /* Service worker for parcduthabor.com (PWA) */
-const CACHE_NAME = 'parcduthabor-v1';
+const CACHE_NAME = 'parcduthabor-v2';
 const CORE_ASSETS = [
   '/',
   '/fr',
@@ -35,6 +35,14 @@ self.addEventListener('fetch', (event) => {
 
   const url = new URL(request.url);
   if (url.origin !== self.location.origin) return;
+
+  if (url.pathname === '/analytics-frame' || url.pathname === '/analytics-frame/') {
+    event.respondWith(fetch(request, { cache: 'no-store' }).catch(() => new Response(null, {
+      status: 503,
+      headers: { 'Cache-Control': 'no-store, no-transform', 'X-Robots-Tag': 'noindex, nofollow' },
+    })));
+    return;
+  }
 
   // Navigation requests: network first, fall back to cached home page.
   if (request.mode === 'navigate') {

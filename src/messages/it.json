@@ -4,7 +4,7 @@
   },
   "privacy": {
     "title": "Informativa sulla privacy",
-    "lastUpdated": "Ultimo aggiornamento: maggio 2026",
+    "lastUpdated": "Ultimo aggiornamento: dicembre 2026",
     "sections": [
       {
         "heading": "1. Raccolta delle informazioni",
@@ -16,11 +16,31 @@
       },
       {
         "heading": "3. Cookie e tracciamento",
-        "content": "Usiamo cookie e tecnologie simili per rilevare le attività sul sito e conservare alcune informazioni. Puoi impostare il browser in modo da rifiutare tutti i cookie o ricevere un avviso quando ne viene inviato uno."
+        "content": "Un cookie salva le tue preferenze. Usiamo Google Analytics per misurare il traffico del sito solo con il tuo consenso. Puoi revocarlo in qualsiasi momento nelle impostazioni dei cookie.",
+        "link": {
+          "href": "/it/cookie-settings",
+          "label": "Gestisci le impostazioni dei cookie"
+        }
       },
       {
         "heading": "4. Sicurezza dei dati",
         "content": "Proteggere i tuoi dati è importante per noi. Adottiamo misure di sicurezza comunemente accettate, ma nessun metodo di trasmissione su Internet è sicuro al 100%."
+      },
+      {
+        "heading": "5. Link di affiliazione",
+        "content": "I link di affiliazione portano al sito di Viator. Viator può usare cookie o tecnologie simili per attribuire le prenotazioni e gestire le tue preferenze secondo la propria informativa. Potremmo ricevere una commissione se prenoti tramite il link.",
+        "link": {
+          "href": "https://www.viator.com/support/privacyPolicy",
+          "label": "Informativa sulla privacy e sui cookie di Viator"
+        }
+      },
+      {
+        "heading": "6. Google Maps",
+        "content": "La mappa incorporata nella pagina iniziale è fornita da Google Maps. Quando scorri vicino alla mappa, il browser può connettersi a Google prima che tu scelga le preferenze sui cookie di questo sito. Google può usare cookie o tecnologie simili secondo la propria informativa e le impostazioni del browser.",
+        "link": {
+          "href": "https://policies.google.com/privacy",
+          "label": "Norme sulla privacy di Google"
+        }
       }
     ]
   },
@@ -63,7 +83,9 @@
       "description": "Servono a tracciare i visitatori su più siti."
     },
     "save": "Salva preferenze",
-    "saved": "Preferenze salvate"
+    "reject": "Rifiuta tutto",
+    "saved": "Preferenze salvate",
+    "saveError": "Non è stato possibile salvare la scelta. L’analisi del traffico è disattivata su questa pagina."
   },
   "gallery": {
     "captions": [

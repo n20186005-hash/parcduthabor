@@ -12,6 +12,7 @@ const translated = new Set([
 ]);
 
 export default function middleware(request: NextRequest) {
+  if (request.nextUrl.pathname === '/analytics-frame') return NextResponse.next();
   const [, locale, ...rest] = request.nextUrl.pathname.split('/');
   // German, Spanish and Italian have standalone routes, outside next-intl.
   const response = ['de', 'es', 'it'].includes(locale) ? NextResponse.next() : localize(request);

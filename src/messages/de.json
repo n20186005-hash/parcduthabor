@@ -4,7 +4,7 @@
   },
   "privacy": {
     "title": "Datenschutzerklärung",
-    "lastUpdated": "Stand: Mai 2026",
+    "lastUpdated": "Stand: Dezember 2026",
     "sections": [
       {
         "heading": "1. Erhebung von Informationen",
@@ -16,11 +16,31 @@
       },
       {
         "heading": "3. Cookies und Tracking",
-        "content": "Wir verwenden Cookies und ähnliche Technologien, um Aktivitäten auf unserer Website zu erfassen und bestimmte Informationen zu speichern. Sie können Ihren Browser so einstellen, dass er alle Cookies ablehnt oder Sie über das Setzen von Cookies informiert."
+        "content": "Ein Cookie speichert Ihre Einstellungen. Google Analytics erfasst Besuche auf dieser Website nur mit Ihrer Einwilligung. Sie können Ihre Einwilligung jederzeit in den Cookie-Einstellungen widerrufen.",
+        "link": {
+          "href": "/de/cookie-settings",
+          "label": "Cookie-Einstellungen verwalten"
+        }
       },
       {
         "heading": "4. Datensicherheit",
         "content": "Der Schutz Ihrer Daten ist uns wichtig. Wir setzen branchenübliche Schutzmaßnahmen ein. Eine Datenübertragung im Internet kann jedoch nie zu 100 Prozent sicher sein."
+      },
+      {
+        "heading": "5. Affiliate-Links",
+        "content": "Über einen Affiliate-Link gelangen Sie zu Viator. Dort kann Viator gemäß seiner eigenen Richtlinie Cookies oder ähnliche Technologien verwenden, um Buchungen zuzuordnen und Ihre Einstellungen zu verwalten. Bei einer Buchung über den Link können wir eine Provision erhalten.",
+        "link": {
+          "href": "https://www.viator.com/support/privacyPolicy",
+          "label": "Datenschutz- und Cookie-Erklärung von Viator"
+        }
+      },
+      {
+        "heading": "6. Google Maps",
+        "content": "Die auf der Startseite eingebettete Karte stammt von Google Maps. Wenn Sie in die Nähe der Karte scrollen, kann Ihr Browser bereits eine Verbindung zu Google herstellen, bevor Sie auf dieser Website Ihre Cookie-Einstellungen gewählt haben. Google kann je nach seiner eigenen Richtlinie und Ihren Browsereinstellungen Cookies oder ähnliche Technologien verwenden.",
+        "link": {
+          "href": "https://policies.google.com/privacy",
+          "label": "Datenschutzerklärung von Google"
+        }
       }
     ]
   },
@@ -63,7 +83,9 @@
       "description": "Dienen dazu, Besuche über mehrere Websites hinweg zu verfolgen."
     },
     "save": "Einstellungen speichern",
-    "saved": "Einstellungen gespeichert"
+    "reject": "Alle ablehnen",
+    "saved": "Einstellungen gespeichert",
+    "saveError": "Ihre Auswahl konnte nicht gespeichert werden. Die Reichweitenmessung ist auf dieser Seite deaktiviert."
   },
   "gallery": {
     "captions": [

@@ -283,7 +283,7 @@
   },
   "privacy": {
     "title": "Politique de confidentialité",
-    "lastUpdated": "Dernière mise à jour : Mai 2026",
+    "lastUpdated": "Dernière mise à jour : décembre 2026",
     "sections": [
       {
         "heading": "1. Collecte d'informations",
@@ -295,11 +295,31 @@
       },
       {
         "heading": "3. Cookies et suivi",
-        "content": "Nous utilisons des cookies et des technologies de suivi similaires pour suivre l'activité sur notre site Web et conserver certaines informations. Vous pouvez demander à votre navigateur de refuser tous les cookies ou d'indiquer quand un cookie est envoyé."
+        "content": "Un cookie conserve vos préférences. Google Analytics mesure l’audience de ce site uniquement si vous l’acceptez. Vous pouvez retirer votre consentement à tout moment dans les paramètres des cookies.",
+        "link": {
+          "href": "/fr/cookie-settings",
+          "label": "Gérer mes cookies"
+        }
       },
       {
         "heading": "4. Sécurité des données",
         "content": "La sécurité de vos données nous tient à cœur. Nous utilisons des moyens commercialement acceptables pour protéger vos données personnelles, bien qu'aucune méthode de transmission sur Internet ne soit sécurisée à 100 %."
+      },
+      {
+        "heading": "5. Liens affiliés",
+        "content": "Si vous suivez un lien affilié, vous quittez ce site. Viator peut utiliser des cookies ou des technologies similaires pour attribuer les réservations et gérer vos préférences sur son site, selon sa propre politique. Nous pouvons toucher une commission si vous réservez via ce lien.",
+        "link": {
+          "href": "https://www.viator.com/support/privacyPolicy",
+          "label": "Déclaration de confidentialité et de cookies de Viator"
+        }
+      },
+      {
+        "heading": "6. Carte Google Maps",
+        "content": "La carte intégrée à la page d’accueil est fournie par Google Maps. Lorsque vous faites défiler la page jusqu’à la carte, votre navigateur peut se connecter à Google avant que vous ayez choisi vos préférences sur ce site. Google peut utiliser des cookies ou des technologies similaires selon sa propre politique et les réglages de votre navigateur.",
+        "link": {
+          "href": "https://policies.google.com/privacy",
+          "label": "Règles de confidentialité de Google"
+        }
       }
     ]
   },
@@ -342,7 +362,9 @@
       "description": "Utilisés pour suivre les visiteurs sur les sites Web."
     },
     "save": "Enregistrer les préférences",
-    "saved": "Préférences enregistrées !"
+    "reject": "Tout refuser",
+    "saved": "Préférences enregistrées !",
+    "saveError": "Le choix n’a pas pu être enregistré. La mesure d’audience est désactivée sur cette page."
   },
   "breadcrumb": {
     "ariaLabel": "Fil d'Ariane de localisation",
@@ -449,93 +471,14 @@
     ]
   },
   "weather": {
-    "title": "Météo et prévisions au Parc du Thabor (Rennes)",
-    "subtitle": "Conditions en direct et tendance à 7 jours pour organiser votre visite des jardins.",
-    "today": "Aujourd'hui",
-    "tomorrow": "Demain",
-    "updatedAt": "Mis à jour",
-    "todayTip": "Conseil du jour : ",
-    "rainChance": "Risque de pluie aujourd'hui : {pop} %",
-    "rainChanceShort": "Pluie {pop} %",
-    "feelsLike": "Ressenti",
-    "humidity": "Humidité",
-    "wind": "Vent",
-    "windUnit": "km/h",
-    "precipitation": "Précipitations",
-    "precipNone": "Aucune",
-    "umbrella": {
-      "low": "Faible risque de pluie : le parapluie n'est généralement pas nécessaire aujourd'hui.",
-      "mid": "Une averse est possible : un petit parapluie est conseillé aujourd'hui.",
-      "high": "Risque de pluie élevé : pensez à emporter un parapluie aujourd'hui."
-    },
-    "conditions": {
-      "clear": "Ciel dégagé",
-      "partly": "Partiellement nuageux",
-      "cloudy": "Nuageux",
-      "fog": "Brouillard",
-      "drizzle": "Bruine",
-      "rain": "Pluie",
-      "heavy": "Fortes pluies",
-      "snow": "Neige",
-      "storm": "Orages"
-    },
-    "popLabel": "Probabilité de pluie",
-    "uvLabel": "Indice UV",
-    "windLv": {
-      "calm": "Brise légère",
-      "moderate": "Brise",
-      "fresh": "Vent soutenu",
-      "strong": "Vent fort",
-      "gale": "Coup de vent"
-    },
-    "uvLv": {
-      "low": "Faible",
-      "moderate": "Modéré",
-      "high": "Élevé"
-    },
-    "advice": {
-      "panelTitle": "Conseils du jour",
-      "riskTitle": "Alerte météo",
-      "noRisk": "Aucune alerte météo",
-      "dress": "Tenue & confort",
-      "plan": "Programme de visite",
-      "items": "À emporter",
-      "clearPlan": "Ciel dégagé : parfait pour une balade et une pause sur les pelouses.",
-      "partlyPlan": "Nuages discrets, lumière douce : idéal pour une longue visite en plein air.",
-      "cloudyPlan": "Lumière douce, parfaite pour la photo : flânez dans tout le parc.",
-      "diffDress": "Fort écart de température jour/nuit : habillez-vous en plusieurs couches et prévoyez une veste facile à retirer.",
-      "heatDress": "Temps chaud : privilégiez des vêtements légers, respirants et de couleur claire.",
-      "heatPlan": "Il fera chaud en milieu de journée : évitez de visiter aux heures les plus chaudes.",
-      "heatItems": "Eau en quantité, chapeau de soleil.",
-      "coldDress": "Il fait froid aujourd'hui : couvrez-vous bien.",
-      "coldItems": "Manteau chaud, écharpe.",
-      "uvDress": "Indice UV élevé : protégez-vous si vous restez longtemps dehors.",
-      "uvItems": "Crème solaire, lunettes de soleil.",
-      "wind56Plan": "Vent soutenu : le ressenti sera vif dans les pelouses et près des bassins.",
-      "wind56Items": "Les chapeaux peuvent s'envoler : tenez bien vos affaires.",
-      "wind7Risk": "Vent très fort : tenez-vous éloigné des grands arbres et des tonnelles (risque de chutes de branches).",
-      "wind7Plan": "Par rafales, privilégiez les allées arborées et les zones abritées.",
-      "popHighPlan": "Prévoyez de quoi vous protéger de la pluie et gardez un parcours flexible.",
-      "drizzlePlan": "Bruine : sentiers glissants, prudence sur les escaliers et les pentes.",
-      "drizzleItems": "Un parapluie pliant.",
-      "rainPlan": "Raccourcissez la promenade ou prévoyez la visite d’un musée.",
-      "rainItems": "Un parapluie pliant.",
-      "heavyRisk": "Fortes pluies : des flaques possibles dans les allées basses ; évitez de vous abriter sous les arbres.",
-      "heavyPlan": "Reportez la promenade et consultez les avis météorologiques locaux.",
-      "heavyItems": "Un imperméable (plus pratique qu'un grand parapluie sous la pluie).",
-      "stormRisk": "Orages : ne vous abritez jamais sous un arbre et éloignez-vous des espaces ouverts près des bassins.",
-      "stormPlan": "Restez à l'abri pendant l'orage, puis reprenez tranquillement votre visite.",
-      "fogRisk": "Brouillard : visibilité réduite, ralentissez sur les pentes et près des bassins.",
-      "fogPlan": "La visibilité peut être réduite. Restez sur les chemins familiers et suivez la signalétique.",
-      "snowPlan": "Les sols peuvent être glissants. Consultez les avis locaux avant de partir.",
-      "defaultDress": "Habillez-vous simplement selon la saison.",
-      "defaultPlan": "Le parc se parcourt facilement à pied, sans se presser."
-    }
+    "title": "Prévisions météo pour Rennes",
+    "subtitle": "Consultez les prévisions officielles avant votre visite du parc du Thabor.",
+    "officialForecast": "Voir les prévisions pour Rennes sur Météo-France"
   },
   "seasonGuide": {
     "title": "Quand venir : stratégie de visite saisonnière du Parc du Thabor",
     "subtitle": "Une vue d'ensemble fondée sur les sciences, établie d'après les moyennes climatiques sur 30 ans (1991-2020) à Rennes et les grands rendez-vous saisonniers connus du jardin.",
-    "note": "Les moyennes sur 30 ans décrivent des conditions typiques, pas un jour précis. Vérifiez toujours la météo en direct ci-dessus et les horaires officiels du parc avant de partir.",
+    "note": "Les moyennes sur 30 ans décrivent des conditions typiques. Avant de partir, consultez les prévisions de Météo-France et les horaires officiels du parc.",
     "colSeason": "Saison et mois",
     "colClimate": "Climat (moyenne sur 30 ans)",
     "colGarden": "Jardins, roses et plans d'eau",
@@ -692,11 +635,11 @@
   },
   "responsibility": {
     "title": "Vulgarisation scientifique et responsabilité du visiteur",
-    "subtitle": "À propos de ce site éducatif indépendant à but non lucratif - et comment les visiteurs peuvent aider à protéger le parc.",
-    "intro": "Ce site est un projet éducatif indépendant et à but non lucratif consacré au Parc du Thabor. Nous présentons le parc et ses environs par type de service et sur la base d'informations publiques documentées, sans jamais faire de publicité ni de classement d'établissements.",
+    "subtitle": "À propos de ce guide éducatif indépendant et des gestes qui aident à protéger le parc.",
+    "intro": "Ce site est un guide éducatif indépendant consacré au Parc du Thabor. Le parc est gratuit et nous présentons ses environs à partir d’informations publiques documentées.",
     "principlesTitle": "Nos principes éditoriaux",
     "principles": [
-      "Neutre et non commercial : les services sont décrits par type (cafés, hôtels, supermarchés...), jamais comme des recommandations de marques.",
+      "Indépendance éditoriale : les services de proximité sont décrits de façon factuelle, par type et sans classement d’établissements. Les liens affiliés vers des visites facultatives sont signalés et peuvent donner lieu à une commission.",
       "Information traçable : les détails pratiques renvoient aux canaux officiels (office de tourisme, Ville de Rennes, service météo) autant que possible.",
       "La pédagogie d'abord : nous privilégions un savoir vérifiable sur les jardins, les oiseaux, l'histoire et le paysage.",
       "Restez à jour : horaires, tarifs et événements évoluent - confirmez toujours auprès des sources officielles avant votre voyage."

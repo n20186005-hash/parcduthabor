@@ -3,15 +3,23 @@ import type { Metadata } from 'next';
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
 import TopicRelated from '@/components/TopicRelated';
+import RennesWalkingTour from '@/components/RennesWalkingTour';
 
 const baseUrl = 'https://parcduthabor.com';
+const title = 'Visiter Rennes en 1 jour : itinéraire et conseils';
+const description =
+  'Visiter Rennes en 1 jour : itinéraire centre historique, Parlement de Bretagne, Cathédrale Saint-Pierre, Marché des Lices, et le clou de la visite — le Parc du Thabor — l’après-midi.';
+const alternates = pageAlternates('fr', '/visiter-rennes-1-jour');
 
 export const metadata: Metadata = {
   metadataBase: new URL(baseUrl),
-  title: 'Visiter Rennes en 1 jour : itinéraire et conseils',
-  description:
-    'Visiter Rennes en 1 jour : itinéraire centre historique, Parlement de Bretagne, Cathédrale Saint-Pierre, Marché des Lices, et le clou de la visite — le Parc du Thabor — l’après-midi.',
-  alternates: pageAlternates('fr', '/visiter-rennes-1-jour'),
+  title,
+  description,
+  alternates,
+  openGraph: {
+    title, description, url: alternates.canonical, siteName: 'Parc du Thabor', locale: 'fr_FR', type: 'website', images: [],
+  },
+  twitter: { card: 'summary', title, description, images: [] },
   robots: { index: true, follow: true },
 };
 
@@ -92,6 +100,8 @@ export default function VisiterPage() {
                 </li>
               ))}
             </ol>
+
+            <RennesWalkingTour locale="fr" />
 
             <div
               className="rounded-xl p-6 mt-8"

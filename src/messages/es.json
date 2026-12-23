@@ -4,7 +4,7 @@
   },
   "privacy": {
     "title": "Política de privacidad",
-    "lastUpdated": "Última actualización: mayo de 2026",
+    "lastUpdated": "Última actualización: diciembre de 2026",
     "sections": [
       {
         "heading": "1. Recogida de información",
@@ -16,11 +16,31 @@
       },
       {
         "heading": "3. Cookies y seguimiento",
-        "content": "Usamos cookies y tecnologías similares para registrar la actividad en el sitio y guardar cierta información. Puedes configurar tu navegador para que rechace todas las cookies o te avise al recibir una."
+        "content": "Una cookie guarda tus preferencias. Google Analytics mide el tráfico del sitio solo con tu consentimiento. Puedes retirarlo en cualquier momento en la configuración de cookies.",
+        "link": {
+          "href": "/es/cookie-settings",
+          "label": "Gestionar la configuración de cookies"
+        }
       },
       {
         "heading": "4. Seguridad de los datos",
         "content": "La seguridad de tus datos nos importa. Empleamos medidas de protección habituales, aunque ningún método de transmisión por Internet es totalmente seguro."
+      },
+      {
+        "heading": "5. Enlaces de afiliado",
+        "content": "Al seguir un enlace de afiliado, pasarás al sitio de Viator. Viator puede usar cookies o tecnologías similares para atribuir reservas y gestionar tus preferencias según su propia política. Podemos recibir una comisión si reservas mediante el enlace.",
+        "link": {
+          "href": "https://www.viator.com/support/privacyPolicy",
+          "label": "Declaración de privacidad y cookies de Viator"
+        }
+      },
+      {
+        "heading": "6. Google Maps",
+        "content": "Google Maps proporciona el mapa integrado en la página de inicio. Al desplazarte hasta la zona del mapa, tu navegador puede conectarse a Google antes de que elijas tus preferencias de cookies en este sitio. Google puede usar cookies o tecnologías similares según su propia política y la configuración de tu navegador.",
+        "link": {
+          "href": "https://policies.google.com/privacy",
+          "label": "Política de privacidad de Google"
+        }
       }
     ]
   },
@@ -63,7 +83,9 @@
       "description": "Se usan para seguir a los visitantes en distintos sitios web."
     },
     "save": "Guardar preferencias",
-    "saved": "Preferencias guardadas"
+    "reject": "Rechazar todo",
+    "saved": "Preferencias guardadas",
+    "saveError": "No se ha podido guardar tu elección. La medición de visitas está desactivada en esta página."
   },
   "gallery": {
     "captions": [

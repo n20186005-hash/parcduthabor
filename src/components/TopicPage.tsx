@@ -3,6 +3,7 @@ import TopicFrame from './TopicFrame';
 import Header from './Header';
 import Footer from './Footer';
 import TopicRelated, { type Topic } from './TopicRelated';
+import RennesWalkingTour from './RennesWalkingTour';
 import { pageAlternates } from '@/lib/alternates';
 import { SITE } from '@/lib/site';
 import { getPlace } from '@/lib/nearby';
@@ -20,13 +21,14 @@ export function topicMetadata(locale: Language, slug: Topic): Metadata {
   const page = content[locale].pages[slug];
   const alternates = pageAlternates(locale, '/' + slug);
   const title = page.title + (slug.includes('rennes') ? ' | Parc du Thabor' : locale === 'zh' ? ' | 雷恩' : ' | Rennes');
-  const images = slug === 'roseraie'
+  const itinerary = slug === 'visiter-rennes-1-jour';
+  const images = itinerary ? [] : slug === 'roseraie'
     ? [{ url: SITE.baseUrl + '/gallery/parc-du-thabor-3.jpg', alt: content[locale].rose.alt }]
     : [SITE.baseUrl + SITE.heroImagePath];
   return {
     title, description: page.body, alternates,
     openGraph: { title, description: page.body, url: alternates.canonical, images },
-    twitter: { card: 'summary_large_image', title, description: page.body, images },
+    twitter: { card: itinerary ? 'summary' : 'summary_large_image', title, description: page.body, images },
   };
 }
 
@@ -146,7 +148,7 @@ function Checklist({ list, ordered = false }: { list: Copy['loop']; ordered?: bo
   </div>;
 }
 
-function Itinerary({ data }: { data: Copy }) {
+function Itinerary({ data, locale }: { data: Copy; locale: Language }) {
   return <>
     <ol className="space-y-5">
       {data.steps.map((step, i) => <li key={step.title} className="rounded-xl p-6 flex gap-5" style={card}>
@@ -159,6 +161,7 @@ function Itinerary({ data }: { data: Copy }) {
         </div>
       </li>)}
     </ol>
+    <RennesWalkingTour locale={locale} />
     <Checklist list={data.tips} />
   </>;
 }
@@ -178,7 +181,7 @@ export default function TopicPage({ locale, slug }: { locale: Language; slug: To
           {slug === 'roseraie' && <Roses data={data.rose} />}
           {slug === 'plan' && <><Cards items={data.zones} /><Checklist list={data.loop} ordered /></>}
           {slug === 'que-faire-a-rennes' && <City locale={locale} city={data.city} />}
-          {slug === 'visiter-rennes-1-jour' && <Itinerary data={data} />}
+          {slug === 'visiter-rennes-1-jour' && <Itinerary data={data} locale={locale} />}
         </div>
       </section>
       <TopicRelated locale={locale} current={slug} />
