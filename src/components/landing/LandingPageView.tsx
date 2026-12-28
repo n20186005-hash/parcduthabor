@@ -1,3 +1,4 @@
+import ThaborMapEntry from '@/components/ThaborMapEntry';
 import { CreditViewer, type GalleryCopy } from '@/components/PhotoViewer';
 import ParkWalk from '@/components/ParkWalk';
 import { guideLabels } from '@/lib/nearby/visit';
@@ -81,6 +82,8 @@ export default function LandingPageView({ content, gallery }: { content: Landing
             </div>
           </div>
         </section>
+
+        <ThaborMapEntry locale={content.locale} />
 
         {/* Intro */}
         <section className="px-4 sm:px-6 py-14">

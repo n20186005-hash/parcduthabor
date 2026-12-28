@@ -1,0 +1,33 @@
+{
+  "title": "Parc du Thabor, Rennes: map of five walks",
+  "description": "Pick one of five mapped walks around Parc du Thabor and Rennes. Check walking times, metro stops, opening hours and family tips.",
+  "entry": "Explore the map of five walks",
+  "intro": "Pick one route for the time you have: heritage west of Thabor, gardens to the east, the Vilaine to the south, playgrounds to the northeast or meadows to the north. The estimates include walking and short stops. Allow extra time for lunch or a guided tour.",
+  "legend": "Sketch map of Rennes with north at the top. Points 1 to 3 show the order of stops for each colour. Open the walking directions for streets and entrances.",
+  "directions": "Open walking directions",
+  "sources": "Opening hours, transport and booking",
+  "parkHours": "Thabor opening hours",
+  "parkAccess": "Getting to Thabor",
+  "tipsTitle": "Planning your visit",
+  "faqTitle": "Frequently asked questions",
+  "parkStops": ["Thabor rose garden", "Thabor botanical garden", "Thabor playground", "Quai Émile-Zola"],
+  "routes": [
+    ["Heritage", "Walk from the Saint-Melaine gate into the old centre. Choose this for a first look at Rennes with short distances between stops.", "Start in Place Saint-Melaine, about ten minutes from Sainte-Anne metro. Look around the former abbey. The church is free during posted opening hours outside services.", "Follow Rue Saint-Melaine west for 5–8 min. Cross the public square and look back at the façades, ideally in the morning.", "Walk downhill to the Parliament in 5–8 min. The exterior is freely accessible. An inside visit needs a guided-tour booking with the tourist office, subject to available slots.", "Book ahead with the tourist office if the interior matters to you and allow time for the tour. Leave from République (metro a) or Saint-Germain (b)."],
+    ["Ecology and gardens", "Thabor’s collections followed by Oberthür’s trees and pond. A weekday morning gives you time to linger.", "Find the rose garden on the park plan. Late spring is a good bet for flowers. Entry is free during park hours.", "Walk 3–6 min to the botanical collections. Read the plant labels from the paths. Access is included in the free park visit.", "Leave by the east side and walk to 82 Rue de Paris, about 10–15 min. Oberthür is free and opens on seasonal hours. Walk around the pond without feeding wildlife.", "These gardens require no booking. Outside rose season spend more time with the collections and mature trees. Bus C5 serves Oberthür."],
+    ["Vilaine river walk", "Cross the city east to west from Baud to the point where the Ille meets the Vilaine. Pick a dry day.", "Take bus C4 or C6 to François Château and walk to the lawn. The riverfront is freely accessible. Stop for the views at Plages de Baud and stay out of the water.", "Head west on the banks and the Promenade des Bonnets Rouges, about 25–35 min. Pause on the public quay by the museum. Check the museum’s current arrangements separately if you want to go inside.", "Continue west along the quays and through Mail François-Mitterrand, about 25–35 min. The public garden at the meeting of the two waterways is open around the clock.", "The river walk needs no booking. After heavy rain, follow signed diversions and use the streets if riverside paths close. Mabilais metro (line b) is about ten minutes from the finish."],
+    ["With children", "Follow three playgrounds towards northeast Rennes. Bring a snack and choose two stops if younger children run out of energy.", "Follow the playground signs after entering Thabor. Morning is a good time to arrive before the busiest part of the day. Free during park hours.", "Leave from the east side and head to Boulevard Raymond-Poincaré, about 20–30 min on foot. The playground is public and needs no reservation. Check Maurepas’s seasonal hours.", "Walk northeast for 20–30 min or take metro b from Joliot-Curie–Chateaubriand to Les Gayeulles and walk in. Use the public playground and picnic lawns.", "Public playgrounds need no ticket. Les Gayeulles pool and treetop course have separate hours and tickets. Stick to the main paths with a stroller."],
+    ["Countryside in the city", "Leave the centre for the Saint-Martin meadows and wetlands. Wear shoes that can handle mud.", "Take metro a or b to Sainte-Anne. Cross the public square and head north up Rue de Saint-Malo.", "Walk down to Parc des Tanneurs in 10–15 min. Use the public entrance during posted hours. This is a good break before the canal.", "Follow the Saint-Martin canal to the meadows, a 5–10 min walk depending on the gate. Use the open paths and wildlife viewing areas and keep out of fenced meadows.", "The walk needs no booking. If paths are slippery, catch the C3 at Les Prairies for the return. The approach from Jules Ferry metro is unsuitable for visitors with reduced mobility."]
+  ],
+  "tips": [
+    ["Beat the crowds", "Choose a weekday morning at Thabor. Start with the roses in spring and check closing times in winter before combining two parks."],
+    ["Transport and payment", "Check STAR for service and ticket options. Save your route offline. Carry a payment card and a few euros for small purchases. French sockets generally take European two-pin plugs."],
+    ["Bookings and offline copies", "Book ahead only if you want the guided Parliament interior on the heritage walk. Save your booking, insurance and useful contacts offline. Check French entry requirements for your passport before travelling."],
+    ["On the walk", "Keep voices low during services at Saint-Melaine. Watch children by the water and follow closure signs. For emergencies, call 112."]
+  ],
+  "faq": [
+    ["What can I do in just an hour?", "Stay inside Thabor for the rose garden and botanical garden, then return to your entrance. Add Oberthür if you have at least half an hour more."],
+    ["Can I do all five walks without a car?", "Yes. Sainte-Anne is convenient for Thabor and the Saint-Martin walk. The C4 and C6 reach Baud, and metro b connects Les Gayeulles and Mabilais with the centre."],
+    ["Which route works with a stroller?", "Start at the Thabor playground and use the main paths. If the ground is wet, choose Maurepas or shorten the outing before the meadows."],
+    ["Are Thabor and the Parliament free?", "Thabor and the square outside Parliament are free. Consult the tourist office for available guided tours and admission prices for the Parliament interior."]
+  ]
+}

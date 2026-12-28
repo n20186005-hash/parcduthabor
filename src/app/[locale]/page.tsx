@@ -1,3 +1,4 @@
+import ThaborMapEntry from '@/components/ThaborMapEntry';
 import ParkWalk from '@/components/ParkWalk';
 import { NearbyCards } from '@/components/nearby/NearbyGuide';
 import type { NearbyLocale } from '@/lib/nearby/types';
@@ -53,6 +54,7 @@ export default async function HomePage({
         <HoursSection />
         <TicketsSection />
         <TransportSection />
+        <ThaborMapEntry locale={locale as NearbyLocale} />
         <ParkWalk locale={locale as NearbyLocale} />
         <RouteSection />
         <VisitPlansSection />

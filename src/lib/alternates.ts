@@ -1,6 +1,8 @@
 import { nearbyLocales } from './nearby/types';
 import { SITE } from './site';
 
+export const mapSlug = 'thabor-travel-map';
+
 export const topicSlugs = [
   'horaires', 'acces', 'roseraie', 'plan', 'que-faire-a-rennes', 'visiter-rennes-1-jour',
 ] as const;

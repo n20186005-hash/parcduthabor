@@ -1,4 +1,4 @@
-import { topicSlugs, pageAlternates } from '@/lib/alternates';
+import { mapSlug, topicSlugs, pageAlternates } from '@/lib/alternates';
 import { nearbyAlternates, nearbyPath, nearbyPlaces } from '@/lib/nearby';
 import { nearbyLocales } from '@/lib/nearby/types';
 import type { MetadataRoute } from 'next';
@@ -33,7 +33,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   }
 
   for (const locale of nearbyLocales) {
-    for (const slug of topicSlugs) {
+    for (const slug of [...topicSlugs, mapSlug]) {
       entries.push({ ...localized(locale, `/${slug}`), changeFrequency: 'monthly', priority: 0.7 });
     }
   }

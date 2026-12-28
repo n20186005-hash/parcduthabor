@@ -1,0 +1,33 @@
+{
+  "title": "Parc du Thabor en Rennes: mapa de cinco paseos",
+  "description": "Elige uno de cinco paseos por el Thabor y Rennes. Consulta el mapa, los tiempos a pie, el transporte, los horarios y los planes con niños.",
+  "entry": "Explora el mapa de los cinco paseos",
+  "intro": "Elige una ruta: patrimonio al oeste, jardines al este, el río Vilaine al sur, zonas de juegos al noreste o praderas al norte. Los tiempos incluyen los recorridos a pie y las paradas breves. Reserva tiempo aparte para comer o hacer una visita guiada.",
+  "legend": "Mapa esquemático de Rennes con el norte arriba. Los puntos del 1 al 3 muestran el orden de las paradas por color. Consulta la ruta a pie para ver calles y entradas.",
+  "directions": "Abrir indicaciones a pie",
+  "sources": "Horarios, transporte y reservas",
+  "parkHours": "Horarios del Thabor",
+  "parkAccess": "Cómo llegar al Thabor",
+  "tipsTitle": "Consejos para la visita",
+  "faqTitle": "Preguntas frecuentes",
+  "parkStops": ["Rosaleda del Thabor", "Jardín botánico del Thabor", "Zona de juegos del Thabor", "Quai Émile-Zola"],
+  "routes": [
+    ["Patrimonio", "Desde la entrada de Saint-Melaine hasta el casco antiguo. Paradas cercanas para una primera visita a Rennes.", "Empieza en place Saint-Melaine, a unos diez minutos del metro Sainte-Anne. Fíjate en la antigua abadía. Se entra gratis a la iglesia durante el horario anunciado, fuera de los oficios.", "Sigue hacia el oeste por rue Saint-Melaine durante 5–8 min. Cruza la plaza pública y observa las fachadas, mejor por la mañana.", "Baja al Parlamento en 5–8 min. La fachada se puede ver libremente. Para entrar se reserva una visita guiada con la oficina de turismo, según disponibilidad.", "Si quieres ver el interior, reserva con antelación y añade el tiempo de la visita. Vuelve desde République (metro a) o Saint-Germain (b)."],
+    ["Ecología y jardines", "Las colecciones del Thabor y luego los árboles y el estanque de Oberthür. Mejor una mañana entre semana.", "Localiza la rosaleda en el plano del parque. A finales de primavera suele haber flores. Acceso gratuito durante el horario del parque.", "Camina 3–6 min hasta las colecciones botánicas. Lee las etiquetas desde los senderos. Se aplica el mismo horario y acceso libre del Thabor.", "Sal por el este y camina 10–15 min hasta el número 82 de rue de Paris. Oberthür es gratuito y tiene horarios de temporada. Rodea el estanque sin dar de comer a los animales.", "Estos jardines no requieren reserva. Fuera de la floración, dedica más tiempo a las colecciones y a los árboles. El autobús C5 para en Oberthür."],
+    ["Orillas del Vilaine", "Cruza de este a oeste desde Baud hasta la unión del Ille y el Vilaine. Elige un día seco.", "Toma el C4 o C6 hasta François Château y ve al césped de la orilla. El acceso es libre. Puedes parar a mirar el río en Plages de Baud sin meterte en el agua.", "Sigue hacia el oeste por la orilla y la Promenade des Bonnets Rouges durante 25–35 min. Para en el muelle público frente al museo. Consulta aparte las condiciones de visita si quieres entrar.", "Sigue unos 25–35 min hacia el oeste por los muelles y el Mail François-Mitterrand. El jardín público de la confluencia abre las 24 horas.", "El paseo no requiere reserva. Tras lluvias fuertes sigue los desvíos y utiliza las calles si se cierran las orillas. El metro b en Mabilais queda a unos diez minutos del final."],
+    ["En familia", "Tres zonas de juegos hacia el noreste de Rennes. Lleva merienda y elige dos paradas si los niños se cansan.", "Sigue las señales de la zona de juegos al entrar al Thabor. Por la mañana es más fácil evitar las horas de mayor afluencia. Acceso libre durante el horario del parque.", "Sal por el este y camina 20–30 min hacia boulevard Raymond-Poincaré. La zona de juegos pública no requiere reserva. Comprueba el horario de temporada de Maurepas.", "Camina 20–30 min hacia el noreste o toma el metro b de Joliot-Curie–Chateaubriand a Les Gayeulles y acaba a pie. Hay zona de juegos pública y césped para un pícnic.", "Las zonas de juegos públicas son gratuitas. La piscina y el circuito entre árboles de Les Gayeulles tienen horarios y entradas propios. Con carrito, utiliza los caminos principales."],
+    ["Campo en la ciudad", "Del centro a los prados y humedales de Saint-Martin. Lleva calzado que aguante el barro.", "Toma el metro a o b hasta Sainte-Anne. Cruza la plaza pública y sigue hacia el norte por rue de Saint-Malo.", "Baja al Parc des Tanneurs en 10–15 min a pie. Usa la entrada pública en el horario indicado. Descansa antes de seguir hacia el canal.", "Sigue el canal Saint-Martin durante 5–10 min, según la entrada elegida. Quédate en los senderos abiertos y mira el humedal desde los puntos habilitados, fuera de los prados cercados.", "El recorrido no requiere reserva. Si el firme resbala, vuelve en el C3 desde Les Prairies. El acceso desde el metro Jules Ferry no es adecuado para personas con movilidad reducida."]
+  ],
+  "tips": [
+    ["Evitar las horas punta", "Visita el Thabor una mañana entre semana. En primavera empieza por las rosas. En invierno comprueba la hora de cierre si quieres combinar dos parques."],
+    ["Transporte y pagos", "Consulta en STAR los horarios y billetes. Guarda el itinerario sin conexión. Lleva tarjeta y unos euros para gastos pequeños. Los enchufes franceses suelen admitir clavijas europeas de dos pines."],
+    ["Reservas y copias", "Reserva con antelación si quieres ver el interior del Parlamento. Guarda sin conexión la reserva, el seguro y los contactos útiles. Comprueba los requisitos de entrada en Francia para tu pasaporte."],
+    ["Durante el paseo", "Guarda silencio durante los oficios en Saint-Melaine. Vigila a los niños junto al agua y respeta los cierres. Para emergencias, llama al 112."]
+  ],
+  "faq": [
+    ["¿Qué ver si solo tengo una hora?", "Quédate en el Thabor para ver la rosaleda y el jardín botánico y vuelve a tu entrada. Añade Oberthür si tienes al menos media hora más."],
+    ["¿Se pueden hacer los cinco paseos sin coche?", "Sí. Sainte-Anne queda bien para Thabor y Saint-Martin. Los autobuses C4 y C6 llegan a Baud, y el metro b conecta Les Gayeulles y Mabilais con el centro."],
+    ["¿Qué ruta va bien con carrito?", "Empieza en la zona de juegos del Thabor y quédate en los caminos principales. Con el suelo mojado, elige Maurepas o acorta el paseo antes de las praderas."],
+    ["¿Son gratuitos el Thabor y el Parlamento?", "La entrada al Thabor y el acceso a la plaza del Parlamento son gratuitos. Para ver el interior, consulta los horarios y precios de las visitas guiadas en la oficina de turismo."]
+  ]
+}

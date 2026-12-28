@@ -14,6 +14,7 @@ export const routing = defineRouting({
     '/acces': '/acces',
     '/roseraie': '/roseraie',
     '/plan': '/plan',
+    '/thabor-travel-map': '/thabor-travel-map',
     '/que-faire-a-rennes': '/que-faire-a-rennes',
     '/visiter-rennes-1-jour': '/visiter-rennes-1-jour',
     '/privacy-policy': '/privacy-policy',
