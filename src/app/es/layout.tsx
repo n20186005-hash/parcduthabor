@@ -1,3 +1,4 @@
+import AdSenseVerification from '@/components/AdSenseVerification';
 import type { Viewport } from 'next';
 import ConsentManager from '@/components/ConsentManager';
 
@@ -8,6 +9,9 @@ export const viewport: Viewport = {
 export default function EsLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="es">
+      <head>
+        <AdSenseVerification />
+      </head>
       <body className="min-h-screen" style={{ background: 'var(--bg-primary)' }}>
         <ConsentManager />
         {children}

@@ -1,3 +1,4 @@
+import AdSenseVerification from '@/components/AdSenseVerification';
 import { pageAlternates } from '@/lib/alternates';
 import { NextIntlClientProvider } from 'next-intl';
 import { getMessages, setRequestLocale } from 'next-intl/server';
@@ -88,6 +89,7 @@ export default async function LocaleLayout({
   return (
     <html lang={locale === 'zh' ? 'zh-CN' : locale === 'fr' ? 'fr' : 'en'} suppressHydrationWarning>
       <head>
+        <AdSenseVerification />
         {/* GA4 + AdSense are loaded by <ConsentManager /> after consent */}
 
         {/* PWA */}
